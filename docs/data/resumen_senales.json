@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T14:21:42Z",
+ "generado": "2026-11-28T14:52:13Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1018,7 +1018,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 104,
     "aciertos_pct": 30.8,
@@ -1342,7 +1342,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 97,
     "aciertos_pct": 40.2,
