@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T22:21:49Z",
+ "generado": "2026-11-28T23:21:47Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -856,7 +856,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 92,
     "aciertos_pct": 33.7,
@@ -911,7 +911,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "4h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 38,
     "aciertos_pct": 52.6,
@@ -964,7 +964,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1d",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 7,
     "aciertos_pct": 28.6,
@@ -1372,25 +1372,44 @@
     "hasta": "2026-11-23"
    },
    "ultima_senal": {
-    "fecha": "2026-11-27T12:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 0.6876,
-    "nivel": 0.693,
-    "extremo": 0.693,
-    "poc": 0.673066,
-    "vah": 0.68438,
-    "val": 0.661752,
-    "rsi": 64.795747,
-    "vol_rel": 0.278583,
-    "atr": 0.005998,
+    "fecha": "2026-11-28T22:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 0.6535,
+    "nivel": 0.6533,
+    "extremo": 0.6488,
+    "poc": 0.65348,
+    "vah": 0.66896,
+    "val": 0.6488,
+    "rsi": 32.453151,
+    "vol_rel": 4.715844,
+    "atr": 0.005141,
     "puntos": 3,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.3x)"
+     "RSI sobreventa (31)",
+     "absorción: vuelta con volumen alto (4.7x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-11-28T22:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 0.6535,
+    "nivel": 0.6533,
+    "extremo": 0.6488,
+    "poc": 0.65348,
+    "vah": 0.66896,
+    "val": 0.6488,
+    "rsi": 32.453151,
+    "vol_rel": 4.715844,
+    "atr": 0.005141,
+    "puntos": 3,
+    "motivos": [
+     "RSI sobreventa (31)",
+     "absorción: vuelta con volumen alto (4.7x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "sui",
