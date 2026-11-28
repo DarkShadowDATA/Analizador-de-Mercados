@@ -4,19 +4,19 @@
       "fuente": "Yahoo ES=F",
       "velas": 13808,
       "ultima_vela": "2026-11-27T17:30:00Z",
-      "actualizado": "2026-11-28T15:21:44Z"
+      "actualizado": "2026-11-28T16:21:45Z"
     },
     "4h": {
       "fuente": "Yahoo ES=F",
       "velas": 3741,
       "ultima_vela": "2026-11-27T16:00:00Z",
-      "actualizado": "2026-11-28T15:21:44Z"
+      "actualizado": "2026-11-28T16:21:45Z"
     },
     "1d": {
       "fuente": "Yahoo ES=F",
       "velas": 6616,
       "ultima_vela": "2026-11-27T00:00:00Z",
-      "actualizado": "2026-11-28T15:21:44Z"
+      "actualizado": "2026-11-28T16:21:46Z"
     }
   },
   "nasdaq100": {
@@ -24,19 +24,19 @@
       "fuente": "Yahoo NQ=F",
       "velas": 13805,
       "ultima_vela": "2026-11-27T17:30:00Z",
-      "actualizado": "2026-11-28T15:21:44Z"
+      "actualizado": "2026-11-28T16:21:46Z"
     },
     "4h": {
       "fuente": "Yahoo NQ=F",
       "velas": 3739,
       "ultima_vela": "2026-11-27T16:00:00Z",
-      "actualizado": "2026-11-28T15:21:44Z"
+      "actualizado": "2026-11-28T16:21:46Z"
     },
     "1d": {
       "fuente": "Yahoo NQ=F",
       "velas": 6616,
       "ultima_vela": "2026-11-27T00:00:00Z",
-      "actualizado": "2026-11-28T15:21:44Z"
+      "actualizado": "2026-11-28T16:21:46Z"
     }
   },
   "oro": {
@@ -44,139 +44,139 @@
       "fuente": "Yahoo GC=F",
       "velas": 13838,
       "ultima_vela": "2026-11-27T17:30:00Z",
-      "actualizado": "2026-11-28T15:21:45Z"
+      "actualizado": "2026-11-28T16:21:47Z"
     },
     "4h": {
       "fuente": "Yahoo GC=F",
       "velas": 3747,
       "ultima_vela": "2026-11-27T16:00:00Z",
-      "actualizado": "2026-11-28T15:21:45Z"
+      "actualizado": "2026-11-28T16:21:47Z"
     },
     "1d": {
       "fuente": "Yahoo GC=F",
       "velas": 6588,
       "ultima_vela": "2026-11-27T00:00:00Z",
-      "actualizado": "2026-11-28T15:21:45Z"
+      "actualizado": "2026-11-28T16:21:47Z"
     }
   },
   "btc": {
     "1h": {
       "fuente": "Bitget BTCUSDT",
-      "velas": 17601,
-      "ultima_vela": "2026-11-28T15:00:00Z",
-      "actualizado": "2026-11-28T15:21:46Z"
+      "velas": 17602,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:47Z"
     },
     "4h": {
       "fuente": "Bitget BTCUSDT",
-      "velas": 13177,
-      "ultima_vela": "2026-11-28T12:00:00Z",
-      "actualizado": "2026-11-28T15:21:46Z"
+      "velas": 13178,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:48Z"
     },
     "1d": {
       "fuente": "Bitget BTCUSDT",
       "velas": 2993,
       "ultima_vela": "2026-11-28T00:00:00Z",
-      "actualizado": "2026-11-28T15:21:46Z"
+      "actualizado": "2026-11-28T16:21:48Z"
     }
   },
   "eth": {
     "1h": {
       "fuente": "Bitget ETHUSDT",
-      "velas": 17601,
-      "ultima_vela": "2026-11-28T15:00:00Z",
-      "actualizado": "2026-11-28T15:21:47Z"
+      "velas": 17602,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:49Z"
     },
     "4h": {
       "fuente": "Bitget ETHUSDT",
-      "velas": 13177,
-      "ultima_vela": "2026-11-28T12:00:00Z",
-      "actualizado": "2026-11-28T15:21:47Z"
+      "velas": 13178,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:49Z"
     },
     "1d": {
       "fuente": "Bitget ETHUSDT",
       "velas": 2993,
       "ultima_vela": "2026-11-28T00:00:00Z",
-      "actualizado": "2026-11-28T15:21:47Z"
+      "actualizado": "2026-11-28T16:21:49Z"
     }
   },
   "op": {
     "1h": {
       "fuente": "Bitget OPUSDT",
-      "velas": 17590,
-      "ultima_vela": "2026-11-28T15:00:00Z",
-      "actualizado": "2026-11-28T15:21:48Z"
+      "velas": 17591,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:50Z"
     },
     "4h": {
       "fuente": "Bitget OPUSDT",
-      "velas": 9804,
-      "ultima_vela": "2026-11-28T12:00:00Z",
-      "actualizado": "2026-11-28T15:21:48Z"
+      "velas": 9805,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:50Z"
     },
     "1d": {
       "fuente": "Bitget OPUSDT",
       "velas": 1635,
       "ultima_vela": "2026-11-28T00:00:00Z",
-      "actualizado": "2026-11-28T15:21:48Z"
+      "actualizado": "2026-11-28T16:21:50Z"
     }
   },
   "inj": {
     "1h": {
       "fuente": "Bitget INJUSDT",
-      "velas": 17590,
-      "ultima_vela": "2026-11-28T15:00:00Z",
-      "actualizado": "2026-11-28T15:21:49Z"
+      "velas": 17591,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:51Z"
     },
     "4h": {
       "fuente": "Bitget INJUSDT",
-      "velas": 9083,
-      "ultima_vela": "2026-11-28T12:00:00Z",
-      "actualizado": "2026-11-28T15:21:49Z"
+      "velas": 9084,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:51Z"
     },
     "1d": {
       "fuente": "Bitget INJUSDT",
       "velas": 1515,
       "ultima_vela": "2026-11-28T00:00:00Z",
-      "actualizado": "2026-11-28T15:21:49Z"
+      "actualizado": "2026-11-28T16:21:51Z"
     }
   },
   "bch": {
     "1h": {
       "fuente": "Bitget BCHUSDT",
-      "velas": 17590,
-      "ultima_vela": "2026-11-28T15:00:00Z",
-      "actualizado": "2026-11-28T15:21:50Z"
+      "velas": 17591,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:52Z"
     },
     "4h": {
       "fuente": "Bitget BCHUSDT",
-      "velas": 13174,
-      "ultima_vela": "2026-11-28T12:00:00Z",
-      "actualizado": "2026-11-28T15:21:50Z"
+      "velas": 13175,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:52Z"
     },
     "1d": {
       "fuente": "Bitget BCHUSDT",
       "velas": 2992,
       "ultima_vela": "2026-11-28T00:00:00Z",
-      "actualizado": "2026-11-28T15:21:51Z"
+      "actualizado": "2026-11-28T16:21:53Z"
     }
   },
   "sui": {
     "1h": {
       "fuente": "Bitget SUIUSDT",
-      "velas": 17590,
-      "ultima_vela": "2026-11-28T15:00:00Z",
-      "actualizado": "2026-11-28T15:21:51Z"
+      "velas": 17591,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:53Z"
     },
     "4h": {
       "fuente": "Bitget SUIUSDT",
-      "velas": 7793,
-      "ultima_vela": "2026-11-28T12:00:00Z",
-      "actualizado": "2026-11-28T15:21:51Z"
+      "velas": 7794,
+      "ultima_vela": "2026-11-28T16:00:00Z",
+      "actualizado": "2026-11-28T16:21:53Z"
     },
     "1d": {
       "fuente": "Bitget SUIUSDT",
       "velas": 1300,
       "ultima_vela": "2026-11-28T00:00:00Z",
-      "actualizado": "2026-11-28T15:21:52Z"
+      "actualizado": "2026-11-28T16:21:54Z"
     }
   }
 }
