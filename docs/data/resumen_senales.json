@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T11:21:48Z",
+ "generado": "2026-11-29T12:21:52Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -778,22 +778,21 @@
     "hasta": "2026-08-01"
    },
    "ultima_senal": {
-    "fecha": "2026-11-23T12:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 1773.97,
-    "nivel": 1817.49,
-    "extremo": 1845.2,
-    "poc": 1722.86875,
-    "vah": 1833.832,
-    "val": 1661.2225,
-    "rsi": 59.808424,
-    "vol_rel": 1.766024,
-    "atr": 46.115249,
-    "puntos": 2,
+    "fecha": "2026-11-29T08:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 1638.32,
+    "nivel": 1608.89,
+    "extremo": 1602.5,
+    "poc": 1648.00625,
+    "vah": 1717.7825,
+    "val": 1632.8375,
+    "rsi": 37.864642,
+    "vol_rel": 2.705617,
+    "atr": 29.511158,
+    "puntos": 1,
     "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "sacudida con volumen alto (1.8x): esperar test"
+     "sacudida con volumen alto (2.7x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1210,25 +1209,46 @@
     "hasta": "2026-11-28"
    },
    "ultima_senal": {
-    "fecha": "2026-11-27T17:00:00Z",
-    "tipo": "test_spring",
+    "fecha": "2026-11-29T11:00:00Z",
+    "tipo": "spring",
     "direccion": 1,
     "cierre": 205.6,
-    "nivel": 202.0,
-    "extremo": 202.0,
-    "poc": 207.71875,
-    "vah": 216.1825,
-    "val": 206.575,
-    "rsi": 39.042102,
-    "vol_rel": 0.26575,
-    "atr": 2.450977,
+    "nivel": 204.0,
+    "extremo": 203.2,
+    "poc": 206.06125,
+    "vah": 211.1025,
+    "val": 203.2,
+    "rsi": 40.324783,
+    "vol_rel": 0.659144,
+    "atr": 1.978139,
     "puntos": 3,
     "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.3x)"
+     "RSI sobreventa (32)",
+     "nivel en zona de volumen (POC del perfil anclado)",
+     "sacudida con volumen alto (3.1x): esperar test"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-11-29T11:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 205.6,
+    "nivel": 204.0,
+    "extremo": 203.2,
+    "poc": 206.06125,
+    "vah": 211.1025,
+    "val": 203.2,
+    "rsi": 40.324783,
+    "vol_rel": 0.659144,
+    "atr": 1.978139,
+    "puntos": 3,
+    "motivos": [
+     "RSI sobreventa (32)",
+     "nivel en zona de volumen (POC del perfil anclado)",
+     "sacudida con volumen alto (3.1x): esperar test"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "bch",
