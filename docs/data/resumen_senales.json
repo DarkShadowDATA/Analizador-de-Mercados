@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T22:21:56Z",
+ "generado": "2026-11-29T23:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -382,7 +382,7 @@
    "mercado": "oro",
    "nombre": "Oro",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 66,
     "aciertos_pct": 47.0,
@@ -696,32 +696,32 @@
    "tf": "1h",
    "tendencia": "bajista",
    "total": {
-    "operaciones": 68,
-    "aciertos_pct": 36.8,
-    "r_medio": -0.215,
-    "r_total": -14.62,
-    "factor_beneficio": 0.66,
+    "operaciones": 69,
+    "aciertos_pct": 37.7,
+    "r_medio": -0.199,
+    "r_total": -13.73,
+    "factor_beneficio": 0.68,
     "max_caida_r": 14.62,
-    "rentabilidad_pct": -14.0,
+    "rentabilidad_pct": -13.2,
     "max_caida_pct": 14.0,
     "largos": 34,
-    "cortos": 34,
+    "cortos": 35,
     "desde": "2024-12-02",
-    "hasta": "2026-11-23"
+    "hasta": "2026-11-29"
    },
    "ultimos_2_anios": {
-    "operaciones": 68,
-    "aciertos_pct": 36.8,
-    "r_medio": -0.215,
-    "r_total": -14.62,
-    "factor_beneficio": 0.66,
+    "operaciones": 69,
+    "aciertos_pct": 37.7,
+    "r_medio": -0.199,
+    "r_total": -13.73,
+    "factor_beneficio": 0.68,
     "max_caida_r": 14.62,
-    "rentabilidad_pct": -14.0,
+    "rentabilidad_pct": -13.2,
     "max_caida_pct": 14.0,
     "largos": 34,
-    "cortos": 34,
+    "cortos": 35,
     "desde": "2024-12-02",
-    "hasta": "2026-11-23"
+    "hasta": "2026-11-29"
    },
    "ultima_senal": {
     "fecha": "2026-11-29T20:00:00Z",
@@ -1126,7 +1126,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1d",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 6,
     "aciertos_pct": 16.7,
