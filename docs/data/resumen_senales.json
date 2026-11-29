@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T20:21:45Z",
+ "generado": "2026-11-29T21:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -580,26 +580,7 @@
      "perforación sin volumen (0.8x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-11-29T17:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 60059.7,
-    "nivel": 60188.77,
-    "extremo": 60212.19,
-    "poc": 59254.015,
-    "vah": 60032.83,
-    "val": 59109.79,
-    "rsi": 61.444269,
-    "vol_rel": 0.77621,
-    "atr": 410.401902,
-    "puntos": 3,
-    "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.8x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "btc",
@@ -743,44 +724,25 @@
     "hasta": "2026-11-23"
    },
    "ultima_senal": {
-    "fecha": "2026-11-29T17:00:00Z",
-    "tipo": "test_upthrust",
+    "fecha": "2026-11-29T20:00:00Z",
+    "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 1657.76,
+    "cierre": 1665.59,
     "nivel": 1667.89,
-    "extremo": 1667.89,
-    "poc": 1644.0545,
-    "vah": 1670.692,
-    "val": 1636.596,
-    "rsi": 55.289333,
-    "vol_rel": 0.541664,
-    "atr": 13.837667,
-    "puntos": 3,
+    "extremo": 1681.3,
+    "poc": 1644.855,
+    "vah": 1667.51,
+    "val": 1632.05,
+    "rsi": 57.569934,
+    "vol_rel": 0.108247,
+    "atr": 13.763428,
+    "puntos": 2,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.5x)"
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "sacudida con volumen alto (1.5x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-11-29T17:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 1657.76,
-    "nivel": 1667.89,
-    "extremo": 1667.89,
-    "poc": 1644.0545,
-    "vah": 1670.692,
-    "val": 1636.596,
-    "rsi": 55.289333,
-    "vol_rel": 0.541664,
-    "atr": 13.837667,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.5x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "eth",
