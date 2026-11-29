@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T13:21:52Z",
+ "generado": "2026-11-29T14:21:46Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -724,22 +724,21 @@
     "hasta": "2026-11-23"
    },
    "ultima_senal": {
-    "fecha": "2026-11-27T15:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 1672.35,
-    "nivel": 1652.03,
-    "extremo": 1633.85,
-    "poc": 1701.996875,
-    "vah": 1733.79875,
-    "val": 1682.31,
-    "rsi": 36.298192,
-    "vol_rel": 2.499962,
-    "atr": 19.438154,
-    "puntos": 2,
+    "fecha": "2026-11-29T13:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 1654.27,
+    "nivel": 1660.05,
+    "extremo": 1667.89,
+    "poc": 1644.0545,
+    "vah": 1670.692,
+    "val": 1634.465,
+    "rsi": 55.008531,
+    "vol_rel": 4.060126,
+    "atr": 14.519085,
+    "puntos": 1,
     "motivos": [
-     "divergencia de RSI",
-     "sacudida con volumen alto (2.5x): esperar test"
+     "sacudida con volumen alto (4.1x): esperar test"
     ]
    },
    "senal_activa": null
@@ -855,7 +854,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 92,
     "aciertos_pct": 33.7,
@@ -1017,7 +1016,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 105,
     "aciertos_pct": 30.5,
@@ -1247,7 +1246,7 @@
      "nivel en zona de volumen (POC del perfil anclado)",
      "sacudida con volumen alto (3.1x): esperar test"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
