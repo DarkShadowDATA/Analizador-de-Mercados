@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T23:21:47Z",
+ "generado": "2026-11-29T00:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -856,7 +856,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 92,
     "aciertos_pct": 33.7,
@@ -911,7 +911,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "4h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 38,
     "aciertos_pct": 52.6,
@@ -964,7 +964,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1d",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 7,
     "aciertos_pct": 28.6,
@@ -1182,32 +1182,32 @@
    "tf": "1h",
    "tendencia": "alcista",
    "total": {
-    "operaciones": 113,
-    "aciertos_pct": 36.3,
-    "r_medio": -0.155,
-    "r_total": -17.56,
-    "factor_beneficio": 0.76,
+    "operaciones": 114,
+    "aciertos_pct": 36.8,
+    "r_medio": -0.146,
+    "r_total": -16.65,
+    "factor_beneficio": 0.77,
     "max_caida_r": 20.53,
-    "rentabilidad_pct": -16.8,
+    "rentabilidad_pct": -16.1,
     "max_caida_pct": 19.2,
-    "largos": 60,
+    "largos": 61,
     "cortos": 53,
     "desde": "2024-12-02",
-    "hasta": "2026-11-23"
+    "hasta": "2026-11-28"
    },
    "ultimos_2_anios": {
-    "operaciones": 113,
-    "aciertos_pct": 36.3,
-    "r_medio": -0.155,
-    "r_total": -17.56,
-    "factor_beneficio": 0.76,
+    "operaciones": 114,
+    "aciertos_pct": 36.8,
+    "r_medio": -0.146,
+    "r_total": -16.65,
+    "factor_beneficio": 0.77,
     "max_caida_r": 20.53,
-    "rentabilidad_pct": -16.8,
+    "rentabilidad_pct": -16.1,
     "max_caida_pct": 19.2,
-    "largos": 60,
+    "largos": 61,
     "cortos": 53,
     "desde": "2024-12-02",
-    "hasta": "2026-11-23"
+    "hasta": "2026-11-28"
    },
    "ultima_senal": {
     "fecha": "2026-11-27T17:00:00Z",
@@ -1408,7 +1408,7 @@
      "RSI sobreventa (31)",
      "absorción: vuelta con volumen alto (4.7x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
