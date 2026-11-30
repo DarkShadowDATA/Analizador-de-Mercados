@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T12:21:02Z",
+ "generado": "2026-11-30T12:26:03Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -95,7 +95,23 @@
    "ejecucion": "Simulada (Bitget demo no tiene este mercado)",
    "estrategia": "wyckoff",
    "experimento": false,
-   "operaciones": [],
+   "operaciones": [
+    {
+     "tipo": "upthrust",
+     "direccion": -1,
+     "puntos": 3,
+     "fecha_senal": "2026-11-30T08:00:00Z",
+     "fecha_entrada": "2026-11-30T12:00:00Z",
+     "fecha_salida": "2026-11-30T12:00:00Z",
+     "entrada": 7332.25,
+     "stop": 7437.483891,
+     "objetivo": 7060.75,
+     "salida": 7327.5,
+     "motivo_salida": "abierta",
+     "r": 0.017,
+     "barras": 1
+    }
+   ],
    "metricas": {
     "operaciones": 0
    }
@@ -115,14 +131,14 @@
      "puntos": 3,
      "fecha_senal": "2026-11-30T04:00:00Z",
      "fecha_entrada": "2026-11-30T08:00:00Z",
-     "fecha_salida": "2026-11-30T08:00:00Z",
+     "fecha_salida": "2026-11-30T12:00:00Z",
      "entrada": 27096.0,
-     "stop": 27533.18985,
-     "objetivo": 25784.430451,
-     "salida": 27057.5,
+     "stop": 27533.05598,
+     "objetivo": 25784.83206,
+     "salida": 26941.0,
      "motivo_salida": "abierta",
-     "r": 0.063,
-     "barras": 1
+     "r": 0.33,
+     "barras": 2
     }
    ],
    "metricas": {
@@ -286,14 +302,14 @@
      "puntos": 0,
      "fecha_senal": "2026-11-30T12:05:00Z",
      "fecha_entrada": "2026-11-30T12:10:00Z",
-     "fecha_salida": "2026-11-30T12:20:00Z",
+     "fecha_salida": "2026-11-30T12:25:00Z",
      "entrada": 1648.29,
      "stop": 1641.69684,
      "objetivo": 1691.29,
-     "salida": 1650.71,
+     "salida": 1654.64,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 3
+     "barras": 4
     }
    ],
    "metricas": {
