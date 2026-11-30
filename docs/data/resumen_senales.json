@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T15:21:53Z",
+ "generado": "2026-11-30T16:21:53Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -151,7 +151,7 @@
      "nivel en zona de volumen (VAH del perfil anclado)",
      "perforación sin volumen (0.1x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -321,7 +321,7 @@
      "nivel en zona de volumen (VAH del perfil anclado)",
      "perforación sin volumen (0.3x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
