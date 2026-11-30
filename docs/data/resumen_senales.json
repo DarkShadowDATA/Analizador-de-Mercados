@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T06:21:53Z",
+ "generado": "2026-11-30T07:21:45Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -345,7 +345,7 @@
    "mercado": "oro",
    "nombre": "Oro",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 67,
     "aciertos_pct": 47.8,
@@ -1009,25 +1009,44 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-11-29T23:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-11-30T06:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 6.109,
-    "nivel": 5.951,
+    "cierre": 5.999,
+    "nivel": 5.927,
     "extremo": 5.927,
-    "poc": 6.182725,
-    "vah": 6.2744,
-    "val": 6.05245,
-    "rsi": 46.670176,
-    "vol_rel": 1.63939,
-    "atr": 0.088125,
-    "puntos": 2,
+    "poc": 6.028325,
+    "vah": 6.18755,
+    "val": 5.9849,
+    "rsi": 40.111451,
+    "vol_rel": 0.236964,
+    "atr": 0.087256,
+    "puntos": 3,
     "motivos": [
-     "divergencia de RSI",
-     "sacudida con volumen alto (1.6x): esperar test"
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.2x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-11-30T06:00:00Z",
+    "tipo": "test_spring",
+    "direccion": 1,
+    "cierre": 5.999,
+    "nivel": 5.927,
+    "extremo": 5.927,
+    "poc": 6.028325,
+    "vah": 6.18755,
+    "val": 5.9849,
+    "rsi": 40.111451,
+    "vol_rel": 0.236964,
+    "atr": 0.087256,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.2x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "inj",
