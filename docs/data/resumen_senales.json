@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T19:21:54Z",
+ "generado": "2026-11-30T20:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -151,7 +151,7 @@
      "nivel en zona de volumen (VAH del perfil anclado)",
      "perforación sin volumen (0.1x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -303,26 +303,7 @@
      "perforación sin volumen (0.3x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-11-30T04:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 27098.0,
-    "nivel": 27137.0,
-    "extremo": 27166.25,
-    "poc": 26299.94375,
-    "vah": 26979.55,
-    "val": 25548.8,
-    "rsi": 61.320552,
-    "vol_rel": 0.253973,
-    "atr": 366.93985,
-    "puntos": 3,
-    "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.3x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "nasdaq100",
