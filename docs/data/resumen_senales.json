@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T08:21:50Z",
+ "generado": "2026-11-30T09:21:53Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1061,7 +1061,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.2x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
