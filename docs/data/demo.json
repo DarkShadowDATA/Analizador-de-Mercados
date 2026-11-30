@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T06:21:02Z",
+ "generado": "2026-11-30T06:26:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -95,23 +95,7 @@
    "ejecucion": "Simulada (Bitget demo no tiene este mercado)",
    "estrategia": "wyckoff",
    "experimento": false,
-   "operaciones": [
-    {
-     "tipo": "upthrust",
-     "direccion": -1,
-     "puntos": 3,
-     "fecha_senal": "2026-11-30T00:00:00Z",
-     "fecha_entrada": "2026-11-30T04:00:00Z",
-     "fecha_salida": "2026-11-30T04:00:00Z",
-     "entrada": 7362.0,
-     "stop": 7424.495475,
-     "objetivo": 7174.513576,
-     "salida": 7366.0,
-     "motivo_salida": "abierta",
-     "r": -0.111,
-     "barras": 1
-    }
-   ],
+   "operaciones": [],
    "metricas": {
     "operaciones": 0
    }
