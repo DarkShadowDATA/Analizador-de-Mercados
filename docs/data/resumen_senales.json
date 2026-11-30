@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T04:21:54Z",
+ "generado": "2026-11-30T05:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -79,26 +79,7 @@
      "perforación sin volumen (0.1x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-11-30T01:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 7349.75,
-    "nivel": 7354.0,
-    "extremo": 7356.5,
-    "poc": 7192.875,
-    "vah": 7319.1,
-    "val": 7132.1,
-    "rsi": 74.744836,
-    "vol_rel": 0.144299,
-    "atr": 38.465066,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobrecompra (75)",
-     "perforación sin volumen (0.1x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "sp500",
@@ -250,27 +231,7 @@
      "perforación sin volumen (0.2x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-11-30T01:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 26973.75,
-    "nivel": 26997.5,
-    "extremo": 27085.0,
-    "poc": 26846.94375,
-    "vah": 26978.7875,
-    "val": 25924.0375,
-    "rsi": 71.090278,
-    "vol_rel": 0.295119,
-    "atr": 218.849047,
-    "puntos": 4,
-    "motivos": [
-     "RSI sobrecompra (74)",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.2x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "nasdaq100",
@@ -468,21 +429,22 @@
     "hasta": "2026-06-19"
    },
    "ultima_senal": {
-    "fecha": "2026-11-30T00:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 3690.8999,
-    "nivel": 3691.0,
-    "extremo": 3731.3,
-    "poc": 3624.3775,
-    "vah": 3750.935,
-    "val": 3497.82,
-    "rsi": 59.009944,
-    "vol_rel": 0.691209,
-    "atr": 49.906475,
+    "fecha": "2026-10-14T20:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 4133.1001,
+    "nivel": 4126.8999,
+    "extremo": 4095.0,
+    "poc": 4213.968587,
+    "vah": 4223.412325,
+    "val": 4140.307435,
+    "rsi": 38.706886,
+    "vol_rel": 0.258954,
+    "atr": 26.831405,
     "puntos": 2,
     "motivos": [
-     "perforación sin volumen (0.2x)"
+     "RSI sobreventa (28)",
+     "sacudida con volumen alto (4.5x): esperar test"
     ]
    },
    "senal_activa": null
@@ -761,7 +723,7 @@
      "divergencia de RSI",
      "perforación sin volumen (0.7x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
