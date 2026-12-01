@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T13:21:48Z",
+ "generado": "2026-12-01T14:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -61,25 +61,46 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-11-30T11:00:00Z",
-    "tipo": "test_upthrust",
+    "fecha": "2026-12-01T13:00:00Z",
+    "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 7332.5,
-    "nivel": 7356.5,
-    "extremo": 7356.5,
-    "poc": 7291.2,
-    "vah": 7325.5,
-    "val": 7051.1,
-    "rsi": 59.912204,
-    "vol_rel": 0.279454,
-    "atr": 26.337393,
-    "puntos": 3,
+    "cierre": 7386.75,
+    "nivel": 7387.5,
+    "extremo": 7408.0,
+    "poc": 7349.49375,
+    "vah": 7397.3625,
+    "val": 7173.975,
+    "rsi": 60.252529,
+    "vol_rel": 0.66391,
+    "atr": 21.291079,
+    "puntos": 4,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.3x)"
+     "RSI sobrecompra (66)",
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "perforación sin volumen (0.3x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-01T13:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 7386.75,
+    "nivel": 7387.5,
+    "extremo": 7408.0,
+    "poc": 7349.49375,
+    "vah": 7397.3625,
+    "val": 7173.975,
+    "rsi": 60.252529,
+    "vol_rel": 0.66391,
+    "atr": 21.291079,
+    "puntos": 4,
+    "motivos": [
+     "RSI sobrecompra (66)",
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "perforación sin volumen (0.3x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "sp500",
@@ -521,43 +542,43 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-01T11:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-01T13:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 61220.31,
-    "nivel": 61362.14,
+    "cierre": 60653.23,
+    "nivel": 61493.17,
     "extremo": 61493.17,
     "poc": 59455.496875,
-    "vah": 60496.97425,
+    "vah": 60587.5375,
     "val": 58776.2725,
-    "rsi": 69.160553,
-    "vol_rel": 0.771498,
-    "atr": 488.111942,
+    "rsi": 57.271934,
+    "vol_rel": 0.537997,
+    "atr": 479.763868,
     "puntos": 3,
     "motivos": [
-     "RSI sobrecompra (69)",
-     "perforación sin volumen (0.8x)"
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.5x)"
     ]
    },
    "senal_activa": {
-    "fecha": "2026-12-01T11:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-01T13:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 61220.31,
-    "nivel": 61362.14,
+    "cierre": 60653.23,
+    "nivel": 61493.17,
     "extremo": 61493.17,
     "poc": 59455.496875,
-    "vah": 60496.97425,
+    "vah": 60587.5375,
     "val": 58776.2725,
-    "rsi": 69.160553,
-    "vol_rel": 0.771498,
-    "atr": 488.111942,
+    "rsi": 57.271934,
+    "vol_rel": 0.537997,
+    "atr": 479.763868,
     "puntos": 3,
     "motivos": [
-     "RSI sobrecompra (69)",
-     "perforación sin volumen (0.8x)"
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.5x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 0
    }
   },
   {
@@ -738,7 +759,7 @@
      "RSI sobrecompra (69)",
      "nivel en zona de volumen (VAH del perfil anclado)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -1014,7 +1035,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 105,
     "aciertos_pct": 30.5,
@@ -1241,7 +1262,7 @@
      "retesteo del máximo con menos volumen",
      "volumen seco (0.4x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
