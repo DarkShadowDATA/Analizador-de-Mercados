@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T21:21:57Z",
+ "generado": "2026-12-01T22:21:48Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -654,7 +654,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 70,
     "aciertos_pct": 38.6,
@@ -1043,7 +1043,7 @@
      "retesteo del máximo con menos volumen",
      "volumen seco (0.4x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
