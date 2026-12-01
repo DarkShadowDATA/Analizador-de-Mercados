@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T08:21:53Z",
+ "generado": "2026-12-01T09:21:53Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -701,21 +701,21 @@
     "hasta": "2026-11-30"
    },
    "ultima_senal": {
-    "fecha": "2026-12-01T02:00:00Z",
+    "fecha": "2026-12-01T08:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 1689.42,
-    "nivel": 1691.29,
-    "extremo": 1702.11,
-    "poc": 1661.020875,
-    "vah": 1669.73675,
-    "val": 1632.383,
-    "rsi": 64.226133,
-    "vol_rel": 2.214079,
-    "atr": 18.872014,
-    "puntos": 1,
+    "cierre": 1703.1,
+    "nivel": 1709.0,
+    "extremo": 1712.5,
+    "poc": 1659.450625,
+    "vah": 1677.13375,
+    "val": 1622.9055,
+    "rsi": 65.515907,
+    "vol_rel": 1.078341,
+    "atr": 16.787486,
+    "puntos": 2,
     "motivos": [
-     "sacudida con volumen alto (2.2x): esperar test"
+     "RSI sobrecompra (66)"
     ]
    },
    "senal_activa": null
@@ -1023,25 +1023,44 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-01T02:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-01T08:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 6.197,
-    "nivel": 6.219,
+    "cierre": 6.165,
+    "nivel": 6.293,
     "extremo": 6.293,
     "poc": 6.007637,
-    "vah": 6.1696,
-    "val": 5.876525,
-    "rsi": 63.319804,
-    "vol_rel": 0.625143,
-    "atr": 0.10562,
+    "vah": 6.26215,
+    "val": 5.938225,
+    "rsi": 57.202963,
+    "vol_rel": 0.46642,
+    "atr": 0.097918,
     "puntos": 3,
     "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.6x)"
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.5x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-01T08:00:00Z",
+    "tipo": "test_upthrust",
+    "direccion": -1,
+    "cierre": 6.165,
+    "nivel": 6.293,
+    "extremo": 6.293,
+    "poc": 6.007637,
+    "vah": 6.26215,
+    "val": 5.938225,
+    "rsi": 57.202963,
+    "vol_rel": 0.46642,
+    "atr": 0.097918,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.5x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "inj",
@@ -1221,7 +1240,7 @@
      "retesteo del máximo con menos volumen",
      "volumen seco (0.2x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
