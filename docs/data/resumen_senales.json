@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T23:21:59Z",
+ "generado": "2026-12-01T00:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -133,26 +133,7 @@
      "perforación sin volumen (0.1x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-11-30T08:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 7332.5,
-    "nivel": 7361.5,
-    "extremo": 7374.5,
-    "poc": 7189.59375,
-    "vah": 7318.4375,
-    "val": 7060.75,
-    "rsi": 58.499325,
-    "vol_rel": 0.269646,
-    "atr": 62.983891,
-    "puntos": 3,
-    "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.1x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "sp500",
@@ -595,25 +576,44 @@
     "hasta": "2026-10-21"
    },
    "ultima_senal": {
-    "fecha": "2026-11-23T12:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 62900.01,
-    "nivel": 64393.07,
-    "extremo": 64600.0,
-    "poc": 64883.591875,
-    "vah": 65570.9575,
-    "val": 60072.0325,
-    "rsi": 59.666542,
-    "vol_rel": 1.681259,
-    "atr": 1461.593377,
-    "puntos": 2,
+    "fecha": "2026-11-30T20:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 59609.79,
+    "nivel": 58104.82,
+    "extremo": 57870.64,
+    "poc": 59339.320375,
+    "vah": 60757.877,
+    "val": 58660.88025,
+    "rsi": 48.861203,
+    "vol_rel": 1.305183,
+    "atr": 1103.69915,
+    "puntos": 3,
     "motivos": [
-     "nivel en zona de volumen (POC del perfil anclado)",
-     "sacudida con volumen alto (1.7x): esperar test"
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "absorción: vuelta con volumen alto (1.3x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-11-30T20:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 59609.79,
+    "nivel": 58104.82,
+    "extremo": 57870.64,
+    "poc": 59339.320375,
+    "vah": 60757.877,
+    "val": 58660.88025,
+    "rsi": 48.861203,
+    "vol_rel": 1.305183,
+    "atr": 1103.69915,
+    "puntos": 3,
+    "motivos": [
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "absorción: vuelta con volumen alto (1.3x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "btc",
