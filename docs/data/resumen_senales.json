@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T12:21:57Z",
+ "generado": "2026-12-02T13:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -490,7 +490,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 85,
     "aciertos_pct": 38.8,
@@ -1041,7 +1041,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.4x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
