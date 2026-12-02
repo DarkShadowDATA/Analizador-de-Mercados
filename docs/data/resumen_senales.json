@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T07:21:52Z",
+ "generado": "2026-12-02T08:21:53Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -138,7 +138,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1d",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 25,
     "aciertos_pct": 52.0,
@@ -301,7 +301,7 @@
      "RSI sobrecompra (66)",
      "perforación sin volumen (0.6x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -361,7 +361,7 @@
    "mercado": "oro",
    "nombre": "Oro",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 67,
     "aciertos_pct": 47.8,
@@ -509,7 +509,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 85,
     "aciertos_pct": 38.8,
@@ -671,7 +671,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 70,
     "aciertos_pct": 38.6,
@@ -1024,22 +1024,22 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-01T20:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 6.225,
-    "nivel": 6.309,
-    "extremo": 6.309,
-    "poc": 6.211438,
-    "vah": 6.2691,
-    "val": 5.989025,
-    "rsi": 56.367703,
-    "vol_rel": 0.445751,
-    "atr": 0.096829,
-    "puntos": 3,
+    "fecha": "2026-12-02T07:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 5.96,
+    "nivel": 5.948,
+    "extremo": 5.94,
+    "poc": 5.964313,
+    "vah": 6.23615,
+    "val": 5.9396,
+    "rsi": 38.470905,
+    "vol_rel": 5.121276,
+    "atr": 0.074605,
+    "puntos": 2,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.4x)"
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "sacudida con volumen alto (5.1x): esperar test"
     ]
    },
    "senal_activa": null
