@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T11:21:51Z",
+ "generado": "2026-12-02T12:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -283,26 +283,7 @@
      "perforación sin volumen (0.6x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-01T20:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 27487.25,
-    "nivel": 27589.0,
-    "extremo": 27613.25,
-    "poc": 27063.778125,
-    "vah": 27290.03125,
-    "val": 25932.5125,
-    "rsi": 65.664258,
-    "vol_rel": 0.604256,
-    "atr": 300.068546,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobrecompra (66)",
-     "perforación sin volumen (0.6x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "nasdaq100",
@@ -509,7 +490,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 85,
     "aciertos_pct": 38.8,
@@ -671,7 +652,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 70,
     "aciertos_pct": 38.6,
@@ -1024,25 +1005,44 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-02T07:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-02T11:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 5.96,
-    "nivel": 5.948,
+    "cierre": 6.081,
+    "nivel": 5.94,
     "extremo": 5.94,
     "poc": 5.964313,
     "vah": 6.23615,
     "val": 5.9396,
-    "rsi": 38.470905,
-    "vol_rel": 5.121276,
-    "atr": 0.074605,
-    "puntos": 2,
+    "rsi": 52.247106,
+    "vol_rel": 0.437741,
+    "atr": 0.076035,
+    "puntos": 3,
     "motivos": [
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (5.1x): esperar test"
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.4x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-02T11:00:00Z",
+    "tipo": "test_spring",
+    "direccion": 1,
+    "cierre": 6.081,
+    "nivel": 5.94,
+    "extremo": 5.94,
+    "poc": 5.964313,
+    "vah": 6.23615,
+    "val": 5.9396,
+    "rsi": 52.247106,
+    "vol_rel": 0.437741,
+    "atr": 0.076035,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.4x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "inj",
