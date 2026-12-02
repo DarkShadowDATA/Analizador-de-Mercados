@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T08:57:56Z",
+ "generado": "2026-12-02T09:21:59Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -138,7 +138,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1d",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 25,
     "aciertos_pct": 52.0,
@@ -509,7 +509,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 85,
     "aciertos_pct": 38.8,
