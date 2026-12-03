@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T22:21:56Z",
+ "generado": "2026-12-03T23:21:53Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -842,25 +842,44 @@
     "hasta": "2026-11-27"
    },
    "ultima_senal": {
-    "fecha": "2026-12-03T16:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-03T22:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 0.07265,
-    "nivel": 0.0749,
+    "cierre": 0.0738,
+    "nivel": 0.07501,
     "extremo": 0.07501,
-    "poc": 0.072694,
-    "vah": 0.073343,
-    "val": 0.069823,
-    "rsi": 51.702968,
-    "vol_rel": 0.4713,
-    "atr": 0.002052,
+    "poc": 0.071768,
+    "vah": 0.073157,
+    "val": 0.069453,
+    "rsi": 55.821121,
+    "vol_rel": 0.316407,
+    "atr": 0.001991,
     "puntos": 3,
     "motivos": [
-     "divergencia de RSI",
-     "perforación sin volumen (0.5x)"
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.3x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-03T22:00:00Z",
+    "tipo": "test_upthrust",
+    "direccion": -1,
+    "cierre": 0.0738,
+    "nivel": 0.07501,
+    "extremo": 0.07501,
+    "poc": 0.071768,
+    "vah": 0.073157,
+    "val": 0.069453,
+    "rsi": 55.821121,
+    "vol_rel": 0.316407,
+    "atr": 0.001991,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.3x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "op",
@@ -1134,7 +1153,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 115,
     "aciertos_pct": 37.4,
