@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T13:21:54Z",
+ "generado": "2026-12-03T14:22:00Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -61,21 +61,21 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-03T10:00:00Z",
+    "fecha": "2026-12-03T13:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 7363.5,
-    "nivel": 7360.0,
-    "extremo": 7353.0,
-    "poc": 7422.265625,
-    "vah": 7431.85625,
-    "val": 7406.28125,
-    "rsi": 36.237603,
-    "vol_rel": 0.40731,
-    "atr": 19.556763,
+    "cierre": 7360.5,
+    "nivel": 7333.75,
+    "extremo": 7315.5,
+    "poc": 7421.371875,
+    "vah": 7432.1125,
+    "val": 7404.49375,
+    "rsi": 41.77919,
+    "vol_rel": 1.262331,
+    "atr": 22.183932,
     "puntos": 2,
     "motivos": [
-     "perforación sin volumen (0.4x)"
+     "RSI sobreventa (28)"
     ]
    },
    "senal_activa": null
@@ -210,43 +210,43 @@
     "hasta": "2026-12-03"
    },
    "ultima_senal": {
-    "fecha": "2026-12-03T10:00:00Z",
+    "fecha": "2026-12-03T13:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 27247.75,
-    "nivel": 27193.0,
-    "extremo": 27177.0,
-    "poc": 27444.203125,
-    "vah": 27536.90625,
-    "val": 27307.875,
-    "rsi": 41.881725,
-    "vol_rel": 0.60126,
-    "atr": 134.795254,
+    "cierre": 27268.0,
+    "nivel": 27087.75,
+    "extremo": 27012.0,
+    "poc": 27455.421875,
+    "vah": 27553.125,
+    "val": 27297.59375,
+    "rsi": 46.215509,
+    "vol_rel": 1.39124,
+    "atr": 143.885358,
     "puntos": 3,
     "motivos": [
-     "divergencia de RSI",
-     "perforación sin volumen (0.6x)"
+     "RSI sobreventa (35)",
+     "absorción: vuelta con volumen alto (1.4x)"
     ]
    },
    "senal_activa": {
-    "fecha": "2026-12-03T10:00:00Z",
+    "fecha": "2026-12-03T13:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 27247.75,
-    "nivel": 27193.0,
-    "extremo": 27177.0,
-    "poc": 27444.203125,
-    "vah": 27536.90625,
-    "val": 27307.875,
-    "rsi": 41.881725,
-    "vol_rel": 0.60126,
-    "atr": 134.795254,
+    "cierre": 27268.0,
+    "nivel": 27087.75,
+    "extremo": 27012.0,
+    "poc": 27455.421875,
+    "vah": 27553.125,
+    "val": 27297.59375,
+    "rsi": 46.215509,
+    "vol_rel": 1.39124,
+    "atr": 143.885358,
     "puntos": 3,
     "motivos": [
-     "divergencia de RSI",
-     "perforación sin volumen (0.6x)"
+     "RSI sobreventa (35)",
+     "absorción: vuelta con volumen alto (1.4x)"
     ],
-    "velas_desde": 2
+    "velas_desde": 0
    }
   },
   {
@@ -992,7 +992,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 105,
     "aciertos_pct": 30.5,
