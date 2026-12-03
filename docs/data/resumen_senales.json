@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T02:21:52Z",
+ "generado": "2026-12-03T03:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -125,7 +125,7 @@
     "vah": 7438.25,
     "val": 7198.98125,
     "rsi": 54.697889,
-    "vol_rel": 1.088082,
+    "vol_rel": 1.035841,
     "atr": 46.183106,
     "puntos": 2,
     "motivos": [
@@ -265,25 +265,44 @@
     "hasta": "2026-12-01"
    },
    "ultima_senal": {
-    "fecha": "2026-12-01T20:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-02T20:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 27487.25,
-    "nivel": 27589.0,
+    "cierre": 27203.25,
+    "nivel": 27613.25,
     "extremo": 27613.25,
-    "poc": 27063.778125,
-    "vah": 27290.03125,
-    "val": 25932.5125,
-    "rsi": 65.664258,
-    "vol_rel": 0.604256,
-    "atr": 300.068546,
+    "poc": 27451.640625,
+    "vah": 27548.60625,
+    "val": 26126.44375,
+    "rsi": 53.829349,
+    "vol_rel": 0.666701,
+    "atr": 281.063017,
     "puntos": 3,
     "motivos": [
-     "RSI sobrecompra (66)",
-     "perforación sin volumen (0.6x)"
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.7x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-02T20:00:00Z",
+    "tipo": "test_upthrust",
+    "direccion": -1,
+    "cierre": 27203.25,
+    "nivel": 27613.25,
+    "extremo": 27613.25,
+    "poc": 27451.640625,
+    "vah": 27548.60625,
+    "val": 26126.44375,
+    "rsi": 53.829349,
+    "vol_rel": 0.666701,
+    "atr": 281.063017,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.7x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "nasdaq100",
@@ -382,7 +401,7 @@
     "vah": 3680.98,
     "val": 3619.82,
     "rsi": 66.998508,
-    "vol_rel": 4.744583,
+    "vol_rel": 4.739007,
     "atr": 18.742849,
     "puntos": 2,
     "motivos": [
@@ -975,7 +994,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 105,
     "aciertos_pct": 30.5,
@@ -1205,7 +1224,7 @@
      "nivel en zona de volumen (VAH del perfil anclado)",
      "perforación sin volumen (0.5x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
