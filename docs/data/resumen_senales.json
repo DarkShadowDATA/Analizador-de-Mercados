@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T14:22:00Z",
+ "generado": "2026-12-03T15:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -246,7 +246,7 @@
      "RSI sobreventa (35)",
      "absorción: vuelta con volumen alto (1.4x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -861,22 +861,22 @@
     "hasta": "2026-11-27"
    },
    "ultima_senal": {
-    "fecha": "2026-12-03T12:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 0.06966,
-    "nivel": 0.06831,
-    "extremo": 0.0676,
-    "poc": 0.070601,
-    "vah": 0.072745,
-    "val": 0.069315,
-    "rsi": 38.157967,
-    "vol_rel": 2.360011,
-    "atr": 0.001875,
+    "fecha": "2026-12-03T14:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 0.07318,
+    "nivel": 0.07446,
+    "extremo": 0.07474,
+    "poc": 0.072687,
+    "vah": 0.073312,
+    "val": 0.069742,
+    "rsi": 55.248886,
+    "vol_rel": 1.544353,
+    "atr": 0.002017,
     "puntos": 2,
     "motivos": [
      "divergencia de RSI",
-     "sacudida con volumen alto (2.4x): esperar test"
+     "sacudida con volumen alto (1.5x): esperar test"
     ]
    },
    "senal_activa": null
