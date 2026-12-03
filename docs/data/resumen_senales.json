@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T04:21:56Z",
+ "generado": "2026-12-03T05:21:48Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -994,7 +994,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 105,
     "aciertos_pct": 30.5,
@@ -1024,25 +1024,46 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-02T11:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 6.081,
-    "nivel": 5.94,
-    "extremo": 5.94,
-    "poc": 5.964313,
-    "vah": 6.23615,
-    "val": 5.9396,
-    "rsi": 52.247106,
-    "vol_rel": 0.437741,
-    "atr": 0.076035,
+    "fecha": "2026-12-03T04:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 6.121,
+    "nivel": 6.242,
+    "extremo": 6.253,
+    "poc": 6.112813,
+    "vah": 6.23625,
+    "val": 6.019,
+    "rsi": 51.992217,
+    "vol_rel": 1.393961,
+    "atr": 0.094877,
     "puntos": 3,
     "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.4x)"
+     "divergencia de RSI",
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "sacudida con volumen alto (1.4x): esperar test"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-03T04:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 6.121,
+    "nivel": 6.242,
+    "extremo": 6.253,
+    "poc": 6.112813,
+    "vah": 6.23625,
+    "val": 6.019,
+    "rsi": 51.992217,
+    "vol_rel": 1.393961,
+    "atr": 0.094877,
+    "puntos": 3,
+    "motivos": [
+     "divergencia de RSI",
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "sacudida con volumen alto (1.4x): esperar test"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "inj",
@@ -1103,7 +1124,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1d",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 6,
     "aciertos_pct": 16.7,
@@ -1205,27 +1226,7 @@
      "perforación sin volumen (0.5x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-03T01:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 216.6,
-    "nivel": 217.2,
-    "extremo": 217.6,
-    "poc": 214.2125,
-    "vah": 217.1,
-    "val": 213.6,
-    "rsi": 59.376612,
-    "vol_rel": 0.510947,
-    "atr": 1.88617,
-    "puntos": 4,
-    "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.5x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "bch",
@@ -1339,7 +1340,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 97,
     "aciertos_pct": 40.2,
