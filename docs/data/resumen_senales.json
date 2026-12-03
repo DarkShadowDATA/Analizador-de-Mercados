@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T17:42:12Z",
+ "generado": "2026-12-03T18:21:59Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -878,7 +878,7 @@
      "divergencia de RSI",
      "perforación sin volumen (0.5x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -992,7 +992,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 105,
     "aciertos_pct": 30.5,
