@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T15:21:57Z",
+ "generado": "2026-12-03T16:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -137,7 +137,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1d",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 25,
     "aciertos_pct": 52.0,
@@ -246,7 +246,7 @@
      "RSI sobreventa (35)",
      "absorción: vuelta con volumen alto (1.4x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -861,22 +861,21 @@
     "hasta": "2026-11-27"
    },
    "ultima_senal": {
-    "fecha": "2026-12-03T14:00:00Z",
+    "fecha": "2026-12-03T15:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 0.07318,
-    "nivel": 0.07446,
-    "extremo": 0.07474,
-    "poc": 0.072687,
-    "vah": 0.073312,
-    "val": 0.069742,
-    "rsi": 55.248886,
-    "vol_rel": 1.544353,
-    "atr": 0.002017,
+    "cierre": 0.07462,
+    "nivel": 0.07474,
+    "extremo": 0.0749,
+    "poc": 0.072801,
+    "vah": 0.073257,
+    "val": 0.06979,
+    "rsi": 60.29891,
+    "vol_rel": 0.867715,
+    "atr": 0.002028,
     "puntos": 2,
     "motivos": [
-     "divergencia de RSI",
-     "sacudida con volumen alto (1.5x): esperar test"
+     "nivel en zona de volumen (VAH del perfil anclado)"
     ]
    },
    "senal_activa": null
@@ -1155,7 +1154,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 115,
     "aciertos_pct": 37.4,
@@ -1240,21 +1239,21 @@
     "hasta": "2026-10-22"
    },
    "ultima_senal": {
-    "fecha": "2026-11-23T12:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 207.8,
-    "nivel": 210.7,
-    "extremo": 212.9,
-    "poc": 207.34375,
-    "vah": 210.31,
-    "val": 192.5125,
-    "rsi": 60.941988,
-    "vol_rel": 3.104782,
-    "atr": 5.337334,
+    "fecha": "2026-12-03T12:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 209.3,
+    "nivel": 194.7,
+    "extremo": 191.0,
+    "poc": 213.34375,
+    "vah": 216.4375,
+    "val": 204.75,
+    "rsi": 49.019199,
+    "vol_rel": 3.059434,
+    "atr": 6.149936,
     "puntos": 2,
     "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
+     "divergencia de RSI",
      "sacudida con volumen alto (3.1x): esperar test"
     ]
    },
