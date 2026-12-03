@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T07:21:52Z",
+ "generado": "2026-12-03T08:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -301,7 +301,7 @@
      "retesteo del máximo con menos volumen",
      "volumen seco (0.7x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -1043,27 +1043,7 @@
      "sacudida con volumen alto (1.4x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-03T04:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 6.121,
-    "nivel": 6.242,
-    "extremo": 6.253,
-    "poc": 6.112813,
-    "vah": 6.23625,
-    "val": 6.019,
-    "rsi": 51.992217,
-    "vol_rel": 1.393961,
-    "atr": 0.094877,
-    "puntos": 3,
-    "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "sacudida con volumen alto (1.4x): esperar test"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "inj",
@@ -1124,7 +1104,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1d",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 6,
     "aciertos_pct": 16.7,
