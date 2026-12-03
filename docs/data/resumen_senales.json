@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T12:22:01Z",
+ "generado": "2026-12-03T13:21:54Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -182,32 +182,32 @@
    "tf": "1h",
    "tendencia": "alcista",
    "total": {
-    "operaciones": 84,
-    "aciertos_pct": 32.1,
-    "r_medio": -0.231,
-    "r_total": -19.41,
-    "factor_beneficio": 0.66,
-    "max_caida_r": 25.32,
-    "rentabilidad_pct": -18.1,
-    "max_caida_pct": 22.8,
-    "largos": 41,
+    "operaciones": 85,
+    "aciertos_pct": 31.8,
+    "r_medio": -0.241,
+    "r_total": -20.46,
+    "factor_beneficio": 0.65,
+    "max_caida_r": 26.37,
+    "rentabilidad_pct": -19.0,
+    "max_caida_pct": 23.6,
+    "largos": 42,
     "cortos": 43,
     "desde": "2024-07-22",
-    "hasta": "2026-11-29"
+    "hasta": "2026-12-03"
    },
    "ultimos_2_anios": {
-    "operaciones": 69,
-    "aciertos_pct": 30.4,
-    "r_medio": -0.339,
-    "r_total": -23.37,
-    "factor_beneficio": 0.54,
-    "max_caida_r": 23.37,
-    "rentabilidad_pct": -21.2,
-    "max_caida_pct": 21.2,
-    "largos": 34,
+    "operaciones": 70,
+    "aciertos_pct": 30.0,
+    "r_medio": -0.349,
+    "r_total": -24.43,
+    "factor_beneficio": 0.52,
+    "max_caida_r": 24.43,
+    "rentabilidad_pct": -22.0,
+    "max_caida_pct": 22.0,
+    "largos": 35,
     "cortos": 35,
     "desde": "2025-01-30",
-    "hasta": "2026-11-29"
+    "hasta": "2026-12-03"
    },
    "ultima_senal": {
     "fecha": "2026-12-03T10:00:00Z",
@@ -246,7 +246,7 @@
      "divergencia de RSI",
      "perforación sin volumen (0.6x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -831,7 +831,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 92,
     "aciertos_pct": 33.7,
@@ -861,23 +861,22 @@
     "hasta": "2026-11-27"
    },
    "ultima_senal": {
-    "fecha": "2026-11-28T06:00:00Z",
+    "fecha": "2026-12-03T12:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 0.0693,
-    "nivel": 0.069,
-    "extremo": 0.0683,
-    "poc": 0.070972,
-    "vah": 0.071548,
-    "val": 0.068604,
-    "rsi": 37.863188,
-    "vol_rel": 0.45909,
-    "atr": 0.000781,
-    "puntos": 3,
+    "cierre": 0.06966,
+    "nivel": 0.06831,
+    "extremo": 0.0676,
+    "poc": 0.070601,
+    "vah": 0.072745,
+    "val": 0.069315,
+    "rsi": 38.157967,
+    "vol_rel": 2.360011,
+    "atr": 0.001875,
+    "puntos": 2,
     "motivos": [
-     "RSI sobreventa (31)",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (1.9x): esperar test"
+     "divergencia de RSI",
+     "sacudida con volumen alto (2.4x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1103,7 +1102,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1d",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 6,
     "aciertos_pct": 16.7,
