@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T11:29:44Z",
+ "generado": "2026-12-03T12:22:01Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -246,7 +246,7 @@
      "divergencia de RSI",
      "perforación sin volumen (0.6x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -301,26 +301,7 @@
      "volumen seco (0.7x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-02T20:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 27203.25,
-    "nivel": 27613.25,
-    "extremo": 27613.25,
-    "poc": 27451.640625,
-    "vah": 27548.60625,
-    "val": 26126.44375,
-    "rsi": 53.829349,
-    "vol_rel": 0.666701,
-    "atr": 281.063017,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.7x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "nasdaq100",
