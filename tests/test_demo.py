@@ -106,3 +106,23 @@ def test_4h_tiene_prioridad_sobre_5m():
     cli = ClienteFalso(pos={"holdSide": "short", "total": "0.4"})
     demo.sincronizar_bitget(cli, E, [op()], backtest.ReglasBT(), reg)
     assert cli.llamadas[0] == "cerrar" and cli.llamadas[-1][0] == "abrir"
+
+
+def test_estrategia_apagada_no_abre_nuevas(monkeypatch):
+    monkeypatch.setattr(demo, "INICIO", "2025-01-01T00:00:00Z")
+    monkeypatch.setattr(demo, "CAMBIO", "2025-01-01T00:00:00Z")
+    todas = demo.operaciones_papel(demo.Estrategia("eth", "4h"), backtest.ReglasBT(), demo.senales.Parametros())
+    corte = todas[len(todas) // 2].fecha_senal
+    parte = demo.operaciones_papel(demo.Estrategia("eth", "4h", hasta=corte), backtest.ReglasBT(),
+                                   demo.senales.Parametros())
+    assert parte and all(o.fecha_senal < corte for o in parte)
+
+
+def test_dos_puntos_solo_desde_el_cambio(monkeypatch):
+    monkeypatch.setattr(demo, "INICIO", "2025-01-01T00:00:00Z")
+    monkeypatch.setattr(demo, "CAMBIO", "2100-01-01T00:00:00Z")
+    antes = demo.operaciones_papel(demo.Estrategia("eth", "4h"), backtest.ReglasBT(), demo.senales.Parametros())
+    assert antes and all(o.puntos >= 3 for o in antes)
+    monkeypatch.setattr(demo, "CAMBIO", "2025-01-01T00:00:00Z")
+    despues = demo.operaciones_papel(demo.Estrategia("eth", "4h"), backtest.ReglasBT(), demo.senales.Parametros())
+    assert any(o.puntos == 2 for o in despues)

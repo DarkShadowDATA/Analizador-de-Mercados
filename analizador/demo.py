@@ -28,6 +28,10 @@ from .mercados import por_id
 log = logging.getLogger(__name__)
 
 INICIO = "2026-11-23T00:00:00Z"   # lunes: las señales anteriores no cuentan
+# 3-dic-2026, decisión de Alejandro: se apaga el experimento de 5m y la 4H acepta señales de 2 puntos.
+# Las operaciones de antes de este momento se quedan como se hicieron (3 puntos, 5m incluido).
+CAMBIO = "2026-12-04T00:00:00Z"
+PUNTOS_ANTES = 3
 CAPITAL_INICIAL = 10_000.0
 DIR_DEMO = DIR_DATOS / "demo"
 ARCHIVO_LOG = DIR_DEMO / "bitget_log.json"
@@ -39,6 +43,7 @@ class Estrategia:
     tf: str
     bitget: str | None = None   # contrato de la demo de Bitget, si existe
     estrategia: str = "wyckoff"  # "wyckoff" (4H, la que dio ventaja) o "asia" (experimento de 5m)
+    hasta: str | None = None    # sin señales nuevas desde esta fecha (estrategia apagada)
 
     @property
     def prioridad(self) -> int:
@@ -62,9 +67,12 @@ CARTERA = [
     Estrategia("bch", "4h"),
     Estrategia("sui", "4h"),
     # 22-nov-2026, decisión de Alejandro: experimento de 5m para tener operaciones diarias.
-    # El backtest de 1 año da -0,26 a -0,37R por operación: se mide en vivo, no se espera ganancia.
-    Estrategia("eth", "5m", bitget="SETHSUSDT", estrategia="asia"),
-    Estrategia("btc", "5m", bitget="SBTCSUSDT", estrategia="asia"),
+    # 3-dic-2026: APAGADO. 10 días en papel: 19 operaciones, -14 %. Ninguna de unas 40 variantes
+    # (stop mayor, RSI, volumen, tendencia, horario, orden límite, máx/mín del día anterior, 15m-1h)
+    # gana tras comisiones en 1 año de BTC/ETH; sin comisiones queda en ~0R. Se deja en la lista para
+    # que sus operaciones pasadas sigan en la web.
+    Estrategia("eth", "5m", bitget="SETHSUSDT", estrategia="asia", hasta=CAMBIO),
+    Estrategia("btc", "5m", bitget="SBTCSUSDT", estrategia="asia", hasta=CAMBIO),
 ]
 
 
@@ -74,13 +82,16 @@ def operaciones_papel(e: Estrategia, reglas: backtest.ReglasBT, params: senales.
     df = cargar(e.mercado, e.tf)
     if df.empty:
         return []
+    hasta = pd.Timestamp(e.hasta) if e.hasta else None
     if e.estrategia == "asia":
-        return rango_asia.simular(df, INICIO, ahora=ahora)
+        ops = rango_asia.simular(df, INICIO, ahora=ahora)
+        return [op for op in ops if hasta is None or pd.Timestamp(op.fecha_senal) < hasta]
     x = indicadores.calcular(df)
     cerr = solo_cerradas(df, e.tf, ahora)
     lista = senales.detectar(cerr, params, x.loc[cerr.index])
-    inicio = pd.Timestamp(INICIO)
-    nuevas = [s for s in lista if s.fecha >= inicio]
+    inicio, cambio = pd.Timestamp(INICIO), pd.Timestamp(CAMBIO)
+    nuevas = [s for s in lista if s.fecha >= inicio and (hasta is None or s.fecha < hasta)
+              and (s.fecha >= cambio or s.puntos >= PUNTOS_ANTES)]
     # Se simula sobre todas las velas (incluida la abierta) para entrar en cuanto abre la siguiente
     return backtest.simular(df, nuevas, m.tipo, reglas)
 

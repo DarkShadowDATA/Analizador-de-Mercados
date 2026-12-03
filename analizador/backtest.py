@@ -26,7 +26,9 @@ COSTO_POR_LADO = {"cripto": 0.0008, "indice": 0.0002, "materia_prima": 0.0003}
 
 @dataclass
 class ReglasBT:
-    puntos_min: int = 3
+    # 3-dic-2026: 2 en vez de 3. En 4H, últimos 2 años: cripto 235 operaciones +0,25R (con 3: 131, +0,20R);
+    # índices y oro 71, +0,11R (con 3: 44, +0,06R). Casi el doble de operaciones sin perder ventaja.
+    puntos_min: int = 2
     filtro_tendencia: int = 200   # 0 = sin filtro
     colchon_atr: float = 1.0
     r_min: float = 1.0
