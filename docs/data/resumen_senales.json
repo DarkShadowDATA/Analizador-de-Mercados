@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T02:21:51Z",
+ "generado": "2026-12-04T03:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -137,7 +137,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1d",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 25,
     "aciertos_pct": 52.0,
@@ -1021,26 +1021,7 @@
      "volumen seco (0.3x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-03T23:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 6.299,
-    "nivel": 6.474,
-    "extremo": 6.474,
-    "poc": 5.950812,
-    "vah": 6.2457,
-    "val": 5.846175,
-    "rsi": 57.173698,
-    "vol_rel": 0.265547,
-    "atr": 0.170338,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.3x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "inj",
