@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T06:21:49Z",
+ "generado": "2026-12-04T07:21:45Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -210,25 +210,44 @@
     "hasta": "2026-12-03"
    },
    "ultima_senal": {
-    "fecha": "2026-12-03T13:00:00Z",
+    "fecha": "2026-12-04T06:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 27268.0,
-    "nivel": 27087.75,
-    "extremo": 27012.0,
-    "poc": 27455.421875,
-    "vah": 27553.125,
-    "val": 27297.59375,
-    "rsi": 46.215509,
-    "vol_rel": 1.384504,
-    "atr": 143.885358,
+    "cierre": 27080.75,
+    "nivel": 27012.0,
+    "extremo": 26931.25,
+    "poc": 27609.68125,
+    "vah": 27771.2125,
+    "val": 27383.5375,
+    "rsi": 39.213373,
+    "vol_rel": 0.325637,
+    "atr": 167.074537,
     "puntos": 3,
     "motivos": [
-     "RSI sobreventa (35)",
-     "absorción: vuelta con volumen alto (1.4x)"
+     "RSI sobreventa (33)",
+     "perforación sin volumen (0.3x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-04T06:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 27080.75,
+    "nivel": 27012.0,
+    "extremo": 26931.25,
+    "poc": 27609.68125,
+    "vah": 27771.2125,
+    "val": 27383.5375,
+    "rsi": 39.213373,
+    "vol_rel": 0.325637,
+    "atr": 167.074537,
+    "puntos": 3,
+    "motivos": [
+     "RSI sobreventa (33)",
+     "perforación sin volumen (0.3x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "nasdaq100",
