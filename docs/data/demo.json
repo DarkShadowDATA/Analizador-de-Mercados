@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T10:36:03Z",
+ "generado": "2026-12-05T10:41:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -585,6 +585,21 @@
      "motivo_salida": "stop",
      "r": -1.238,
      "barras": 116
+    },
+    {
+     "tipo": "spring_asia",
+     "direccion": 1,
+     "puntos": 0,
+     "fecha_senal": "2026-12-05T10:35:00Z",
+     "fecha_entrada": "2026-12-05T10:40:00Z",
+     "fecha_salida": "2026-12-05T10:40:00Z",
+     "entrada": 44829.26,
+     "stop": 41948.709731,
+     "objetivo": 45937.44,
+     "salida": 44609.7,
+     "motivo_salida": "abierta",
+     "r": 0.0,
+     "barras": 1
     }
    ],
    "metricas": {
