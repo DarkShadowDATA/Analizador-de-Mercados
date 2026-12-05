@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T23:13:58Z",
+ "actualizado": "2026-12-05T23:21:45Z",
  "temporalidades": [
   "1h",
   "4h",
@@ -123,8 +123,8 @@
      "fuente": "Bitget BTCUSDT"
     }
    },
-   "ultimo": 43074.32,
-   "cambio_pct": -5.33
+   "ultimo": 42787.77,
+   "cambio_pct": -5.96
   },
   {
    "id": "eth",
@@ -153,8 +153,8 @@
      "fuente": "Bitget ETHUSDT"
     }
    },
-   "ultimo": 1330.2,
-   "cambio_pct": -5.97
+   "ultimo": 1321.43,
+   "cambio_pct": -6.59
   },
   {
    "id": "op",
@@ -183,8 +183,8 @@
      "fuente": "Bitget OPUSDT"
     }
    },
-   "ultimo": 0.0612,
-   "cambio_pct": -1.37
+   "ultimo": 0.0608,
+   "cambio_pct": -1.95
   },
   {
    "id": "inj",
@@ -213,8 +213,8 @@
      "fuente": "Bitget INJUSDT"
     }
    },
-   "ultimo": 4.901,
-   "cambio_pct": -4.11
+   "ultimo": 4.849,
+   "cambio_pct": -5.13
   },
   {
    "id": "bch",
@@ -243,8 +243,8 @@
      "fuente": "Bitget BCHUSDT"
     }
    },
-   "ultimo": 156.4,
-   "cambio_pct": -9.39
+   "ultimo": 156.1,
+   "cambio_pct": -9.56
   },
   {
    "id": "sui",
@@ -273,8 +273,8 @@
      "fuente": "Bitget SUIUSDT"
     }
    },
-   "ultimo": 0.5578,
-   "cambio_pct": 0.32
+   "ultimo": 0.5543,
+   "cambio_pct": -0.31
   }
  ]
 }
