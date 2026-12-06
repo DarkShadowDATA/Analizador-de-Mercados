@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T08:21:56Z",
+ "generado": "2026-12-06T09:21:51Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1047,23 +1047,21 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-04T20:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 6.082,
-    "nivel": 5.937,
-    "extremo": 5.918,
-    "poc": 6.16125,
-    "vah": 6.3628,
-    "val": 6.0848,
-    "rsi": 45.718789,
-    "vol_rel": 1.523679,
-    "atr": 0.155552,
-    "puntos": 3,
+    "fecha": "2026-12-06T08:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 5.071,
+    "nivel": 5.114,
+    "extremo": 5.136,
+    "poc": 4.891687,
+    "vah": 5.05125,
+    "val": 4.689575,
+    "rsi": 56.079738,
+    "vol_rel": 0.939919,
+    "atr": 0.139552,
+    "puntos": 2,
     "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (1.5x): esperar test"
+     "nivel en zona de volumen (VAH del perfil anclado)"
     ]
    },
    "senal_activa": null
@@ -1373,25 +1371,44 @@
     "hasta": "2026-11-23"
    },
    "ultima_senal": {
-    "fecha": "2026-12-04T20:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 0.6156,
-    "nivel": 0.6012,
-    "extremo": 0.596,
-    "poc": 0.636648,
-    "vah": 0.65798,
-    "val": 0.62088,
-    "rsi": 40.918185,
-    "vol_rel": 1.62274,
-    "atr": 0.01401,
-    "puntos": 2,
+    "fecha": "2026-12-06T08:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 0.5672,
+    "nivel": 0.5732,
+    "extremo": 0.5751,
+    "poc": 0.564416,
+    "vah": 0.569272,
+    "val": 0.534307,
+    "rsi": 51.264841,
+    "vol_rel": 0.321432,
+    "atr": 0.012587,
+    "puntos": 3,
     "motivos": [
-     "divergencia de RSI",
-     "sacudida con volumen alto (1.6x): esperar test"
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "perforación sin volumen (0.3x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-06T08:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 0.5672,
+    "nivel": 0.5732,
+    "extremo": 0.5751,
+    "poc": 0.564416,
+    "vah": 0.569272,
+    "val": 0.534307,
+    "rsi": 51.264841,
+    "vol_rel": 0.321432,
+    "atr": 0.012587,
+    "puntos": 3,
+    "motivos": [
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "perforación sin volumen (0.3x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "sui",
