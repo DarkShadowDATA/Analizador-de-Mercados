@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T15:21:58Z",
+ "generado": "2026-12-06T16:21:51Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -761,7 +761,7 @@
      "nivel en zona de volumen (VAH del perfil anclado)",
      "absorción: vuelta con volumen alto (1.5x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -1101,7 +1101,7 @@
      "RSI sobrecompra (67)",
      "absorción: vuelta con volumen alto (1.5x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -1218,32 +1218,32 @@
    "tf": "1h",
    "tendencia": "bajista",
    "total": {
-    "operaciones": 115,
-    "aciertos_pct": 37.4,
-    "r_medio": -0.135,
-    "r_total": -15.47,
-    "factor_beneficio": 0.79,
-    "max_caida_r": 20.53,
-    "rentabilidad_pct": -15.1,
-    "max_caida_pct": 19.2,
-    "largos": 62,
-    "cortos": 53,
-    "desde": "2024-12-02",
-    "hasta": "2026-11-29"
-   },
-   "ultimos_2_anios": {
-    "operaciones": 114,
-    "aciertos_pct": 36.8,
-    "r_medio": -0.144,
-    "r_total": -16.44,
+    "operaciones": 116,
+    "aciertos_pct": 37.1,
+    "r_medio": -0.142,
+    "r_total": -16.52,
     "factor_beneficio": 0.78,
     "max_caida_r": 20.53,
-    "rentabilidad_pct": -15.9,
+    "rentabilidad_pct": -16.0,
+    "max_caida_pct": 19.2,
+    "largos": 62,
+    "cortos": 54,
+    "desde": "2024-12-02",
+    "hasta": "2026-12-06"
+   },
+   "ultimos_2_anios": {
+    "operaciones": 115,
+    "aciertos_pct": 36.5,
+    "r_medio": -0.152,
+    "r_total": -17.49,
+    "factor_beneficio": 0.77,
+    "max_caida_r": 20.53,
+    "rentabilidad_pct": -16.8,
     "max_caida_pct": 19.2,
     "largos": 61,
-    "cortos": 53,
+    "cortos": 54,
     "desde": "2024-12-09",
-    "hasta": "2026-11-29"
+    "hasta": "2026-12-06"
    },
    "ultima_senal": {
     "fecha": "2026-12-06T13:00:00Z",
@@ -1282,7 +1282,7 @@
      "RSI sobrecompra (67)",
      "nivel en zona de volumen (VAH del perfil anclado)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -1427,21 +1427,21 @@
     "hasta": "2026-12-06"
    },
    "ultima_senal": {
-    "fecha": "2026-12-06T11:00:00Z",
+    "fecha": "2026-12-06T15:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 0.5793,
-    "nivel": 0.5794,
-    "extremo": 0.583,
-    "poc": 0.56481,
-    "vah": 0.57016,
-    "val": 0.53592,
-    "rsi": 57.93886,
-    "vol_rel": 0.805914,
-    "atr": 0.011906,
+    "cierre": 0.5981,
+    "nivel": 0.6005,
+    "extremo": 0.6033,
+    "poc": 0.564911,
+    "vah": 0.57153,
+    "val": 0.531817,
+    "rsi": 65.916073,
+    "vol_rel": 1.201617,
+    "atr": 0.0123,
     "puntos": 2,
     "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)"
+     "RSI sobrecompra (66)"
     ]
    },
    "senal_activa": null
