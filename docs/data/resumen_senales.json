@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T14:21:55Z",
+ "generado": "2026-12-06T15:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -761,7 +761,7 @@
      "nivel en zona de volumen (VAH del perfil anclado)",
      "absorción: vuelta con volumen alto (1.5x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -1101,7 +1101,7 @@
      "RSI sobrecompra (67)",
      "absorción: vuelta con volumen alto (1.5x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -1282,7 +1282,7 @@
      "RSI sobrecompra (67)",
      "nivel en zona de volumen (VAH del perfil anclado)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
