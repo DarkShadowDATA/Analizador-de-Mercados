@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T01:21:51Z",
+ "generado": "2026-12-07T02:21:54Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -31,7 +31,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 76,
     "aciertos_pct": 36.8,
@@ -180,34 +180,34 @@
    "mercado": "nasdaq100",
    "nombre": "Nasdaq 100",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
-    "operaciones": 86,
-    "aciertos_pct": 32.6,
-    "r_medio": -0.227,
-    "r_total": -19.49,
-    "factor_beneficio": 0.67,
-    "max_caida_r": 26.37,
-    "rentabilidad_pct": -18.2,
-    "max_caida_pct": 23.6,
-    "largos": 43,
+    "operaciones": 87,
+    "aciertos_pct": 32.2,
+    "r_medio": -0.236,
+    "r_total": -20.52,
+    "factor_beneficio": 0.66,
+    "max_caida_r": 26.44,
+    "rentabilidad_pct": -19.1,
+    "max_caida_pct": 23.7,
+    "largos": 44,
     "cortos": 43,
     "desde": "2024-07-22",
-    "hasta": "2026-12-03"
+    "hasta": "2026-12-07"
    },
    "ultimos_2_anios": {
-    "operaciones": 71,
-    "aciertos_pct": 31.0,
-    "r_medio": -0.33,
-    "r_total": -23.45,
-    "factor_beneficio": 0.54,
-    "max_caida_r": 24.43,
-    "rentabilidad_pct": -21.3,
-    "max_caida_pct": 22.0,
-    "largos": 36,
+    "operaciones": 72,
+    "aciertos_pct": 30.6,
+    "r_medio": -0.34,
+    "r_total": -24.49,
+    "factor_beneficio": 0.53,
+    "max_caida_r": 24.49,
+    "rentabilidad_pct": -22.1,
+    "max_caida_pct": 22.1,
+    "largos": 37,
     "cortos": 35,
     "desde": "2025-01-30",
-    "hasta": "2026-12-03"
+    "hasta": "2026-12-07"
    },
    "ultima_senal": {
     "fecha": "2026-12-04T20:00:00Z",
@@ -407,7 +407,7 @@
      "divergencia de RSI",
      "perforación sin volumen (0.6x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
