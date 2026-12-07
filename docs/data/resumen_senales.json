@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T00:21:56Z",
+ "generado": "2026-12-07T01:21:51Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -31,7 +31,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 76,
     "aciertos_pct": 36.8,
@@ -180,7 +180,7 @@
    "mercado": "nasdaq100",
    "nombre": "Nasdaq 100",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 86,
     "aciertos_pct": 32.6,
@@ -371,45 +371,43 @@
     "hasta": "2026-12-04"
    },
    "ultima_senal": {
-    "fecha": "2026-12-04T21:00:00Z",
+    "fecha": "2026-12-07T00:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 3783.3,
-    "nivel": 3814.8,
-    "extremo": 3821.8,
-    "poc": 3786.121229,
-    "vah": 3813.404995,
-    "val": 3721.05994,
-    "rsi": 60.849877,
-    "vol_rel": 0.372064,
-    "atr": 24.305798,
-    "puntos": 4,
+    "cierre": 3817.8999,
+    "nivel": 3843.2,
+    "extremo": 3847.8,
+    "poc": 3787.206219,
+    "vah": 3813.867483,
+    "val": 3712.06993,
+    "rsi": 64.346325,
+    "vol_rel": 0.602958,
+    "atr": 27.237652,
+    "puntos": 3,
     "motivos": [
      "divergencia de RSI",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.4x)"
+     "perforación sin volumen (0.6x)"
     ]
    },
    "senal_activa": {
-    "fecha": "2026-12-04T21:00:00Z",
+    "fecha": "2026-12-07T00:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 3783.3,
-    "nivel": 3814.8,
-    "extremo": 3821.8,
-    "poc": 3786.121229,
-    "vah": 3813.404995,
-    "val": 3721.05994,
-    "rsi": 60.849877,
-    "vol_rel": 0.372064,
-    "atr": 24.305798,
-    "puntos": 4,
+    "cierre": 3817.8999,
+    "nivel": 3843.2,
+    "extremo": 3847.8,
+    "poc": 3787.206219,
+    "vah": 3813.867483,
+    "val": 3712.06993,
+    "rsi": 64.346325,
+    "vol_rel": 0.602958,
+    "atr": 27.237652,
+    "puntos": 3,
     "motivos": [
      "divergencia de RSI",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.4x)"
+     "perforación sin volumen (0.6x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 0
    }
   },
   {
