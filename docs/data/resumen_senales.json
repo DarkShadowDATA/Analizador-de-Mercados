@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T19:21:59Z",
+ "generado": "2026-12-08T20:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -238,50 +238,49 @@
    "tf": "4h",
    "tendencia": "bajista",
    "total": {
-    "operaciones": 18,
-    "aciertos_pct": 38.9,
-    "r_medio": -0.041,
-    "r_total": -0.74,
-    "factor_beneficio": 0.94,
+    "operaciones": 19,
+    "aciertos_pct": 42.1,
+    "r_medio": 0.058,
+    "r_total": 1.11,
+    "factor_beneficio": 1.1,
     "max_caida_r": 4.1,
-    "rentabilidad_pct": -0.9,
+    "rentabilidad_pct": 0.9,
     "max_caida_pct": 4.0,
     "largos": 12,
-    "cortos": 6,
+    "cortos": 7,
     "desde": "2024-08-27",
-    "hasta": "2026-12-01"
+    "hasta": "2026-12-08"
    },
    "ultimos_2_anios": {
-    "operaciones": 17,
-    "aciertos_pct": 41.2,
-    "r_medio": 0.018,
-    "r_total": 0.3,
-    "factor_beneficio": 1.03,
+    "operaciones": 18,
+    "aciertos_pct": 44.4,
+    "r_medio": 0.119,
+    "r_total": 2.15,
+    "factor_beneficio": 1.21,
     "max_caida_r": 3.11,
-    "rentabilidad_pct": 0.1,
+    "rentabilidad_pct": 2.0,
     "max_caida_pct": 3.1,
     "largos": 11,
-    "cortos": 6,
+    "cortos": 7,
     "desde": "2025-01-16",
-    "hasta": "2026-12-01"
+    "hasta": "2026-12-08"
    },
    "ultima_senal": {
-    "fecha": "2026-12-07T20:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-08T16:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 26430.0,
-    "nivel": 26410.25,
+    "cierre": 26701.75,
+    "nivel": 26373.5,
     "extremo": 26373.5,
     "poc": 27066.871875,
-    "vah": 27723.61875,
+    "vah": 27654.4875,
     "val": 26548.3875,
-    "rsi": 36.283101,
-    "vol_rel": 0.676374,
-    "atr": 287.916955,
+    "rsi": 45.78223,
+    "vol_rel": 1.502115,
+    "atr": 270.384392,
     "puntos": 2,
     "motivos": [
-     "RSI sobreventa (35)",
-     "sacudida con volumen alto (1.6x): esperar test"
+     "retesteo del mínimo con menos volumen"
     ]
    },
    "senal_activa": null
