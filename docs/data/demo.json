@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T11:11:01Z",
+ "generado": "2026-12-08T11:16:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -438,6 +438,21 @@
      "motivo_salida": "stop",
      "r": -1.348,
      "barras": 4
+    },
+    {
+     "tipo": "upthrust_asia",
+     "direccion": -1,
+     "puntos": 0,
+     "fecha_senal": "2026-12-08T11:10:00Z",
+     "fecha_entrada": "2026-12-08T11:15:00Z",
+     "fecha_salida": "2026-12-08T11:15:00Z",
+     "entrada": 1456.4,
+     "stop": 1462.2256,
+     "objetivo": 1424.1,
+     "salida": 1457.51,
+     "motivo_salida": "abierta",
+     "r": 0.0,
+     "barras": 1
     }
    ],
    "metricas": {
