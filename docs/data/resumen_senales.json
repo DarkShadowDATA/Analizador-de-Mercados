@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T21:21:55Z",
+ "generado": "2026-12-09T22:22:00Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -61,22 +61,22 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-09T20:00:00Z",
+    "fecha": "2026-12-09T21:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 7264.5,
-    "nivel": 7185.0,
-    "extremo": 7163.25,
-    "poc": 7254.0,
-    "vah": 7272.15,
-    "val": 7219.35,
-    "rsi": 55.410868,
-    "vol_rel": 4.357912,
-    "atr": 30.4789,
+    "cierre": 7275.0,
+    "nivel": 7163.25,
+    "extremo": 7136.5,
+    "poc": 7253.578125,
+    "vah": 7271.4375,
+    "val": 7219.84375,
+    "rsi": 57.799213,
+    "vol_rel": 1.436069,
+    "atr": 39.641122,
     "puntos": 2,
     "motivos": [
      "divergencia de RSI",
-     "sacudida con volumen alto (4.4x): esperar test"
+     "sacudida con volumen alto (1.4x): esperar test"
     ]
    },
    "senal_activa": null
@@ -271,7 +271,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)",
      "sacudida con volumen alto (3.5x): esperar test"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -414,22 +414,21 @@
     "hasta": "2026-12-04"
    },
    "ultima_senal": {
-    "fecha": "2026-12-09T19:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 3815.3999,
-    "nivel": 3760.5,
-    "extremo": 3740.0,
-    "poc": 3804.83375,
-    "vah": 3816.275,
-    "val": 3783.2225,
-    "rsi": 56.980116,
-    "vol_rel": 6.445972,
-    "atr": 21.51829,
+    "fecha": "2026-12-09T21:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 3858.8,
+    "nivel": 3878.8999,
+    "extremo": 3881.2,
+    "poc": 3801.775,
+    "vah": 3821.19,
+    "val": 3775.3,
+    "rsi": 65.621258,
+    "vol_rel": 1.066255,
+    "atr": 28.893825,
     "puntos": 2,
     "motivos": [
-     "divergencia de RSI",
-     "sacudida con volumen alto (6.4x): esperar test"
+     "RSI sobrecompra (66)"
     ]
    },
    "senal_activa": null
@@ -886,25 +885,44 @@
     "hasta": "2026-11-27"
    },
    "ultima_senal": {
-    "fecha": "2026-12-09T12:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-09T21:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 0.06194,
-    "nivel": 0.0617,
+    "cierre": 0.06237,
+    "nivel": 0.06116,
     "extremo": 0.06116,
-    "poc": 0.066085,
-    "vah": 0.06687,
-    "val": 0.063872,
-    "rsi": 37.474797,
-    "vol_rel": 1.344088,
-    "atr": 0.000794,
+    "poc": 0.061988,
+    "vah": 0.065077,
+    "val": 0.0589,
+    "rsi": 49.903032,
+    "vol_rel": 0.457055,
+    "atr": 0.001095,
     "puntos": 3,
     "motivos": [
-     "RSI sobreventa (29)",
-     "absorción: vuelta con volumen alto (1.3x)"
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.5x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-09T21:00:00Z",
+    "tipo": "test_spring",
+    "direccion": 1,
+    "cierre": 0.06237,
+    "nivel": 0.06116,
+    "extremo": 0.06116,
+    "poc": 0.061988,
+    "vah": 0.065077,
+    "val": 0.0589,
+    "rsi": 49.903032,
+    "vol_rel": 0.457055,
+    "atr": 0.001095,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.5x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "op",
