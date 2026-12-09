@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T20:22:02Z",
+ "generado": "2026-12-09T21:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -61,46 +61,25 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-09T19:00:00Z",
+    "fecha": "2026-12-09T20:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 7231.75,
-    "nivel": 7212.0,
-    "extremo": 7185.0,
-    "poc": 7252.528125,
-    "vah": 7273.2,
-    "val": 7223.5875,
-    "rsi": 46.669258,
-    "vol_rel": 5.847861,
-    "atr": 24.746508,
-    "puntos": 3,
+    "cierre": 7264.5,
+    "nivel": 7185.0,
+    "extremo": 7163.25,
+    "poc": 7254.0,
+    "vah": 7272.15,
+    "val": 7219.35,
+    "rsi": 55.410868,
+    "vol_rel": 4.357912,
+    "atr": 30.4789,
+    "puntos": 2,
     "motivos": [
      "divergencia de RSI",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (5.8x): esperar test"
+     "sacudida con volumen alto (4.4x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-09T19:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 7231.75,
-    "nivel": 7212.0,
-    "extremo": 7185.0,
-    "poc": 7252.528125,
-    "vah": 7273.2,
-    "val": 7223.5875,
-    "rsi": 46.669258,
-    "vol_rel": 5.847861,
-    "atr": 24.746508,
-    "puntos": 3,
-    "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (5.8x): esperar test"
-    ],
-    "velas_desde": 0
-   }
+   "senal_activa": null
   },
   {
    "mercado": "sp500",
@@ -226,54 +205,74 @@
    "tf": "1h",
    "tendencia": "bajista",
    "total": {
-    "operaciones": 87,
-    "aciertos_pct": 32.2,
-    "r_medio": -0.236,
-    "r_total": -20.52,
-    "factor_beneficio": 0.66,
+    "operaciones": 88,
+    "aciertos_pct": 33.0,
+    "r_medio": -0.222,
+    "r_total": -19.55,
+    "factor_beneficio": 0.67,
     "max_caida_r": 26.44,
-    "rentabilidad_pct": -19.1,
+    "rentabilidad_pct": -18.3,
     "max_caida_pct": 23.7,
     "largos": 44,
-    "cortos": 43,
+    "cortos": 44,
     "desde": "2024-07-22",
-    "hasta": "2026-12-07"
+    "hasta": "2026-12-09"
    },
    "ultimos_2_anios": {
-    "operaciones": 72,
-    "aciertos_pct": 30.6,
-    "r_medio": -0.34,
-    "r_total": -24.49,
-    "factor_beneficio": 0.53,
+    "operaciones": 73,
+    "aciertos_pct": 31.5,
+    "r_medio": -0.322,
+    "r_total": -23.52,
+    "factor_beneficio": 0.55,
     "max_caida_r": 24.49,
-    "rentabilidad_pct": -22.1,
+    "rentabilidad_pct": -21.3,
     "max_caida_pct": 22.1,
     "largos": 37,
-    "cortos": 35,
+    "cortos": 36,
     "desde": "2025-01-30",
-    "hasta": "2026-12-07"
+    "hasta": "2026-12-09"
    },
    "ultima_senal": {
-    "fecha": "2026-12-09T16:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 26732.75,
-    "nivel": 26821.5,
-    "extremo": 26951.25,
-    "poc": 26655.153125,
-    "vah": 26763.48125,
-    "val": 26445.71875,
-    "rsi": 56.881449,
-    "vol_rel": 1.9795,
-    "atr": 132.21942,
-    "puntos": 4,
+    "fecha": "2026-12-09T20:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 26885.5,
+    "nivel": 26385.75,
+    "extremo": 26370.5,
+    "poc": 26653.615625,
+    "vah": 26806.0625,
+    "val": 26486.65,
+    "rsi": 62.061307,
+    "vol_rel": 3.482529,
+    "atr": 164.428496,
+    "puntos": 3,
     "motivos": [
-     "RSI sobrecompra (66)",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "absorción: vuelta con volumen alto (2.0x)"
+     "divergencia de RSI",
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "sacudida con volumen alto (3.5x): esperar test"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-09T20:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 26885.5,
+    "nivel": 26385.75,
+    "extremo": 26370.5,
+    "poc": 26653.615625,
+    "vah": 26806.0625,
+    "val": 26486.65,
+    "rsi": 62.061307,
+    "vol_rel": 3.482529,
+    "atr": 164.428496,
+    "puntos": 3,
+    "motivos": [
+     "divergencia de RSI",
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "sacudida con volumen alto (3.5x): esperar test"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "nasdaq100",
@@ -439,7 +438,7 @@
    "mercado": "oro",
    "nombre": "Oro",
    "tf": "4h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 11,
     "aciertos_pct": 45.5,
@@ -696,7 +695,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 71,
     "aciertos_pct": 38.0,
