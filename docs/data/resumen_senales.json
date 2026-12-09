@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T22:22:00Z",
+ "generado": "2026-12-09T23:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -71,7 +71,7 @@
     "vah": 7271.4375,
     "val": 7219.84375,
     "rsi": 57.799213,
-    "vol_rel": 1.436069,
+    "vol_rel": 1.440332,
     "atr": 39.641122,
     "puntos": 2,
     "motivos": [
@@ -203,7 +203,7 @@
    "mercado": "nasdaq100",
    "nombre": "Nasdaq 100",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 88,
     "aciertos_pct": 33.0,
@@ -424,7 +424,7 @@
     "vah": 3821.19,
     "val": 3775.3,
     "rsi": 65.621258,
-    "vol_rel": 1.066255,
+    "vol_rel": 1.072543,
     "atr": 28.893825,
     "puntos": 2,
     "motivos": [
@@ -437,7 +437,7 @@
    "mercado": "oro",
    "nombre": "Oro",
    "tf": "4h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 11,
     "aciertos_pct": 45.5,
@@ -533,7 +533,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 85,
     "aciertos_pct": 38.8,
@@ -921,7 +921,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.5x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
