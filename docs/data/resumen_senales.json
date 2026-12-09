@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T02:34:12Z",
+ "generado": "2026-12-09T03:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -372,22 +372,21 @@
     "hasta": "2026-12-04"
    },
    "ultima_senal": {
-    "fecha": "2026-12-07T00:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 3817.8999,
-    "nivel": 3843.2,
-    "extremo": 3847.8,
-    "poc": 3787.206219,
-    "vah": 3813.867483,
-    "val": 3712.06993,
-    "rsi": 64.291971,
-    "vol_rel": 0.602958,
-    "atr": 27.241605,
-    "puntos": 3,
+    "fecha": "2026-12-09T02:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 3776.8999,
+    "nivel": 3762.3999,
+    "extremo": 3760.5,
+    "poc": 3800.8025,
+    "vah": 3813.14,
+    "val": 3786.82,
+    "rsi": 43.431056,
+    "vol_rel": 1.064758,
+    "atr": 17.476919,
+    "puntos": 2,
     "motivos": [
-     "divergencia de RSI",
-     "perforación sin volumen (0.6x)"
+     "divergencia de RSI"
     ]
    },
    "senal_activa": null
@@ -1166,22 +1165,21 @@
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
-    "fecha": "2026-12-06T18:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 176.6,
-    "nivel": 180.3,
-    "extremo": 180.3,
-    "poc": 169.87125,
-    "vah": 176.4375,
-    "val": 159.4425,
-    "rsi": 66.017409,
-    "vol_rel": 0.556192,
-    "atr": 3.742634,
-    "puntos": 3,
+    "fecha": "2026-12-09T02:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 183.1,
+    "nivel": 182.7,
+    "extremo": 182.2,
+    "poc": 187.38,
+    "vah": 190.04,
+    "val": 183.6,
+    "rsi": 39.550266,
+    "vol_rel": 1.159882,
+    "atr": 2.240886,
+    "puntos": 2,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.6x)"
+     "nivel en zona de volumen (VAL del perfil anclado)"
     ]
    },
    "senal_activa": null
