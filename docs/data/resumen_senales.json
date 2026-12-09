@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T05:21:55Z",
+ "generado": "2026-12-09T06:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -212,22 +212,21 @@
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
-    "fecha": "2026-12-04T20:00:00Z",
+    "fecha": "2026-12-09T05:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 26924.5,
-    "nivel": 26880.25,
-    "extremo": 26818.75,
-    "poc": 27025.725,
-    "vah": 27524.9,
-    "val": 26818.75,
-    "rsi": 39.506098,
-    "vol_rel": 2.551969,
-    "atr": 169.332337,
+    "cierre": 26443.0,
+    "nivel": 26408.75,
+    "extremo": 26385.75,
+    "poc": 26703.9,
+    "vah": 26754.3,
+    "val": 26496.7,
+    "rsi": 39.127262,
+    "vol_rel": 0.208308,
+    "atr": 113.147206,
     "puntos": 2,
     "motivos": [
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (2.6x): esperar test"
+     "perforación sin volumen (0.2x)"
     ]
    },
    "senal_activa": null
@@ -381,8 +380,8 @@
     "poc": 3800.8025,
     "vah": 3813.14,
     "val": 3786.82,
-    "rsi": 44.002058,
-    "vol_rel": 1.067729,
+    "rsi": 43.482273,
+    "vol_rel": 1.063799,
     "atr": 17.487422,
     "puntos": 2,
     "motivos": [
@@ -843,24 +842,44 @@
     "hasta": "2026-11-27"
    },
    "ultima_senal": {
-    "fecha": "2026-12-07T20:00:00Z",
-    "tipo": "test_spring",
+    "fecha": "2026-12-09T05:00:00Z",
+    "tipo": "spring",
     "direccion": 1,
-    "cierre": 0.06379,
-    "nivel": 0.06335,
-    "extremo": 0.06335,
-    "poc": 0.066226,
-    "vah": 0.06765,
-    "val": 0.059737,
-    "rsi": 41.239074,
-    "vol_rel": 1.449345,
-    "atr": 0.000865,
-    "puntos": 2,
+    "cierre": 0.06198,
+    "nivel": 0.06189,
+    "extremo": 0.06178,
+    "poc": 0.063876,
+    "vah": 0.065973,
+    "val": 0.063133,
+    "rsi": 28.39172,
+    "vol_rel": 0.145887,
+    "atr": 0.000696,
+    "puntos": 3,
     "motivos": [
-     "retesteo del mínimo con menos volumen"
+     "RSI sobreventa (28)",
+     "perforación sin volumen (0.1x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-09T05:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 0.06198,
+    "nivel": 0.06189,
+    "extremo": 0.06178,
+    "poc": 0.063876,
+    "vah": 0.065973,
+    "val": 0.063133,
+    "rsi": 28.39172,
+    "vol_rel": 0.145887,
+    "atr": 0.000696,
+    "puntos": 3,
+    "motivos": [
+     "RSI sobreventa (28)",
+     "perforación sin volumen (0.1x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "op",
@@ -1364,7 +1383,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)",
      "sacudida con volumen alto (1.6x): esperar test"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
