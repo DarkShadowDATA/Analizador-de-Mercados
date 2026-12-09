@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T14:22:01Z",
+ "generado": "2026-12-09T15:22:04Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -182,7 +182,7 @@
    "mercado": "nasdaq100",
    "nombre": "Nasdaq 100",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 86,
     "aciertos_pct": 32.6,
@@ -490,7 +490,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 85,
     "aciertos_pct": 38.8,
@@ -651,7 +651,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 71,
     "aciertos_pct": 38.0,
@@ -878,7 +878,7 @@
      "RSI sobreventa (29)",
      "absorción: vuelta con volumen alto (1.3x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -1022,22 +1022,21 @@
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
-    "fecha": "2026-12-06T16:00:00Z",
+    "fecha": "2026-12-09T14:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 5.497,
-    "nivel": 5.507,
-    "extremo": 5.601,
-    "poc": 4.87335,
-    "vah": 5.0961,
-    "val": 4.5615,
-    "rsi": 66.057922,
-    "vol_rel": 1.210261,
-    "atr": 0.151762,
-    "puntos": 3,
+    "cierre": 5.219,
+    "nivel": 5.222,
+    "extremo": 5.259,
+    "poc": 5.107888,
+    "vah": 5.322875,
+    "val": 5.0693,
+    "rsi": 59.942826,
+    "vol_rel": 4.572309,
+    "atr": 0.076465,
+    "puntos": 1,
     "motivos": [
-     "RSI sobrecompra (68)",
-     "perforación sin volumen (0.7x)"
+     "sacudida con volumen alto (4.6x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1154,7 +1153,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 117,
     "aciertos_pct": 36.8,
