@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T00:27:25Z",
+ "generado": "2026-12-10T01:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -61,25 +61,44 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-09T21:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 7275.0,
-    "nivel": 7163.25,
-    "extremo": 7136.5,
-    "poc": 7253.578125,
-    "vah": 7271.4375,
-    "val": 7219.84375,
-    "rsi": 57.799213,
-    "vol_rel": 1.440332,
-    "atr": 39.641122,
-    "puntos": 2,
+    "fecha": "2026-12-10T00:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 7256.5,
+    "nivel": 7295.25,
+    "extremo": 7302.0,
+    "poc": 7254.41875,
+    "vah": 7273.0375,
+    "val": 7219.25,
+    "rsi": 51.382068,
+    "vol_rel": 0.137679,
+    "atr": 38.989028,
+    "puntos": 3,
     "motivos": [
-     "divergencia de RSI",
-     "sacudida con volumen alto (1.4x): esperar test"
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "perforación sin volumen (0.2x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-10T00:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 7256.5,
+    "nivel": 7295.25,
+    "extremo": 7302.0,
+    "poc": 7254.41875,
+    "vah": 7273.0375,
+    "val": 7219.25,
+    "rsi": 51.382068,
+    "vol_rel": 0.137679,
+    "atr": 38.989028,
+    "puntos": 3,
+    "motivos": [
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "perforación sin volumen (0.2x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "sp500",
@@ -203,7 +222,7 @@
    "mercado": "nasdaq100",
    "nombre": "Nasdaq 100",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 88,
     "aciertos_pct": 33.0,
@@ -252,27 +271,7 @@
      "sacudida con volumen alto (3.5x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-09T20:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 26885.5,
-    "nivel": 26385.75,
-    "extremo": 26370.5,
-    "poc": 26653.615625,
-    "vah": 26806.0625,
-    "val": 26486.65,
-    "rsi": 62.061307,
-    "vol_rel": 3.482529,
-    "atr": 164.428496,
-    "puntos": 3,
-    "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (3.5x): esperar test"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "nasdaq100",
@@ -694,7 +693,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 71,
     "aciertos_pct": 38.0,
@@ -903,26 +902,7 @@
      "volumen seco (0.5x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-09T21:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 0.06237,
-    "nivel": 0.06116,
-    "extremo": 0.06116,
-    "poc": 0.061988,
-    "vah": 0.065077,
-    "val": 0.0589,
-    "rsi": 49.903032,
-    "vol_rel": 0.457055,
-    "atr": 0.001095,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.5x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "op",
