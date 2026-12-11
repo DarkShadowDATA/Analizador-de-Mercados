@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T03:21:55Z",
+ "generado": "2026-12-11T04:22:16Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -125,7 +125,7 @@
     "vah": 7377.9,
     "val": 7204.39375,
     "rsi": 43.969769,
-    "vol_rel": 0.134391,
+    "vol_rel": 0.144256,
     "atr": 58.04034,
     "puntos": 3,
     "motivos": [
@@ -222,7 +222,7 @@
     "vah": 26901.0,
     "val": 26528.125,
     "rsi": 40.999812,
-    "vol_rel": 2.521839,
+    "vol_rel": 2.515222,
     "atr": 227.805078,
     "puntos": 1,
     "motivos": [
@@ -381,7 +381,7 @@
     "vah": 3823.4,
     "val": 3765.6,
     "rsi": 34.779749,
-    "vol_rel": 1.569786,
+    "vol_rel": 1.568893,
     "atr": 28.860132,
     "puntos": 2,
     "motivos": [
@@ -1182,26 +1182,7 @@
      "volumen seco (0.3x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-11T00:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 183.3,
-    "nivel": 181.5,
-    "extremo": 181.5,
-    "poc": 186.3275,
-    "vah": 187.745,
-    "val": 183.965,
-    "rsi": 46.186879,
-    "vol_rel": 0.25692,
-    "atr": 1.867283,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.3x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "bch",
