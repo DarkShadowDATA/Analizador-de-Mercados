@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T20:21:54Z",
+ "generado": "2026-12-11T21:22:06Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -341,7 +341,7 @@
    "mercado": "oro",
    "nombre": "Oro",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 67,
     "aciertos_pct": 47.8,
@@ -882,7 +882,7 @@
      "retesteo del máximo con menos volumen",
      "volumen seco (0.3x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
