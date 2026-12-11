@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T04:22:16Z",
+ "generado": "2026-12-11T05:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -186,11 +186,11 @@
    "total": {
     "operaciones": 88,
     "aciertos_pct": 33.0,
-    "r_medio": -0.222,
-    "r_total": -19.55,
-    "factor_beneficio": 0.67,
+    "r_medio": -0.239,
+    "r_total": -21.05,
+    "factor_beneficio": 0.65,
     "max_caida_r": 26.44,
-    "rentabilidad_pct": -18.3,
+    "rentabilidad_pct": -19.5,
     "max_caida_pct": 23.7,
     "largos": 44,
     "cortos": 44,
