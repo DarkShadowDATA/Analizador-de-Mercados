@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T22:21:54Z",
+ "generado": "2026-12-11T23:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -864,26 +864,7 @@
      "volumen seco (0.3x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-11T19:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 0.06176,
-    "nivel": 0.06301,
-    "extremo": 0.06301,
-    "poc": 0.062053,
-    "vah": 0.062432,
-    "val": 0.061024,
-    "rsi": 50.741939,
-    "vol_rel": 0.301369,
-    "atr": 0.000814,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.3x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "op",
@@ -1188,25 +1169,44 @@
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
-    "fecha": "2026-12-11T00:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 183.3,
-    "nivel": 181.5,
-    "extremo": 181.5,
-    "poc": 186.3275,
-    "vah": 187.745,
-    "val": 183.965,
-    "rsi": 46.186879,
-    "vol_rel": 0.25692,
-    "atr": 1.867283,
+    "fecha": "2026-12-11T22:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 191.2,
+    "nivel": 191.3,
+    "extremo": 192.3,
+    "poc": 186.01,
+    "vah": 187.88,
+    "val": 181.76,
+    "rsi": 66.212352,
+    "vol_rel": 0.075694,
+    "atr": 2.378394,
     "puntos": 3,
     "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.3x)"
+     "RSI sobrecompra (66)",
+     "perforación sin volumen (0.1x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-11T22:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 191.2,
+    "nivel": 191.3,
+    "extremo": 192.3,
+    "poc": 186.01,
+    "vah": 187.88,
+    "val": 181.76,
+    "rsi": 66.212352,
+    "vol_rel": 0.075694,
+    "atr": 2.378394,
+    "puntos": 3,
+    "motivos": [
+     "RSI sobrecompra (66)",
+     "perforación sin volumen (0.1x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "bch",
