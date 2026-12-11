@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T12:21:54Z",
+ "generado": "2026-12-11T13:21:50Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1344,26 +1344,7 @@
      "perforación sin volumen (0.5x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-11T09:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 0.5735,
-    "nivel": 0.5683,
-    "extremo": 0.5642,
-    "poc": 0.594837,
-    "vah": 0.60505,
-    "val": 0.586775,
-    "rsi": 42.054511,
-    "vol_rel": 1.109374,
-    "atr": 0.00667,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobreventa (32)",
-     "perforación sin volumen (0.5x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "sui",
