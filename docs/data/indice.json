@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T09:21:47Z",
+ "actualizado": "2026-12-12T10:21:49Z",
  "temporalidades": [
   "1h",
   "4h",
@@ -105,9 +105,9 @@
    "bitget": "BTCUSDT",
    "series": {
     "1h": {
-     "velas": 17931,
+     "velas": 17932,
      "desde": "2024-11-21",
-     "hasta": "2026-12-12T09:00Z",
+     "hasta": "2026-12-12T10:00Z",
      "fuente": "Bitget BTCUSDT"
     },
     "4h": {
@@ -123,8 +123,8 @@
      "fuente": "Bitget BTCUSDT"
     }
    },
-   "ultimo": 47602.65,
-   "cambio_pct": 1.36
+   "ultimo": 47715.15,
+   "cambio_pct": 1.6
   },
   {
    "id": "eth",
@@ -135,9 +135,9 @@
    "bitget": "ETHUSDT",
    "series": {
     "1h": {
-     "velas": 17931,
+     "velas": 17932,
      "desde": "2024-11-21",
-     "hasta": "2026-12-12T09:00Z",
+     "hasta": "2026-12-12T10:00Z",
      "fuente": "Bitget ETHUSDT"
     },
     "4h": {
@@ -165,9 +165,9 @@
    "bitget": "OPUSDT",
    "series": {
     "1h": {
-     "velas": 17920,
+     "velas": 17921,
      "desde": "2024-11-22",
-     "hasta": "2026-12-12T09:00Z",
+     "hasta": "2026-12-12T10:00Z",
      "fuente": "Bitget OPUSDT"
     },
     "4h": {
@@ -183,8 +183,8 @@
      "fuente": "Bitget OPUSDT"
     }
    },
-   "ultimo": 0.0603,
-   "cambio_pct": -2.54
+   "ultimo": 0.0602,
+   "cambio_pct": -2.7
   },
   {
    "id": "inj",
@@ -195,9 +195,9 @@
    "bitget": "INJUSDT",
    "series": {
     "1h": {
-     "velas": 17920,
+     "velas": 17921,
      "desde": "2024-11-22",
-     "hasta": "2026-12-12T09:00Z",
+     "hasta": "2026-12-12T10:00Z",
      "fuente": "Bitget INJUSDT"
     },
     "4h": {
@@ -225,9 +225,9 @@
    "bitget": "BCHUSDT",
    "series": {
     "1h": {
-     "velas": 17920,
+     "velas": 17921,
      "desde": "2024-11-22",
-     "hasta": "2026-12-12T09:00Z",
+     "hasta": "2026-12-12T10:00Z",
      "fuente": "Bitget BCHUSDT"
     },
     "4h": {
@@ -243,8 +243,8 @@
      "fuente": "Bitget BCHUSDT"
     }
    },
-   "ultimo": 184.5,
-   "cambio_pct": -2.23
+   "ultimo": 185.3,
+   "cambio_pct": -1.8
   },
   {
    "id": "sui",
@@ -255,9 +255,9 @@
    "bitget": "SUIUSDT",
    "series": {
     "1h": {
-     "velas": 17920,
+     "velas": 17921,
      "desde": "2024-11-22",
-     "hasta": "2026-12-12T09:00Z",
+     "hasta": "2026-12-12T10:00Z",
      "fuente": "Bitget SUIUSDT"
     },
     "4h": {
@@ -273,8 +273,8 @@
      "fuente": "Bitget SUIUSDT"
     }
    },
-   "ultimo": 0.5817,
-   "cambio_pct": 0.67
+   "ultimo": 0.5825,
+   "cambio_pct": 0.81
   }
  ]
 }
