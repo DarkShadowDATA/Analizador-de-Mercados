@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T17:21:51Z",
+ "generado": "2026-12-12T18:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1363,7 +1363,7 @@
      "divergencia de RSI",
      "nivel en zona de volumen (VAH del perfil anclado)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
