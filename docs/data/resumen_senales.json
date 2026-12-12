@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T11:21:42Z",
+ "generado": "2026-12-12T12:21:47Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -521,22 +521,44 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-12T09:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-12T11:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 47648.35,
-    "nivel": 47793.18,
+    "cierre": 47668.17,
+    "nivel": 47859.99,
     "extremo": 47859.99,
     "poc": 47489.2185,
-    "vah": 48784.363,
+    "vah": 48648.032,
     "val": 46330.405,
-    "rsi": 59.262612,
-    "vol_rel": 1.202802,
-    "atr": 374.711877,
-    "puntos": 1,
-    "motivos": []
+    "rsi": 59.14076,
+    "vol_rel": 0.654842,
+    "atr": 343.504884,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.7x)"
+    ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-12T11:00:00Z",
+    "tipo": "test_upthrust",
+    "direccion": -1,
+    "cierre": 47668.17,
+    "nivel": 47859.99,
+    "extremo": 47859.99,
+    "poc": 47489.2185,
+    "vah": 48648.032,
+    "val": 46330.405,
+    "rsi": 59.14076,
+    "vol_rel": 0.654842,
+    "atr": 343.504884,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.7x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "btc",
