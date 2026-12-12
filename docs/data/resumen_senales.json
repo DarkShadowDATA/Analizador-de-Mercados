@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T01:21:59Z",
+ "generado": "2026-12-12T02:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -491,7 +491,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 85,
     "aciertos_pct": 38.8,
@@ -1187,26 +1187,7 @@
      "perforación sin volumen (0.1x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-11T22:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 191.2,
-    "nivel": 191.3,
-    "extremo": 192.3,
-    "poc": 186.01,
-    "vah": 187.88,
-    "val": 181.76,
-    "rsi": 66.212352,
-    "vol_rel": 0.075694,
-    "atr": 2.378394,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobrecompra (66)",
-     "perforación sin volumen (0.1x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "bch",
