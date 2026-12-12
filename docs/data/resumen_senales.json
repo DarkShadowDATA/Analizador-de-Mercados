@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T00:21:57Z",
+ "generado": "2026-12-12T01:21:59Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1205,7 +1205,7 @@
      "RSI sobrecompra (66)",
      "perforación sin volumen (0.1x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
