@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T03:21:02Z",
+ "generado": "2026-12-12T03:26:03Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -90,10 +90,10 @@
      "fecha_senal": "2026-12-04T20:00:00Z",
      "fecha_entrada": "2026-12-06T20:00:00Z",
      "fecha_salida": "2026-12-09T20:00:00Z",
-     "entrada": 3820.1001,
-     "stop": 3870.77131,
-     "objetivo": 3668.086471,
-     "salida": 3870.77131,
+     "entrada": 3820.8,
+     "stop": 3870.772399,
+     "objetivo": 3670.882802,
+     "salida": 3870.772399,
      "motivo_salida": "stop",
      "r": -1.046,
      "barras": 19
@@ -131,9 +131,9 @@
      "fecha_entrada": "2026-11-30T12:00:00Z",
      "fecha_salida": "2026-12-02T12:00:00Z",
      "entrada": 7332.25,
-     "stop": 7437.48389,
+     "stop": 7437.483891,
      "objetivo": 7060.75,
-     "salida": 7437.48389,
+     "salida": 7437.483891,
      "motivo_salida": "stop",
      "r": -1.028,
      "barras": 13
@@ -171,9 +171,9 @@
      "fecha_entrada": "2026-11-30T08:00:00Z",
      "fecha_salida": "2026-12-01T16:00:00Z",
      "entrada": 27096.0,
-     "stop": 27533.18985,
-     "objetivo": 25784.430451,
-     "salida": 27533.18985,
+     "stop": 27533.05598,
+     "objetivo": 25784.83206,
+     "salida": 27533.05598,
      "motivo_salida": "stop",
      "r": -1.025,
      "barras": 9
@@ -185,21 +185,21 @@
      "fecha_senal": "2026-12-01T20:00:00Z",
      "fecha_entrada": "2026-12-02T00:00:00Z",
      "fecha_salida": "2026-12-08T16:00:00Z",
-     "entrada": 27491.25,
-     "stop": 27913.382348,
-     "objetivo": 26224.852956,
-     "salida": 26701.75,
+     "entrada": 27493.0,
+     "stop": 27913.318546,
+     "objetivo": 26232.044362,
+     "salida": 26702.5,
      "motivo_salida": "tiempo",
-     "r": 1.845,
+     "r": 1.855,
      "barras": 30
     }
    ],
    "metricas": {
     "operaciones": 2,
     "aciertos_pct": 50.0,
-    "r_medio": 0.41,
-    "r_total": 0.82,
-    "factor_beneficio": 1.8,
+    "r_medio": 0.415,
+    "r_total": 0.83,
+    "factor_beneficio": 1.81,
     "max_caida_r": 1.02,
     "rentabilidad_pct": 0.8,
     "max_caida_pct": 1.0,
@@ -843,7 +843,7 @@
    }
   }
  ],
- "capital": 9872.13,
+ "capital": 9873.07,
  "curva": [
   [
    "2026-11-23T00:00:00Z",
@@ -859,11 +859,11 @@
   ],
   [
    "2026-12-08T16:00:00Z",
-   9976.44
+   9977.45
   ],
   [
    "2026-12-09T20:00:00Z",
-   9872.13
+   9873.07
   ]
  ],
  "capital_experimento": 7653.52
