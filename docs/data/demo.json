@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T13:31:02Z",
+ "generado": "2026-12-12T13:36:01Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -535,25 +535,25 @@
      "entrada": 1465.63,
      "stop": 1471.49252,
      "objetivo": 1449.31,
-     "salida": 1471.53,
-     "motivo_salida": "abierta",
-     "r": 0.0,
+     "salida": 1471.49252,
+     "motivo_salida": "stop",
+     "r": -1.401,
      "barras": 53
     }
    ],
    "metricas": {
-    "operaciones": 17,
-    "aciertos_pct": 23.5,
-    "r_medio": -0.633,
-    "r_total": -10.76,
-    "factor_beneficio": 0.36,
+    "operaciones": 18,
+    "aciertos_pct": 22.2,
+    "r_medio": -0.676,
+    "r_total": -12.16,
+    "factor_beneficio": 0.33,
     "max_caida_r": 16.28,
-    "rentabilidad_pct": -10.4,
+    "rentabilidad_pct": -11.6,
     "max_caida_pct": 15.1,
     "largos": 10,
-    "cortos": 7,
+    "cortos": 8,
     "desde": "2026-11-24",
-    "hasta": "2026-12-11"
+    "hasta": "2026-12-12"
    },
    "bitget": {
     "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
@@ -848,25 +848,25 @@
      "entrada": 47715.9,
      "stop": 47906.7636,
      "objetivo": 46941.38,
-     "salida": 47910.49,
-     "motivo_salida": "abierta",
-     "r": 0.0,
+     "salida": 47906.7636,
+     "motivo_salida": "stop",
+     "r": -1.401,
      "barras": 52
     }
    ],
    "metricas": {
-    "operaciones": 18,
-    "aciertos_pct": 11.1,
-    "r_medio": -0.863,
-    "r_total": -15.53,
-    "factor_beneficio": 0.27,
-    "max_caida_r": 16.6,
-    "rentabilidad_pct": -14.6,
-    "max_caida_pct": 15.5,
+    "operaciones": 19,
+    "aciertos_pct": 10.5,
+    "r_medio": -0.891,
+    "r_total": -16.93,
+    "factor_beneficio": 0.25,
+    "max_caida_r": 16.93,
+    "rentabilidad_pct": -15.8,
+    "max_caida_pct": 15.8,
     "largos": 12,
-    "cortos": 6,
+    "cortos": 7,
     "desde": "2026-11-24",
-    "hasta": "2026-12-11"
+    "hasta": "2026-12-12"
    },
    "bitget": {
     "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
@@ -896,5 +896,5 @@
    9872.13
   ]
  ],
- "capital_experimento": 7653.52
+ "capital_experimento": 7440.6
 }
