@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T22:21:49Z",
+ "generado": "2026-12-12T23:21:49Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -521,24 +521,44 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-12T15:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-12T22:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 48104.19,
-    "nivel": 48211.11,
+    "cierre": 48047.0,
+    "nivel": 48285.2,
     "extremo": 48285.2,
-    "poc": 47625.5495,
-    "vah": 48511.701,
-    "val": 46330.405,
-    "rsi": 67.119427,
-    "vol_rel": 1.067486,
-    "atr": 334.15219,
-    "puntos": 2,
+    "poc": 47724.954375,
+    "vah": 48285.2,
+    "val": 46966.975,
+    "rsi": 62.00421,
+    "vol_rel": 0.584907,
+    "atr": 291.04015,
+    "puntos": 3,
     "motivos": [
-     "RSI sobrecompra (67)"
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.6x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-12T22:00:00Z",
+    "tipo": "test_upthrust",
+    "direccion": -1,
+    "cierre": 48047.0,
+    "nivel": 48285.2,
+    "extremo": 48285.2,
+    "poc": 47724.954375,
+    "vah": 48285.2,
+    "val": 46966.975,
+    "rsi": 62.00421,
+    "vol_rel": 0.584907,
+    "atr": 291.04015,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.6x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "btc",
