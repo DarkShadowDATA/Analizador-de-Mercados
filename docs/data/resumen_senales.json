@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T15:21:52Z",
+ "generado": "2026-12-12T16:21:54Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -521,22 +521,21 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-12T11:00:00Z",
-    "tipo": "test_upthrust",
+    "fecha": "2026-12-12T15:00:00Z",
+    "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 47668.17,
-    "nivel": 47859.99,
-    "extremo": 47859.99,
-    "poc": 47489.2185,
-    "vah": 48648.032,
+    "cierre": 48104.19,
+    "nivel": 48211.11,
+    "extremo": 48285.2,
+    "poc": 47625.5495,
+    "vah": 48511.701,
     "val": 46330.405,
-    "rsi": 59.14076,
-    "vol_rel": 0.654842,
-    "atr": 343.504884,
-    "puntos": 3,
+    "rsi": 67.119427,
+    "vol_rel": 1.067486,
+    "atr": 334.15219,
+    "puntos": 2,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.7x)"
+     "RSI sobrecompra (67)"
     ]
    },
    "senal_activa": null
@@ -683,22 +682,21 @@
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
-    "fecha": "2026-12-12T14:00:00Z",
+    "fecha": "2026-12-12T15:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 1471.74,
-    "nivel": 1472.99,
-    "extremo": 1476.82,
+    "cierre": 1472.24,
+    "nivel": 1476.82,
+    "extremo": 1479.43,
     "poc": 1462.1475,
     "vah": 1467.285,
     "val": 1438.515,
-    "rsi": 63.381101,
-    "vol_rel": 1.983013,
-    "atr": 9.544706,
-    "puntos": 2,
+    "rsi": 63.743926,
+    "vol_rel": 1.411942,
+    "atr": 9.500084,
+    "puntos": 1,
     "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "sacudida con volumen alto (2.0x): esperar test"
+     "sacudida con volumen alto (1.4x): esperar test"
     ]
    },
    "senal_activa": null
@@ -862,26 +860,7 @@
      "volumen seco (0.5x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-12T12:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 0.0602,
-    "nivel": 0.06,
-    "extremo": 0.06,
-    "poc": 0.061807,
-    "vah": 0.062409,
-    "val": 0.060985,
-    "rsi": 39.097426,
-    "vol_rel": 0.495595,
-    "atr": 0.000565,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.5x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "op",
