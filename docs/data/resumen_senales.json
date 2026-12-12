@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T02:21:56Z",
+ "generado": "2026-12-12T02:42:24Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -491,7 +491,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 85,
     "aciertos_pct": 38.8,
@@ -654,7 +654,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 71,
     "aciertos_pct": 38.0,
