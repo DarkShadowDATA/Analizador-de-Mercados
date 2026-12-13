@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T08:21:58Z",
+ "generado": "2026-12-13T09:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -813,7 +813,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 93,
     "aciertos_pct": 34.4,
@@ -1328,21 +1328,21 @@
     "hasta": "2026-12-06"
    },
    "ultima_senal": {
-    "fecha": "2026-12-13T05:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-13T08:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 0.5879,
-    "nivel": 0.59,
+    "cierre": 0.5874,
+    "nivel": 0.591,
     "extremo": 0.591,
-    "poc": 0.581044,
-    "vah": 0.585838,
-    "val": 0.574775,
-    "rsi": 59.106131,
-    "vol_rel": 2.187571,
-    "atr": 0.004799,
-    "puntos": 1,
+    "poc": 0.580816,
+    "vah": 0.586498,
+    "val": 0.574377,
+    "rsi": 56.673831,
+    "vol_rel": 0.822777,
+    "atr": 0.00457,
+    "puntos": 2,
     "motivos": [
-     "sacudida con volumen alto (2.2x): esperar test"
+     "retesteo del máximo con menos volumen"
     ]
    },
    "senal_activa": null
