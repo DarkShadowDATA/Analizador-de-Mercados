@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T03:21:51Z",
+ "generado": "2026-12-13T04:21:49Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -683,21 +683,21 @@
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
-    "fecha": "2026-12-12T15:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-13T03:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 1472.24,
-    "nivel": 1476.82,
+    "cierre": 1471.25,
+    "nivel": 1479.43,
     "extremo": 1479.43,
-    "poc": 1462.1475,
-    "vah": 1467.285,
-    "val": 1438.515,
-    "rsi": 63.743926,
-    "vol_rel": 1.411942,
-    "atr": 9.500084,
-    "puntos": 1,
+    "poc": 1463.367875,
+    "vah": 1476.0485,
+    "val": 1445.615,
+    "rsi": 58.097376,
+    "vol_rel": 1.149726,
+    "atr": 8.203605,
+    "puntos": 2,
     "motivos": [
-     "sacudida con volumen alto (1.4x): esperar test"
+     "retesteo del máximo con menos volumen"
     ]
    },
    "senal_activa": null
@@ -1298,7 +1298,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 98,
     "aciertos_pct": 39.8,
