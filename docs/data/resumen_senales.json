@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T01:21:45Z",
+ "generado": "2026-12-13T02:21:41Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -539,26 +539,7 @@
      "volumen seco (0.6x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-12T22:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 48047.0,
-    "nivel": 48285.2,
-    "extremo": 48285.2,
-    "poc": 47724.954375,
-    "vah": 48285.2,
-    "val": 46966.975,
-    "rsi": 62.00421,
-    "vol_rel": 0.584907,
-    "atr": 291.04015,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.6x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "btc",
@@ -834,32 +815,32 @@
    "tf": "1h",
    "tendencia": "bajista",
    "total": {
-    "operaciones": 92,
-    "aciertos_pct": 33.7,
-    "r_medio": -0.228,
-    "r_total": -20.95,
+    "operaciones": 93,
+    "aciertos_pct": 34.4,
+    "r_medio": -0.223,
+    "r_total": -20.72,
     "factor_beneficio": 0.66,
     "max_caida_r": 25.05,
-    "rentabilidad_pct": -19.4,
+    "rentabilidad_pct": -19.2,
     "max_caida_pct": 22.6,
     "largos": 34,
-    "cortos": 58,
+    "cortos": 59,
     "desde": "2024-12-11",
-    "hasta": "2026-11-27"
+    "hasta": "2026-12-13"
    },
    "ultimos_2_anios": {
-    "operaciones": 91,
-    "aciertos_pct": 34.1,
-    "r_medio": -0.219,
-    "r_total": -19.92,
+    "operaciones": 92,
+    "aciertos_pct": 34.8,
+    "r_medio": -0.214,
+    "r_total": -19.69,
     "factor_beneficio": 0.67,
     "max_caida_r": 24.01,
-    "rentabilidad_pct": -18.6,
+    "rentabilidad_pct": -18.4,
     "max_caida_pct": 21.8,
     "largos": 34,
-    "cortos": 57,
+    "cortos": 58,
     "desde": "2024-12-17",
-    "hasta": "2026-11-27"
+    "hasta": "2026-12-13"
    },
    "ultima_senal": {
     "fecha": "2026-12-12T12:00:00Z",
@@ -1317,7 +1298,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 98,
     "aciertos_pct": 39.8,
