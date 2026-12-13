@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T17:47:19Z",
+ "generado": "2026-12-13T18:21:49Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1004,22 +1004,21 @@
     "hasta": "2026-12-10"
    },
    "ultima_senal": {
-    "fecha": "2026-12-10T06:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 5.314,
-    "nivel": 5.321,
-    "extremo": 5.333,
-    "poc": 5.106425,
-    "vah": 5.22965,
-    "val": 5.0945,
-    "rsi": 62.769177,
-    "vol_rel": 0.153019,
-    "atr": 0.076527,
-    "puntos": 3,
+    "fecha": "2026-12-13T17:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 4.833,
+    "nivel": 4.815,
+    "extremo": 4.78,
+    "poc": 4.89925,
+    "vah": 4.9284,
+    "val": 4.8595,
+    "rsi": 44.691591,
+    "vol_rel": 0.120242,
+    "atr": 0.039947,
+    "puntos": 2,
     "motivos": [
-     "divergencia de RSI",
-     "perforación sin volumen (0.2x)"
+     "perforación sin volumen (0.3x)"
     ]
    },
    "senal_activa": null
