@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T07:21:50Z",
+ "generado": "2026-12-14T08:21:48Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -814,7 +814,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 93,
     "aciertos_pct": 34.4,
@@ -974,32 +974,32 @@
    "tf": "1h",
    "tendencia": "bajista",
    "total": {
-    "operaciones": 107,
-    "aciertos_pct": 31.8,
-    "r_medio": -0.346,
-    "r_total": -36.99,
-    "factor_beneficio": 0.49,
+    "operaciones": 108,
+    "aciertos_pct": 32.4,
+    "r_medio": -0.334,
+    "r_total": -36.09,
+    "factor_beneficio": 0.5,
     "max_caida_r": 39.17,
-    "rentabilidad_pct": -31.3,
+    "rentabilidad_pct": -30.7,
     "max_caida_pct": 32.8,
     "largos": 54,
-    "cortos": 53,
+    "cortos": 54,
     "desde": "2024-12-01",
-    "hasta": "2026-12-10"
+    "hasta": "2026-12-14"
    },
    "ultimos_2_anios": {
-    "operaciones": 104,
-    "aciertos_pct": 31.7,
-    "r_medio": -0.345,
-    "r_total": -35.84,
-    "factor_beneficio": 0.49,
+    "operaciones": 105,
+    "aciertos_pct": 32.4,
+    "r_medio": -0.333,
+    "r_total": -34.93,
+    "factor_beneficio": 0.5,
     "max_caida_r": 38.64,
-    "rentabilidad_pct": -30.5,
+    "rentabilidad_pct": -29.9,
     "max_caida_pct": 32.4,
     "largos": 52,
-    "cortos": 52,
+    "cortos": 53,
     "desde": "2024-12-21",
-    "hasta": "2026-12-10"
+    "hasta": "2026-12-14"
    },
    "ultima_senal": {
     "fecha": "2026-12-14T03:00:00Z",
