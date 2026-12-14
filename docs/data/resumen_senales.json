@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T06:21:54Z",
+ "generado": "2026-12-14T07:21:50Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -493,7 +493,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 85,
     "aciertos_pct": 38.8,
@@ -844,44 +844,22 @@
     "hasta": "2026-12-13"
    },
    "ultima_senal": {
-    "fecha": "2026-12-14T05:00:00Z",
-    "tipo": "test_upthrust",
+    "fecha": "2026-12-14T06:00:00Z",
+    "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 0.0628,
+    "cierre": 0.0629,
     "nivel": 0.06327,
-    "extremo": 0.06327,
-    "poc": 0.061676,
-    "vah": 0.062534,
-    "val": 0.060736,
-    "rsi": 63.356072,
-    "vol_rel": 0.362914,
-    "atr": 0.000536,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.4x)"
-    ]
+    "extremo": 0.0633,
+    "poc": 0.061691,
+    "vah": 0.062558,
+    "val": 0.060742,
+    "rsi": 64.502126,
+    "vol_rel": 0.808259,
+    "atr": 0.000537,
+    "puntos": 1,
+    "motivos": []
    },
-   "senal_activa": {
-    "fecha": "2026-12-14T05:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 0.0628,
-    "nivel": 0.06327,
-    "extremo": 0.06327,
-    "poc": 0.061676,
-    "vah": 0.062534,
-    "val": 0.060736,
-    "rsi": 63.356072,
-    "vol_rel": 0.362914,
-    "atr": 0.000536,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.4x)"
-    ],
-    "velas_desde": 0
-   }
+   "senal_activa": null
   },
   {
    "mercado": "op",
@@ -1042,26 +1020,7 @@
      "perforación sin volumen (0.2x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-14T03:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 4.935,
-    "nivel": 4.965,
-    "extremo": 4.972,
-    "poc": 4.9072,
-    "vah": 4.9288,
-    "val": 4.8568,
-    "rsi": 59.799644,
-    "vol_rel": 0.225969,
-    "atr": 0.045397,
-    "puntos": 3,
-    "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.2x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "inj",
