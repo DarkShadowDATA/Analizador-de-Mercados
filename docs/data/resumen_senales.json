@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T20:21:52Z",
+ "generado": "2026-12-14T21:21:52Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -558,7 +558,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.6x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -721,26 +721,7 @@
      "perforación sin volumen (0.7x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-14T17:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 1437.62,
-    "nivel": 1437.21,
-    "extremo": 1436.43,
-    "poc": 1479.942375,
-    "vah": 1492.91975,
-    "val": 1462.38475,
-    "rsi": 33.67327,
-    "vol_rel": 0.725886,
-    "atr": 13.657433,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobreventa (34)",
-     "perforación sin volumen (0.7x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "eth",
