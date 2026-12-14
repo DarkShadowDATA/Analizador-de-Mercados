@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T22:29:27Z",
+ "generado": "2026-12-14T23:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -540,26 +540,7 @@
      "volumen seco (0.6x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-14T19:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 46809.9,
-    "nivel": 46503.67,
-    "extremo": 46503.67,
-    "poc": 46830.927125,
-    "vah": 47885.19125,
-    "val": 46631.47175,
-    "rsi": 41.69008,
-    "vol_rel": 0.555787,
-    "atr": 386.212132,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.6x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "btc",
