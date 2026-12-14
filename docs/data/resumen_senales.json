@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T14:21:50Z",
+ "generado": "2026-12-14T15:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -184,32 +184,32 @@
    "tf": "1h",
    "tendencia": "bajista",
    "total": {
-    "operaciones": 88,
-    "aciertos_pct": 33.0,
-    "r_medio": -0.239,
-    "r_total": -21.05,
-    "factor_beneficio": 0.65,
-    "max_caida_r": 26.44,
-    "rentabilidad_pct": -19.5,
+    "operaciones": 89,
+    "aciertos_pct": 32.6,
+    "r_medio": -0.248,
+    "r_total": -22.08,
+    "factor_beneficio": 0.64,
+    "max_caida_r": 26.5,
+    "rentabilidad_pct": -20.3,
     "max_caida_pct": 23.7,
     "largos": 44,
-    "cortos": 44,
+    "cortos": 45,
     "desde": "2024-07-22",
-    "hasta": "2026-12-09"
+    "hasta": "2026-12-14"
    },
    "ultimos_2_anios": {
-    "operaciones": 73,
-    "aciertos_pct": 31.5,
-    "r_medio": -0.322,
-    "r_total": -23.52,
-    "factor_beneficio": 0.55,
-    "max_caida_r": 24.49,
-    "rentabilidad_pct": -21.3,
-    "max_caida_pct": 22.1,
+    "operaciones": 74,
+    "aciertos_pct": 31.1,
+    "r_medio": -0.332,
+    "r_total": -24.55,
+    "factor_beneficio": 0.54,
+    "max_caida_r": 24.55,
+    "rentabilidad_pct": -22.2,
+    "max_caida_pct": 22.2,
     "largos": 37,
-    "cortos": 36,
+    "cortos": 37,
     "desde": "2025-01-30",
-    "hasta": "2026-12-09"
+    "hasta": "2026-12-14"
    },
    "ultima_senal": {
     "fecha": "2026-12-14T04:00:00Z",
@@ -654,7 +654,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 71,
     "aciertos_pct": 38.0,
@@ -844,22 +844,22 @@
     "hasta": "2026-12-13"
    },
    "ultima_senal": {
-    "fecha": "2026-12-14T10:00:00Z",
-    "tipo": "test_upthrust",
+    "fecha": "2026-12-14T14:00:00Z",
+    "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 0.06268,
+    "cierre": 0.06302,
     "nivel": 0.0633,
-    "extremo": 0.0633,
-    "poc": 0.061691,
-    "vah": 0.06264,
-    "val": 0.060825,
-    "rsi": 56.913447,
-    "vol_rel": 0.214694,
-    "atr": 0.00057,
-    "puntos": 3,
+    "extremo": 0.06345,
+    "poc": 0.061662,
+    "vah": 0.062769,
+    "val": 0.06152,
+    "rsi": 58.749849,
+    "vol_rel": 3.246184,
+    "atr": 0.000593,
+    "puntos": 2,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.2x)"
+     "divergencia de RSI",
+     "sacudida con volumen alto (3.2x): esperar test"
     ]
    },
    "senal_activa": null
