@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T09:21:52Z",
+ "generado": "2026-12-14T10:21:50Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -522,21 +522,22 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-14T04:00:00Z",
-    "tipo": "test_spring",
+    "fecha": "2026-12-14T09:00:00Z",
+    "tipo": "spring",
     "direccion": 1,
-    "cierre": 47303.15,
-    "nivel": 47135.15,
-    "extremo": 47135.15,
-    "poc": 47877.393125,
-    "vah": 48178.3025,
-    "val": 47576.48375,
-    "rsi": 41.141919,
-    "vol_rel": 0.933285,
-    "atr": 378.16825,
+    "cierre": 46861.62,
+    "nivel": 46855.84,
+    "extremo": 46772.01,
+    "poc": 47928.204125,
+    "vah": 48100.40325,
+    "val": 47264.0075,
+    "rsi": 34.771056,
+    "vol_rel": 1.413885,
+    "atr": 367.214247,
     "puntos": 2,
     "motivos": [
-     "retesteo del mínimo con menos volumen"
+     "RSI sobreventa (35)",
+     "sacudida con volumen alto (1.4x): esperar test"
     ]
    },
    "senal_activa": null
@@ -653,7 +654,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 71,
     "aciertos_pct": 38.0,
@@ -813,7 +814,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 93,
     "aciertos_pct": 34.4,
