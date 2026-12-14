@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T15:21:56Z",
+ "generado": "2026-12-14T16:21:53Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -844,22 +844,21 @@
     "hasta": "2026-12-13"
    },
    "ultima_senal": {
-    "fecha": "2026-12-14T14:00:00Z",
+    "fecha": "2026-12-14T15:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 0.06302,
-    "nivel": 0.0633,
-    "extremo": 0.06345,
-    "poc": 0.061662,
-    "vah": 0.062769,
-    "val": 0.06152,
-    "rsi": 58.749849,
-    "vol_rel": 3.246184,
-    "atr": 0.000593,
-    "puntos": 2,
+    "cierre": 0.0631,
+    "nivel": 0.06345,
+    "extremo": 0.06349,
+    "poc": 0.061671,
+    "vah": 0.062913,
+    "val": 0.061526,
+    "rsi": 59.592031,
+    "vol_rel": 3.792826,
+    "atr": 0.000599,
+    "puntos": 1,
     "motivos": [
-     "divergencia de RSI",
-     "sacudida con volumen alto (3.2x): esperar test"
+     "sacudida con volumen alto (3.8x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1005,22 +1004,21 @@
     "hasta": "2026-12-14"
    },
    "ultima_senal": {
-    "fecha": "2026-12-14T03:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 4.935,
-    "nivel": 4.965,
-    "extremo": 4.972,
-    "poc": 4.9072,
-    "vah": 4.9288,
-    "val": 4.8568,
-    "rsi": 59.799644,
-    "vol_rel": 0.225969,
-    "atr": 0.045397,
-    "puntos": 3,
+    "fecha": "2026-12-14T15:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 4.8,
+    "nivel": 4.78,
+    "extremo": 4.76,
+    "poc": 4.92165,
+    "vah": 4.9349,
+    "val": 4.8448,
+    "rsi": 39.698712,
+    "vol_rel": 1.538034,
+    "atr": 0.048324,
+    "puntos": 1,
     "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.2x)"
+     "sacudida con volumen alto (1.5x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1137,7 +1135,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 117,
     "aciertos_pct": 36.8,
