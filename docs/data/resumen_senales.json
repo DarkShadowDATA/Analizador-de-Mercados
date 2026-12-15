@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T19:22:01Z",
+ "generado": "2026-12-15T20:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -212,25 +212,44 @@
     "hasta": "2026-12-14"
    },
    "ultima_senal": {
-    "fecha": "2026-12-14T04:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 26416.0,
-    "nivel": 26537.0,
-    "extremo": 26537.0,
-    "poc": 26351.90625,
-    "vah": 26508.5625,
-    "val": 25986.375,
-    "rsi": 58.180791,
-    "vol_rel": 0.151299,
-    "atr": 148.170644,
+    "fecha": "2026-12-15T19:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 26234.0,
+    "nivel": 26179.25,
+    "extremo": 26141.5,
+    "poc": 26358.146875,
+    "vah": 26541.65,
+    "val": 26202.875,
+    "rsi": 44.003369,
+    "vol_rel": 1.896364,
+    "atr": 153.112579,
     "puntos": 3,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.2x)"
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "absorción: vuelta con volumen alto (1.9x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-15T19:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 26234.0,
+    "nivel": 26179.25,
+    "extremo": 26141.5,
+    "poc": 26358.146875,
+    "vah": 26541.65,
+    "val": 26202.875,
+    "rsi": 44.003369,
+    "vol_rel": 1.896364,
+    "atr": 153.112579,
+    "puntos": 3,
+    "motivos": [
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "absorción: vuelta con volumen alto (1.9x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "nasdaq100",
@@ -1220,44 +1239,24 @@
     "hasta": "2026-10-22"
    },
    "ultima_senal": {
-    "fecha": "2026-12-15T08:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-15T16:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 179.2,
-    "nivel": 178.7,
+    "cierre": 181.0,
+    "nivel": 177.1,
     "extremo": 177.1,
     "poc": 186.67625,
     "vah": 188.9175,
-    "val": 182.805,
-    "rsi": 36.994071,
-    "vol_rel": 1.114291,
-    "atr": 3.300035,
-    "puntos": 3,
+    "val": 181.99,
+    "rsi": 42.299016,
+    "vol_rel": 0.831994,
+    "atr": 3.37452,
+    "puntos": 2,
     "motivos": [
-     "RSI sobreventa (35)",
-     "perforación sin volumen (0.7x)"
+     "retesteo del mínimo con menos volumen"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-15T08:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 179.2,
-    "nivel": 178.7,
-    "extremo": 177.1,
-    "poc": 186.67625,
-    "vah": 188.9175,
-    "val": 182.805,
-    "rsi": 36.994071,
-    "vol_rel": 1.114291,
-    "atr": 3.300035,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobreventa (35)",
-     "perforación sin volumen (0.7x)"
-    ],
-    "velas_desde": 1
-   }
+   "senal_activa": null
   },
   {
    "mercado": "bch",
