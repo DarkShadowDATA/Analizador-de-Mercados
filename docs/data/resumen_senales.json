@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T22:21:55Z",
+ "generado": "2026-12-15T23:21:52Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -230,26 +230,7 @@
      "absorción: vuelta con volumen alto (1.9x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-15T19:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 26232.5,
-    "nivel": 26179.25,
-    "extremo": 26141.5,
-    "poc": 26360.059375,
-    "vah": 26544.05,
-    "val": 26204.375,
-    "rsi": 43.903909,
-    "vol_rel": 1.89649,
-    "atr": 153.131311,
-    "puntos": 3,
-    "motivos": [
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "absorción: vuelta con volumen alto (1.9x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "nasdaq100",
