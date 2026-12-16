@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T23:21:52Z",
+ "generado": "2026-12-16T00:21:52Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1151,17 +1151,17 @@
     "hasta": "2026-12-07"
    },
    "ultimos_2_anios": {
-    "operaciones": 115,
-    "aciertos_pct": 36.5,
-    "r_medio": -0.152,
-    "r_total": -17.49,
-    "factor_beneficio": 0.77,
+    "operaciones": 114,
+    "aciertos_pct": 36.8,
+    "r_medio": -0.144,
+    "r_total": -16.41,
+    "factor_beneficio": 0.78,
     "max_caida_r": 20.36,
-    "rentabilidad_pct": -16.8,
+    "rentabilidad_pct": -15.9,
     "max_caida_pct": 18.7,
     "largos": 60,
-    "cortos": 55,
-    "desde": "2024-12-15",
+    "cortos": 54,
+    "desde": "2024-12-16",
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
