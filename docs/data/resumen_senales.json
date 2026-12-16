@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T10:21:49Z",
+ "generado": "2026-12-16T11:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -558,7 +558,7 @@
      "RSI sobreventa (34)",
      "nivel en zona de volumen (VAL del perfil anclado)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -834,7 +834,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 94,
     "aciertos_pct": 35.1,
