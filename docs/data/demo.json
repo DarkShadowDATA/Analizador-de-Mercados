@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T10:36:02Z",
+ "generado": "2026-12-16T10:41:03Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -949,14 +949,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-16T10:05:00Z",
      "fecha_entrada": "2026-12-16T10:10:00Z",
-     "fecha_salida": "2026-12-16T10:35:00Z",
+     "fecha_salida": "2026-12-16T10:40:00Z",
      "entrada": 43933.47,
      "stop": 43383.702554,
      "objetivo": 45242.98,
-     "salida": 43718.16,
+     "salida": 43755.93,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 6
+     "barras": 7
     }
    ],
    "metricas": {
