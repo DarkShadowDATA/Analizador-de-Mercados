@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T04:21:57Z",
+ "generado": "2026-12-16T05:21:54Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -844,21 +844,22 @@
     "hasta": "2026-12-14"
    },
    "ultima_senal": {
-    "fecha": "2026-12-14T19:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 0.06135,
-    "nivel": 0.06118,
-    "extremo": 0.06104,
-    "poc": 0.062424,
-    "vah": 0.063438,
-    "val": 0.062024,
-    "rsi": 39.209749,
-    "vol_rel": 2.665314,
-    "atr": 0.000689,
-    "puntos": 1,
+    "fecha": "2026-12-16T04:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 0.06251,
+    "nivel": 0.06274,
+    "extremo": 0.06367,
+    "poc": 0.059089,
+    "vah": 0.060525,
+    "val": 0.058337,
+    "rsi": 61.094187,
+    "vol_rel": 0.392334,
+    "atr": 0.001001,
+    "puntos": 2,
     "motivos": [
-     "sacudida con volumen alto (2.7x): esperar test"
+     "RSI sobrecompra (66)",
+     "sacudida con volumen alto (2.8x): esperar test"
     ]
    },
    "senal_activa": null
