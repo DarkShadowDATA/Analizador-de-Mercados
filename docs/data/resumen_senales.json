@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T17:22:11Z",
+ "generado": "2026-12-16T18:22:26Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1004,24 +1004,44 @@
     "hasta": "2026-12-14"
    },
    "ultima_senal": {
-    "fecha": "2026-12-14T18:00:00Z",
+    "fecha": "2026-12-16T17:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 4.743,
-    "nivel": 4.74,
-    "extremo": 4.719,
-    "poc": 4.924563,
-    "vah": 4.93405,
-    "val": 4.83285,
-    "rsi": 34.536498,
-    "vol_rel": 0.657895,
-    "atr": 0.051338,
-    "puntos": 2,
+    "cierre": 4.682,
+    "nivel": 4.655,
+    "extremo": 4.638,
+    "poc": 4.735513,
+    "vah": 4.806125,
+    "val": 4.6918,
+    "rsi": 40.761143,
+    "vol_rel": 0.510353,
+    "atr": 0.059059,
+    "puntos": 3,
     "motivos": [
-     "RSI sobreventa (31)"
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "perforación sin volumen (0.5x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-16T17:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 4.682,
+    "nivel": 4.655,
+    "extremo": 4.638,
+    "poc": 4.735513,
+    "vah": 4.806125,
+    "val": 4.6918,
+    "rsi": 40.761143,
+    "vol_rel": 0.510353,
+    "atr": 0.059059,
+    "puntos": 3,
+    "motivos": [
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "perforación sin volumen (0.5x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "inj",
@@ -1165,22 +1185,21 @@
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
-    "fecha": "2026-12-16T16:00:00Z",
+    "fecha": "2026-12-16T17:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 177.8,
-    "nivel": 176.6,
-    "extremo": 176.4,
-    "poc": 182.00625,
-    "vah": 182.7825,
-    "val": 178.47,
-    "rsi": 40.687526,
-    "vol_rel": 1.6692,
-    "atr": 1.843949,
-    "puntos": 2,
+    "cierre": 176.5,
+    "nivel": 176.4,
+    "extremo": 175.9,
+    "poc": 179.5075,
+    "vah": 181.82,
+    "val": 177.195,
+    "rsi": 36.652164,
+    "vol_rel": 1.630499,
+    "atr": 1.89081,
+    "puntos": 1,
     "motivos": [
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (1.7x): esperar test"
+     "sacudida con volumen alto (1.6x): esperar test"
     ]
    },
    "senal_activa": null
