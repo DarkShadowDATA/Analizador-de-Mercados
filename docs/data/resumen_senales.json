@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T11:21:56Z",
+ "generado": "2026-12-16T12:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -522,43 +522,43 @@
     "hasta": "2026-11-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-16T09:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-16T11:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 43814.03,
-    "nivel": 43680.01,
+    "cierre": 43971.55,
+    "nivel": 43398.94,
     "extremo": 43398.94,
     "poc": 45201.54775,
-    "vah": 47004.1555,
+    "vah": 46870.629,
     "val": 43665.993,
-    "rsi": 33.665881,
-    "vol_rel": 1.16215,
-    "atr": 539.50812,
+    "rsi": 37.435294,
+    "vol_rel": 0.517101,
+    "atr": 527.839858,
     "puntos": 3,
     "motivos": [
-     "RSI sobreventa (34)",
-     "nivel en zona de volumen (VAL del perfil anclado)"
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.5x)"
     ]
    },
    "senal_activa": {
-    "fecha": "2026-12-16T09:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-16T11:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 43814.03,
-    "nivel": 43680.01,
+    "cierre": 43971.55,
+    "nivel": 43398.94,
     "extremo": 43398.94,
     "poc": 45201.54775,
-    "vah": 47004.1555,
+    "vah": 46870.629,
     "val": 43665.993,
-    "rsi": 33.665881,
-    "vol_rel": 1.16215,
-    "atr": 539.50812,
+    "rsi": 37.435294,
+    "vol_rel": 0.517101,
+    "atr": 527.839858,
     "puntos": 3,
     "motivos": [
-     "RSI sobreventa (34)",
-     "nivel en zona de volumen (VAL del perfil anclado)"
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.5x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 0
    }
   },
   {
@@ -595,22 +595,21 @@
     "hasta": "2026-10-21"
    },
    "ultima_senal": {
-    "fecha": "2026-11-30T20:00:00Z",
+    "fecha": "2026-12-16T08:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 59609.79,
-    "nivel": 58104.82,
-    "extremo": 57870.64,
-    "poc": 59339.320375,
-    "vah": 60757.877,
-    "val": 58660.88025,
-    "rsi": 48.861203,
-    "vol_rel": 1.305183,
-    "atr": 1103.69915,
-    "puntos": 3,
+    "cierre": 43971.55,
+    "nivel": 43680.01,
+    "extremo": 43398.94,
+    "poc": 47731.905625,
+    "vah": 48791.075,
+    "val": 44939.55,
+    "rsi": 34.545259,
+    "vol_rel": 0.901314,
+    "atr": 1083.855389,
+    "puntos": 2,
     "motivos": [
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "absorción: vuelta con volumen alto (1.3x)"
+     "RSI sobreventa (35)"
     ]
    },
    "senal_activa": null
@@ -834,7 +833,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 94,
     "aciertos_pct": 35.1,
@@ -1437,7 +1436,7 @@
      "RSI sobreventa (30)",
      "perforación sin volumen (0.4x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
