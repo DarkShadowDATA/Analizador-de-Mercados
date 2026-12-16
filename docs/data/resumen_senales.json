@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T16:22:01Z",
+ "generado": "2026-12-16T17:22:11Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1165,21 +1165,22 @@
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
-    "fecha": "2026-12-16T15:00:00Z",
+    "fecha": "2026-12-16T16:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 177.4,
-    "nivel": 177.1,
-    "extremo": 176.6,
-    "poc": 179.53125,
-    "vah": 181.625,
-    "val": 177.27,
-    "rsi": 38.761146,
-    "vol_rel": 3.066282,
-    "atr": 1.878099,
-    "puntos": 1,
+    "cierre": 177.8,
+    "nivel": 176.6,
+    "extremo": 176.4,
+    "poc": 182.00625,
+    "vah": 182.7825,
+    "val": 178.47,
+    "rsi": 40.687526,
+    "vol_rel": 1.6692,
+    "atr": 1.843949,
+    "puntos": 2,
     "motivos": [
-     "sacudida con volumen alto (3.1x): esperar test"
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "sacudida con volumen alto (1.7x): esperar test"
     ]
    },
    "senal_activa": null
