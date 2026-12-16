@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T12:47:25Z",
+ "generado": "2026-12-16T13:21:45Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -372,22 +372,21 @@
     "hasta": "2026-12-04"
    },
    "ultima_senal": {
-    "fecha": "2026-12-16T09:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-16T12:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 3683.3,
-    "nivel": 3682.8,
+    "cierre": 3678.8999,
+    "nivel": 3667.7,
     "extremo": 3667.7,
-    "poc": 3725.05625,
-    "vah": 3730.0875,
-    "val": 3693.8625,
-    "rsi": 34.480116,
-    "vol_rel": 1.664535,
-    "atr": 15.742184,
+    "poc": 3724.826221,
+    "vah": 3733.972482,
+    "val": 3693.322432,
+    "rsi": 36.244354,
+    "vol_rel": 0.908042,
+    "atr": 15.64701,
     "puntos": 2,
     "motivos": [
-     "RSI sobreventa (34)",
-     "sacudida con volumen alto (1.7x): esperar test"
+     "retesteo del mínimo con menos volumen"
     ]
    },
    "senal_activa": null
@@ -558,7 +557,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.5x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -833,7 +832,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 94,
     "aciertos_pct": 35.1,
@@ -1346,22 +1345,21 @@
     "hasta": "2026-12-06"
    },
    "ultima_senal": {
-    "fecha": "2026-12-16T09:00:00Z",
+    "fecha": "2026-12-16T12:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 0.5263,
-    "nivel": 0.5262,
-    "extremo": 0.5217,
-    "poc": 0.57779,
+    "cierre": 0.5224,
+    "nivel": 0.5215,
+    "extremo": 0.5191,
+    "poc": 0.577497,
     "vah": 0.5849,
-    "val": 0.5454,
-    "rsi": 33.505378,
-    "vol_rel": 2.322094,
-    "atr": 0.006419,
+    "val": 0.543775,
+    "rsi": 30.545991,
+    "vol_rel": 1.230955,
+    "atr": 0.00638,
     "puntos": 2,
     "motivos": [
-     "RSI sobreventa (34)",
-     "sacudida con volumen alto (2.3x): esperar test"
+     "RSI sobreventa (31)"
     ]
    },
    "senal_activa": null
