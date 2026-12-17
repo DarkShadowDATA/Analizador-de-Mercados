@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T08:21:49Z",
+ "actualizado": "2026-12-17T09:21:58Z",
  "temporalidades": [
   "1h",
   "4h",
@@ -15,9 +15,9 @@
    "bitget": null,
    "series": {
     "1h": {
-     "velas": 14118,
+     "velas": 14119,
      "desde": "2024-07-01",
-     "hasta": "2026-12-17T08:00Z",
+     "hasta": "2026-12-17T09:00Z",
      "fuente": "Yahoo ES=F"
     },
     "4h": {
@@ -33,8 +33,8 @@
      "fuente": "Yahoo ES=F"
     }
    },
-   "ultimo": 7086.75,
-   "cambio_pct": 1.64
+   "ultimo": 7103.5,
+   "cambio_pct": 1.88
   },
   {
    "id": "nasdaq100",
@@ -45,9 +45,9 @@
    "bitget": null,
    "series": {
     "1h": {
-     "velas": 14115,
+     "velas": 14116,
      "desde": "2024-07-01",
-     "hasta": "2026-12-17T08:00Z",
+     "hasta": "2026-12-17T09:00Z",
      "fuente": "Yahoo NQ=F"
     },
     "4h": {
@@ -63,8 +63,8 @@
      "fuente": "Yahoo NQ=F"
     }
    },
-   "ultimo": 26840.25,
-   "cambio_pct": 2.25
+   "ultimo": 26945.0,
+   "cambio_pct": 2.65
   },
   {
    "id": "oro",
@@ -75,9 +75,9 @@
    "bitget": null,
    "series": {
     "1h": {
-     "velas": 14147,
+     "velas": 14148,
      "desde": "2024-07-01",
-     "hasta": "2026-12-17T08:00Z",
+     "hasta": "2026-12-17T09:00Z",
      "fuente": "Yahoo GC=F"
     },
     "4h": {
@@ -93,8 +93,8 @@
      "fuente": "Yahoo GC=F"
     }
    },
-   "ultimo": 3690.7,
-   "cambio_pct": 1.43
+   "ultimo": 3696.2,
+   "cambio_pct": 1.58
   },
   {
    "id": "btc",
@@ -105,9 +105,9 @@
    "bitget": "BTCUSDT",
    "series": {
     "1h": {
-     "velas": 18050,
+     "velas": 18051,
      "desde": "2024-11-21",
-     "hasta": "2026-12-17T08:00Z",
+     "hasta": "2026-12-17T09:00Z",
      "fuente": "Bitget BTCUSDT"
     },
     "4h": {
@@ -123,8 +123,8 @@
      "fuente": "Bitget BTCUSDT"
     }
    },
-   "ultimo": 45160.18,
-   "cambio_pct": 2.55
+   "ultimo": 44919.56,
+   "cambio_pct": 2.0
   },
   {
    "id": "eth",
@@ -135,9 +135,9 @@
    "bitget": "ETHUSDT",
    "series": {
     "1h": {
-     "velas": 18050,
+     "velas": 18051,
      "desde": "2024-11-21",
-     "hasta": "2026-12-17T08:00Z",
+     "hasta": "2026-12-17T09:00Z",
      "fuente": "Bitget ETHUSDT"
     },
     "4h": {
@@ -153,8 +153,8 @@
      "fuente": "Bitget ETHUSDT"
     }
    },
-   "ultimo": 1407.39,
-   "cambio_pct": 3.45
+   "ultimo": 1405.71,
+   "cambio_pct": 3.33
   },
   {
    "id": "op",
@@ -165,9 +165,9 @@
    "bitget": "OPUSDT",
    "series": {
     "1h": {
-     "velas": 18039,
+     "velas": 18040,
      "desde": "2024-11-22",
-     "hasta": "2026-12-17T08:00Z",
+     "hasta": "2026-12-17T09:00Z",
      "fuente": "Bitget OPUSDT"
     },
     "4h": {
@@ -183,8 +183,8 @@
      "fuente": "Bitget OPUSDT"
     }
    },
-   "ultimo": 0.0642,
-   "cambio_pct": 0.9
+   "ultimo": 0.0646,
+   "cambio_pct": 1.51
   },
   {
    "id": "inj",
@@ -195,9 +195,9 @@
    "bitget": "INJUSDT",
    "series": {
     "1h": {
-     "velas": 18039,
+     "velas": 18040,
      "desde": "2024-11-22",
-     "hasta": "2026-12-17T08:00Z",
+     "hasta": "2026-12-17T09:00Z",
      "fuente": "Bitget INJUSDT"
     },
     "4h": {
@@ -213,8 +213,8 @@
      "fuente": "Bitget INJUSDT"
     }
    },
-   "ultimo": 4.932,
-   "cambio_pct": 4.12
+   "ultimo": 4.958,
+   "cambio_pct": 4.67
   },
   {
    "id": "bch",
@@ -225,9 +225,9 @@
    "bitget": "BCHUSDT",
    "series": {
     "1h": {
-     "velas": 18039,
+     "velas": 18040,
      "desde": "2024-11-22",
-     "hasta": "2026-12-17T08:00Z",
+     "hasta": "2026-12-17T09:00Z",
      "fuente": "Bitget BCHUSDT"
     },
     "4h": {
@@ -243,8 +243,8 @@
      "fuente": "Bitget BCHUSDT"
     }
    },
-   "ultimo": 183.7,
-   "cambio_pct": 4.55
+   "ultimo": 182.8,
+   "cambio_pct": 4.04
   },
   {
    "id": "sui",
@@ -255,9 +255,9 @@
    "bitget": "SUIUSDT",
    "series": {
     "1h": {
-     "velas": 18039,
+     "velas": 18040,
      "desde": "2024-11-22",
-     "hasta": "2026-12-17T08:00Z",
+     "hasta": "2026-12-17T09:00Z",
      "fuente": "Bitget SUIUSDT"
     },
     "4h": {
@@ -273,8 +273,8 @@
      "fuente": "Bitget SUIUSDT"
     }
    },
-   "ultimo": 0.5529,
-   "cambio_pct": 4.84
+   "ultimo": 0.5515,
+   "cambio_pct": 4.57
   }
  ]
 }
