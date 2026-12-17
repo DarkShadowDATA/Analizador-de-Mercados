@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T10:21:53Z",
+ "generado": "2026-12-17T11:21:50Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -651,7 +651,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 71,
     "aciertos_pct": 38.0,
@@ -842,21 +842,21 @@
     "hasta": "2026-12-14"
    },
    "ultima_senal": {
-    "fecha": "2026-12-17T09:00:00Z",
+    "fecha": "2026-12-17T10:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 0.06452,
-    "nivel": 0.06475,
-    "extremo": 0.0649,
-    "poc": 0.062431,
-    "vah": 0.063364,
-    "val": 0.061827,
-    "rsi": 63.387038,
-    "vol_rel": 0.40048,
+    "cierre": 0.06451,
+    "nivel": 0.0649,
+    "extremo": 0.06507,
+    "poc": 0.062391,
+    "vah": 0.063588,
+    "val": 0.061878,
+    "rsi": 63.277251,
+    "vol_rel": 2.16175,
     "atr": 0.000718,
-    "puntos": 2,
+    "puntos": 1,
     "motivos": [
-     "perforación sin volumen (0.4x)"
+     "sacudida con volumen alto (2.2x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1038,7 +1038,7 @@
      "RSI sobrecompra (69)",
      "absorción: vuelta con volumen alto (2.1x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
