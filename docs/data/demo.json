@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T12:21:02Z",
+ "generado": "2026-12-17T12:26:04Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -192,6 +192,21 @@
      "motivo_salida": "tiempo",
      "r": 1.855,
      "barras": 30
+    },
+    {
+     "tipo": "upthrust",
+     "direccion": -1,
+     "puntos": 3,
+     "fecha_senal": "2026-12-17T08:00:00Z",
+     "fecha_entrada": "2026-12-17T12:00:00Z",
+     "fecha_salida": "2026-12-17T12:00:00Z",
+     "entrada": 27029.5,
+     "stop": 27338.046914,
+     "objetivo": 26135.1625,
+     "salida": 27019.25,
+     "motivo_salida": "abierta",
+     "r": -0.002,
+     "barras": 1
     }
    ],
    "metricas": {
