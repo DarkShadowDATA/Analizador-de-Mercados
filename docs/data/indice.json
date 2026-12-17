@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:21:57Z",
+ "actualizado": "2026-12-17T08:21:49Z",
  "temporalidades": [
   "1h",
   "4h",
@@ -15,15 +15,15 @@
    "bitget": null,
    "series": {
     "1h": {
-     "velas": 14117,
+     "velas": 14118,
      "desde": "2024-07-01",
-     "hasta": "2026-12-17T07:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Yahoo ES=F"
     },
     "4h": {
-     "velas": 3824,
+     "velas": 3825,
      "desde": "2024-07-01",
-     "hasta": "2026-12-17T04:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Yahoo ES=F"
     },
     "1d": {
@@ -33,8 +33,8 @@
      "fuente": "Yahoo ES=F"
     }
    },
-   "ultimo": 7076.5,
-   "cambio_pct": 1.5
+   "ultimo": 7086.75,
+   "cambio_pct": 1.64
   },
   {
    "id": "nasdaq100",
@@ -45,15 +45,15 @@
    "bitget": null,
    "series": {
     "1h": {
-     "velas": 14114,
+     "velas": 14115,
      "desde": "2024-07-01",
-     "hasta": "2026-12-17T07:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Yahoo NQ=F"
     },
     "4h": {
-     "velas": 3822,
+     "velas": 3823,
      "desde": "2024-07-01",
-     "hasta": "2026-12-17T04:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Yahoo NQ=F"
     },
     "1d": {
@@ -63,8 +63,8 @@
      "fuente": "Yahoo NQ=F"
     }
    },
-   "ultimo": 26815.0,
-   "cambio_pct": 2.16
+   "ultimo": 26840.25,
+   "cambio_pct": 2.25
   },
   {
    "id": "oro",
@@ -75,15 +75,15 @@
    "bitget": null,
    "series": {
     "1h": {
-     "velas": 14146,
+     "velas": 14147,
      "desde": "2024-07-01",
-     "hasta": "2026-12-17T07:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Yahoo GC=F"
     },
     "4h": {
-     "velas": 3830,
+     "velas": 3831,
      "desde": "2024-07-01",
-     "hasta": "2026-12-17T04:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Yahoo GC=F"
     },
     "1d": {
@@ -93,8 +93,8 @@
      "fuente": "Yahoo GC=F"
     }
    },
-   "ultimo": 3700.3,
-   "cambio_pct": 1.69
+   "ultimo": 3690.7,
+   "cambio_pct": 1.43
   },
   {
    "id": "btc",
@@ -105,15 +105,15 @@
    "bitget": "BTCUSDT",
    "series": {
     "1h": {
-     "velas": 18049,
+     "velas": 18050,
      "desde": "2024-11-21",
-     "hasta": "2026-12-17T07:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget BTCUSDT"
     },
     "4h": {
-     "velas": 13289,
+     "velas": 13290,
      "desde": "2020-11-12",
-     "hasta": "2026-12-17T04:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget BTCUSDT"
     },
     "1d": {
@@ -123,8 +123,8 @@
      "fuente": "Bitget BTCUSDT"
     }
    },
-   "ultimo": 45225.17,
-   "cambio_pct": 2.69
+   "ultimo": 45160.18,
+   "cambio_pct": 2.55
   },
   {
    "id": "eth",
@@ -135,15 +135,15 @@
    "bitget": "ETHUSDT",
    "series": {
     "1h": {
-     "velas": 18049,
+     "velas": 18050,
      "desde": "2024-11-21",
-     "hasta": "2026-12-17T07:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget ETHUSDT"
     },
     "4h": {
-     "velas": 13289,
+     "velas": 13290,
      "desde": "2020-11-12",
-     "hasta": "2026-12-17T04:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget ETHUSDT"
     },
     "1d": {
@@ -153,8 +153,8 @@
      "fuente": "Bitget ETHUSDT"
     }
    },
-   "ultimo": 1409.4,
-   "cambio_pct": 3.6
+   "ultimo": 1407.39,
+   "cambio_pct": 3.45
   },
   {
    "id": "op",
@@ -165,15 +165,15 @@
    "bitget": "OPUSDT",
    "series": {
     "1h": {
-     "velas": 18038,
+     "velas": 18039,
      "desde": "2024-11-22",
-     "hasta": "2026-12-17T07:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget OPUSDT"
     },
     "4h": {
-     "velas": 9916,
+     "velas": 9917,
      "desde": "2022-05-31",
-     "hasta": "2026-12-17T04:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget OPUSDT"
     },
     "1d": {
@@ -183,8 +183,8 @@
      "fuente": "Bitget OPUSDT"
     }
    },
-   "ultimo": 0.0641,
-   "cambio_pct": 0.71
+   "ultimo": 0.0642,
+   "cambio_pct": 0.9
   },
   {
    "id": "inj",
@@ -195,15 +195,15 @@
    "bitget": "INJUSDT",
    "series": {
     "1h": {
-     "velas": 18038,
+     "velas": 18039,
      "desde": "2024-11-22",
-     "hasta": "2026-12-17T07:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget INJUSDT"
     },
     "4h": {
-     "velas": 9195,
+     "velas": 9196,
      "desde": "2022-09-29",
-     "hasta": "2026-12-17T04:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget INJUSDT"
     },
     "1d": {
@@ -213,8 +213,8 @@
      "fuente": "Bitget INJUSDT"
     }
    },
-   "ultimo": 4.87,
-   "cambio_pct": 2.81
+   "ultimo": 4.932,
+   "cambio_pct": 4.12
   },
   {
    "id": "bch",
@@ -225,15 +225,15 @@
    "bitget": "BCHUSDT",
    "series": {
     "1h": {
-     "velas": 18038,
+     "velas": 18039,
      "desde": "2024-11-22",
-     "hasta": "2026-12-17T07:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget BCHUSDT"
     },
     "4h": {
-     "velas": 13286,
+     "velas": 13287,
      "desde": "2020-11-13",
-     "hasta": "2026-12-17T04:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget BCHUSDT"
     },
     "1d": {
@@ -243,8 +243,8 @@
      "fuente": "Bitget BCHUSDT"
     }
    },
-   "ultimo": 183.2,
-   "cambio_pct": 4.27
+   "ultimo": 183.7,
+   "cambio_pct": 4.55
   },
   {
    "id": "sui",
@@ -255,15 +255,15 @@
    "bitget": "SUIUSDT",
    "series": {
     "1h": {
-     "velas": 18038,
+     "velas": 18039,
      "desde": "2024-11-22",
-     "hasta": "2026-12-17T07:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget SUIUSDT"
     },
     "4h": {
-     "velas": 7905,
+     "velas": 7906,
      "desde": "2023-05-03",
-     "hasta": "2026-12-17T04:00Z",
+     "hasta": "2026-12-17T08:00Z",
      "fuente": "Bitget SUIUSDT"
     },
     "1d": {
@@ -273,8 +273,8 @@
      "fuente": "Bitget SUIUSDT"
     }
    },
-   "ultimo": 0.5486,
-   "cambio_pct": 4.02
+   "ultimo": 0.5529,
+   "cambio_pct": 4.84
   }
  ]
 }

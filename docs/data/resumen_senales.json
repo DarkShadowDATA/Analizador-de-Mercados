@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T07:21:58Z",
+ "generado": "2026-12-17T08:21:50Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -974,7 +974,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 108,
     "aciertos_pct": 32.4,
@@ -1040,7 +1040,7 @@
      "retesteo del máximo con menos volumen",
      "volumen seco (0.6x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
