@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T01:21:57Z",
+ "generado": "2026-12-17T02:22:00Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -222,7 +222,7 @@
     "vah": 26462.8875,
     "val": 26147.7,
     "rsi": 63.247935,
-    "vol_rel": 0.298263,
+    "vol_rel": 0.301525,
     "atr": 146.250359,
     "puntos": 3,
     "motivos": [
@@ -241,14 +241,14 @@
     "vah": 26462.8875,
     "val": 26147.7,
     "rsi": 63.247935,
-    "vol_rel": 0.298263,
+    "vol_rel": 0.301525,
     "atr": 146.250359,
     "puntos": 3,
     "motivos": [
      "retesteo del máximo con menos volumen",
      "volumen seco (0.3x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -401,7 +401,7 @@
     "vah": 3733.972482,
     "val": 3693.322432,
     "rsi": 36.266641,
-    "vol_rel": 0.908042,
+    "vol_rel": 0.906756,
     "atr": 15.647009,
     "puntos": 2,
     "motivos": [
