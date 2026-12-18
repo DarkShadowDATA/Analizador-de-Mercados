@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T02:22:07Z",
+ "generado": "2026-12-18T03:21:50Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -391,26 +391,7 @@
      "volumen seco (0.7x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-17T23:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 3710.0,
-    "nivel": 3718.2,
-    "extremo": 3718.2,
-    "poc": 3700.55625,
-    "vah": 3713.55,
-    "val": 3652.9125,
-    "rsi": 53.946964,
-    "vol_rel": 0.735704,
-    "atr": 15.082346,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.7x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "oro",
