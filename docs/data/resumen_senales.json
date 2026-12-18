@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T14:21:52Z",
+ "generado": "2026-12-18T15:22:04Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -522,26 +522,44 @@
     "hasta": "2026-12-18"
    },
    "ultima_senal": {
-    "fecha": "2026-12-18T10:00:00Z",
+    "fecha": "2026-12-18T14:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 44618.0,
-    "nivel": 44345.67,
-    "extremo": 44208.0,
+    "cierre": 44769.48,
+    "nivel": 44208.0,
+    "extremo": 43830.97,
     "poc": 44852.160625,
     "vah": 45997.77625,
-    "val": 44403.87625,
-    "rsi": 43.696474,
-    "vol_rel": 1.378071,
-    "atr": 482.142498,
+    "val": 44304.2575,
+    "rsi": 48.581504,
+    "vol_rel": 1.988315,
+    "atr": 536.997802,
     "puntos": 3,
     "motivos": [
-     "divergencia de RSI",
      "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (1.4x): esperar test"
+     "absorción: vuelta con volumen alto (2.0x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-18T14:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 44769.48,
+    "nivel": 44208.0,
+    "extremo": 43830.97,
+    "poc": 44852.160625,
+    "vah": 45997.77625,
+    "val": 44304.2575,
+    "rsi": 48.581504,
+    "vol_rel": 1.988315,
+    "atr": 536.997802,
+    "puntos": 3,
+    "motivos": [
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "absorción: vuelta con volumen alto (2.0x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "btc",
@@ -654,7 +672,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 71,
     "aciertos_pct": 38.0,
@@ -842,21 +860,22 @@
     "hasta": "2026-12-14"
    },
    "ultima_senal": {
-    "fecha": "2026-12-18T12:00:00Z",
+    "fecha": "2026-12-18T14:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 0.064,
-    "nivel": 0.0636,
-    "extremo": 0.0634,
+    "cierre": 0.06457,
+    "nivel": 0.06321,
+    "extremo": 0.06306,
     "poc": 0.062361,
     "vah": 0.06474,
     "val": 0.061744,
-    "rsi": 45.483903,
-    "vol_rel": 0.491684,
-    "atr": 0.000637,
-    "puntos": 1,
+    "rsi": 51.161899,
+    "vol_rel": 1.512047,
+    "atr": 0.000747,
+    "puntos": 2,
     "motivos": [
-     "sacudida con volumen alto (1.4x): esperar test"
+     "divergencia de RSI",
+     "sacudida con volumen alto (1.5x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1313,7 +1332,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 98,
     "aciertos_pct": 39.8,
