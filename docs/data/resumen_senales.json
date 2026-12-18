@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T16:21:56Z",
+ "generado": "2026-12-18T17:22:06Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -558,7 +558,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)",
      "absorción: vuelta con volumen alto (2.0x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -991,7 +991,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 109,
     "aciertos_pct": 32.1,
@@ -1217,7 +1217,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.7x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
