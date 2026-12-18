@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T15:22:04Z",
+ "generado": "2026-12-18T16:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -85,7 +85,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "4h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 20,
     "aciertos_pct": 50.0,
@@ -558,7 +558,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)",
      "absorción: vuelta con volumen alto (2.0x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -991,7 +991,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 109,
     "aciertos_pct": 32.1,
@@ -1181,25 +1181,44 @@
     "hasta": "2026-12-18"
    },
    "ultima_senal": {
-    "fecha": "2026-12-18T10:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-18T15:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 175.6,
-    "nivel": 174.1,
+    "cierre": 176.9,
+    "nivel": 173.9,
     "extremo": 173.9,
-    "poc": 184.94375,
-    "vah": 186.4625,
-    "val": 176.3375,
-    "rsi": 34.747436,
-    "vol_rel": 3.997968,
-    "atr": 1.91516,
-    "puntos": 2,
+    "poc": 175.21,
+    "vah": 183.76,
+    "val": 173.12,
+    "rsi": 45.976363,
+    "vol_rel": 0.744906,
+    "atr": 2.133177,
+    "puntos": 3,
     "motivos": [
-     "RSI sobreventa (35)",
-     "sacudida con volumen alto (4.0x): esperar test"
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.7x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-18T15:00:00Z",
+    "tipo": "test_spring",
+    "direccion": 1,
+    "cierre": 176.9,
+    "nivel": 173.9,
+    "extremo": 173.9,
+    "poc": 175.21,
+    "vah": 183.76,
+    "val": 173.12,
+    "rsi": 45.976363,
+    "vol_rel": 0.744906,
+    "atr": 2.133177,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.7x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "bch",
@@ -1253,26 +1272,7 @@
      "volumen seco (0.3x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-18T00:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 180.1,
-    "nivel": 176.6,
-    "extremo": 176.6,
-    "poc": 186.3625,
-    "vah": 188.5,
-    "val": 180.425,
-    "rsi": 46.171469,
-    "vol_rel": 0.332827,
-    "atr": 3.896978,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.3x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "bch",
