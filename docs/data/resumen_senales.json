@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T12:21:58Z",
+ "generado": "2026-12-18T13:22:06Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -560,7 +560,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)",
      "sacudida con volumen alto (1.4x): esperar test"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -674,7 +674,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 71,
     "aciertos_pct": 38.0,
@@ -862,22 +862,21 @@
     "hasta": "2026-12-14"
    },
    "ultima_senal": {
-    "fecha": "2026-12-17T13:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 0.06474,
-    "nivel": 0.06507,
-    "extremo": 0.06507,
-    "poc": 0.062354,
-    "vah": 0.063723,
-    "val": 0.0617,
-    "rsi": 62.951656,
-    "vol_rel": 0.155241,
-    "atr": 0.000659,
-    "puntos": 3,
+    "fecha": "2026-12-18T12:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 0.064,
+    "nivel": 0.0636,
+    "extremo": 0.0634,
+    "poc": 0.062361,
+    "vah": 0.06474,
+    "val": 0.061744,
+    "rsi": 45.483903,
+    "vol_rel": 0.491684,
+    "atr": 0.000637,
+    "puntos": 1,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.2x)"
+     "sacudida con volumen alto (1.4x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1023,25 +1022,44 @@
     "hasta": "2026-12-17"
    },
    "ultima_senal": {
-    "fecha": "2026-12-17T09:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 4.913,
-    "nivel": 4.925,
-    "extremo": 4.967,
-    "poc": 4.740812,
-    "vah": 4.8354,
-    "val": 4.6709,
-    "rsi": 63.530035,
-    "vol_rel": 2.08605,
-    "atr": 0.054598,
+    "fecha": "2026-12-18T12:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 4.736,
+    "nivel": 4.712,
+    "extremo": 4.701,
+    "poc": 4.773312,
+    "vah": 4.973575,
+    "val": 4.713775,
+    "rsi": 41.330042,
+    "vol_rel": 0.328317,
+    "atr": 0.051755,
     "puntos": 3,
     "motivos": [
-     "RSI sobrecompra (69)",
-     "absorción: vuelta con volumen alto (2.1x)"
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "perforación sin volumen (0.3x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-18T12:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 4.736,
+    "nivel": 4.712,
+    "extremo": 4.701,
+    "poc": 4.773312,
+    "vah": 4.973575,
+    "val": 4.713775,
+    "rsi": 41.330042,
+    "vol_rel": 0.328317,
+    "atr": 0.051755,
+    "puntos": 3,
+    "motivos": [
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "perforación sin volumen (0.3x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "inj",
