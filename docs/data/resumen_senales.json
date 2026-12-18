@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T05:22:04Z",
+ "generado": "2026-12-18T06:21:51Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1135,32 +1135,32 @@
    "tf": "1h",
    "tendencia": "bajista",
    "total": {
-    "operaciones": 117,
-    "aciertos_pct": 36.8,
-    "r_medio": -0.15,
-    "r_total": -17.56,
-    "factor_beneficio": 0.77,
+    "operaciones": 118,
+    "aciertos_pct": 37.3,
+    "r_medio": -0.137,
+    "r_total": -16.21,
+    "factor_beneficio": 0.79,
     "max_caida_r": 20.53,
-    "rentabilidad_pct": -16.9,
+    "rentabilidad_pct": -15.7,
     "max_caida_pct": 19.2,
     "largos": 62,
-    "cortos": 55,
+    "cortos": 56,
     "desde": "2024-12-02",
-    "hasta": "2026-12-07"
+    "hasta": "2026-12-18"
    },
    "ultimos_2_anios": {
-    "operaciones": 113,
-    "aciertos_pct": 37.2,
-    "r_medio": -0.145,
-    "r_total": -16.36,
-    "factor_beneficio": 0.78,
+    "operaciones": 114,
+    "aciertos_pct": 37.7,
+    "r_medio": -0.132,
+    "r_total": -15.01,
+    "factor_beneficio": 0.8,
     "max_caida_r": 20.36,
-    "rentabilidad_pct": -15.8,
+    "rentabilidad_pct": -14.7,
     "max_caida_pct": 18.7,
     "largos": 60,
-    "cortos": 53,
+    "cortos": 54,
     "desde": "2024-12-21",
-    "hasta": "2026-12-07"
+    "hasta": "2026-12-18"
    },
    "ultima_senal": {
     "fecha": "2026-12-17T21:00:00Z",
