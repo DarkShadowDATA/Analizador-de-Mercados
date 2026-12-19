@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T08:16:02Z",
+ "generado": "2026-12-19T08:21:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -667,25 +667,25 @@
      "entrada": 1582.01,
      "stop": 1588.33804,
      "objetivo": 1514.5,
-     "salida": 1583.94,
-     "motivo_salida": "abierta",
-     "r": 0.0,
+     "salida": 1588.33804,
+     "motivo_salida": "stop",
+     "r": -1.401,
      "barras": 2
     }
    ],
    "metricas": {
-    "operaciones": 23,
-    "aciertos_pct": 26.1,
-    "r_medio": -0.193,
-    "r_total": -4.44,
-    "factor_beneficio": 0.8,
+    "operaciones": 24,
+    "aciertos_pct": 25.0,
+    "r_medio": -0.243,
+    "r_total": -5.84,
+    "factor_beneficio": 0.75,
     "max_caida_r": 16.28,
-    "rentabilidad_pct": -4.9,
+    "rentabilidad_pct": -6.2,
     "max_caida_pct": 15.1,
     "largos": 12,
-    "cortos": 11,
+    "cortos": 12,
     "desde": "2026-11-24",
-    "hasta": "2026-12-17"
+    "hasta": "2026-12-19"
    },
    "bitget": {
     "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
@@ -1081,14 +1081,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-19T08:10:00Z",
      "fecha_entrada": "2026-12-19T08:15:00Z",
-     "fecha_salida": "2026-12-19T08:15:00Z",
+     "fecha_salida": "2026-12-19T08:20:00Z",
      "entrada": 47319.55,
      "stop": 47508.8282,
      "objetivo": 45710.01,
-     "salida": 47356.06,
+     "salida": 47274.74,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 1
+     "barras": 2
     }
    ],
    "metricas": {
@@ -1141,5 +1141,5 @@
    9667.65
   ]
  ],
- "capital_experimento": 7763.05
+ "capital_experimento": 7654.31
 }
