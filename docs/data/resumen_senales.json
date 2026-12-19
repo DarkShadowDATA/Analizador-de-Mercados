@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T19:21:59Z",
+ "generado": "2026-12-19T20:14:54Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -596,22 +596,44 @@
     "hasta": "2026-10-21"
    },
    "ultima_senal": {
-    "fecha": "2026-12-19T08:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-19T16:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 47226.88,
-    "nivel": 47409.99,
+    "cierre": 46926.75,
+    "nivel": 47476.5,
     "extremo": 47476.5,
     "poc": 45080.533,
-    "vah": 46715.614,
+    "vah": 46871.336,
     "val": 43445.452,
-    "rsi": 61.828634,
-    "vol_rel": 0.819934,
-    "atr": 1043.753128,
-    "puntos": 1,
-    "motivos": []
+    "rsi": 58.699198,
+    "vol_rel": 0.628028,
+    "atr": 976.996319,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.6x)"
+    ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-19T16:00:00Z",
+    "tipo": "test_upthrust",
+    "direccion": -1,
+    "cierre": 46926.75,
+    "nivel": 47476.5,
+    "extremo": 47476.5,
+    "poc": 45080.533,
+    "vah": 46871.336,
+    "val": 43445.452,
+    "rsi": 58.699198,
+    "vol_rel": 0.628028,
+    "atr": 976.996319,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.6x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "btc",
@@ -791,7 +813,7 @@
      "RSI sobrecompra (68)",
      "perforación sin volumen (0.4x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -1115,26 +1137,7 @@
      "perforación sin volumen (0.6x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-19T04:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 5.04,
-    "nivel": 5.074,
-    "extremo": 5.098,
-    "poc": 4.730187,
-    "vah": 4.91075,
-    "val": 4.67,
-    "rsi": 60.371849,
-    "vol_rel": 0.595928,
-    "atr": 0.12652,
-    "puntos": 3,
-    "motivos": [
-     "divergencia de RSI",
-     "perforación sin volumen (0.6x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "inj",
@@ -1295,26 +1298,7 @@
      "perforación sin volumen (0.7x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-19T04:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 187.8,
-    "nivel": 187.9,
-    "extremo": 188.5,
-    "poc": 186.34875,
-    "vah": 188.16,
-    "val": 179.3625,
-    "rsi": 61.160021,
-    "vol_rel": 0.692665,
-    "atr": 4.114184,
-    "puntos": 3,
-    "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.7x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "bch",
@@ -1494,7 +1478,7 @@
      "RSI sobrecompra (72)",
      "perforación sin volumen (0.8x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
