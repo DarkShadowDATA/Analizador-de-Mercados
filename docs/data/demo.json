@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T03:21:02Z",
+ "generado": "2026-12-20T03:26:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -61,9 +61,9 @@
      "entrada": 1563.52,
      "stop": 1630.694749,
      "objetivo": 1361.995753,
-     "salida": 1555.88,
+     "salida": 1542.67,
      "motivo_salida": "abierta",
-     "r": 0.077,
+     "r": 0.273,
      "barras": 4
     }
    ],
@@ -93,9 +93,9 @@
      "entrada": 46926.75,
      "stop": 48453.496319,
      "objetivo": 43445.452,
-     "salida": 46737.81,
+     "salida": 46406.59,
      "motivo_salida": "abierta",
-     "r": 0.075,
+     "r": 0.292,
      "barras": 2
     }
    ],
@@ -328,9 +328,9 @@
      "entrada": 187.8,
      "stop": 192.614184,
      "objetivo": 179.3625,
-     "salida": 182.0,
+     "salida": 181.5,
      "motivo_salida": "abierta",
-     "r": 1.143,
+     "r": 1.247,
      "barras": 5
     }
    ],
@@ -372,9 +372,9 @@
      "entrada": 0.6174,
      "stop": 0.639688,
      "objetivo": 0.555,
-     "salida": 0.5989,
+     "salida": 0.5933,
      "motivo_salida": "abierta",
-     "r": 0.786,
+     "r": 1.038,
      "barras": 4
     }
    ],
