@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T08:01:01Z",
+ "generado": "2026-12-20T08:06:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -57,14 +57,14 @@
      "puntos": 3,
      "fecha_senal": "2026-12-19T08:00:00Z",
      "fecha_entrada": "2026-12-19T12:00:00Z",
-     "fecha_salida": "2026-12-20T04:00:00Z",
+     "fecha_salida": "2026-12-20T08:00:00Z",
      "entrada": 1563.52,
      "stop": 1630.694749,
      "objetivo": 1361.995753,
-     "salida": 1543.8,
+     "salida": 1551.16,
      "motivo_salida": "abierta",
-     "r": 0.257,
-     "barras": 5
+     "r": 0.147,
+     "barras": 6
     }
    ],
    "metricas": {
@@ -89,14 +89,14 @@
      "puntos": 3,
      "fecha_senal": "2026-12-19T16:00:00Z",
      "fecha_entrada": "2026-12-19T20:00:00Z",
-     "fecha_salida": "2026-12-20T04:00:00Z",
+     "fecha_salida": "2026-12-20T08:00:00Z",
      "entrada": 46926.75,
      "stop": 48453.496319,
      "objetivo": 43445.452,
-     "salida": 46450.94,
+     "salida": 46541.33,
      "motivo_salida": "abierta",
-     "r": 0.263,
-     "barras": 3
+     "r": 0.203,
+     "barras": 4
     }
    ],
    "metricas": {
@@ -324,14 +324,14 @@
      "puntos": 3,
      "fecha_senal": "2026-12-19T04:00:00Z",
      "fecha_entrada": "2026-12-19T08:00:00Z",
-     "fecha_salida": "2026-12-20T04:00:00Z",
+     "fecha_salida": "2026-12-20T08:00:00Z",
      "entrada": 187.8,
      "stop": 192.614184,
      "objetivo": 179.3625,
-     "salida": 182.1,
+     "salida": 182.2,
      "motivo_salida": "abierta",
-     "r": 1.123,
-     "barras": 6
+     "r": 1.102,
+     "barras": 7
     }
    ],
    "metricas": {
@@ -368,14 +368,14 @@
      "puntos": 3,
      "fecha_senal": "2026-12-19T08:00:00Z",
      "fecha_entrada": "2026-12-19T12:00:00Z",
-     "fecha_salida": "2026-12-20T04:00:00Z",
+     "fecha_salida": "2026-12-20T08:00:00Z",
      "entrada": 0.6174,
      "stop": 0.639688,
      "objetivo": 0.555,
-     "salida": 0.5938,
+     "salida": 0.5949,
      "motivo_salida": "abierta",
-     "r": 1.015,
-     "barras": 5
+     "r": 0.966,
+     "barras": 6
     }
    ],
    "metricas": {
