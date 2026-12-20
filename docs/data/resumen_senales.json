@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T21:22:01Z",
+ "generado": "2026-12-20T22:52:37Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -512,7 +512,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 87,
     "aciertos_pct": 39.1,
@@ -996,7 +996,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 109,
     "aciertos_pct": 32.1,
@@ -1157,7 +1157,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 118,
     "aciertos_pct": 37.3,
@@ -1349,23 +1349,20 @@
     "hasta": "2026-12-06"
    },
    "ultima_senal": {
-    "fecha": "2026-12-16T18:00:00Z",
-    "tipo": "test_spring",
+    "fecha": "2026-12-20T21:00:00Z",
+    "tipo": "spring",
     "direccion": 1,
-    "cierre": 0.526,
-    "nivel": 0.5147,
-    "extremo": 0.5147,
-    "poc": 0.537793,
-    "vah": 0.549925,
-    "val": 0.526715,
-    "rsi": 43.938338,
-    "vol_rel": 0.271007,
-    "atr": 0.006736,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.3x)"
-    ]
+    "cierre": 0.5859,
+    "nivel": 0.5858,
+    "extremo": 0.5826,
+    "poc": 0.59585,
+    "vah": 0.60274,
+    "val": 0.59108,
+    "rsi": 36.28584,
+    "vol_rel": 1.201062,
+    "atr": 0.005949,
+    "puntos": 1,
+    "motivos": []
    },
    "senal_activa": null
   },
