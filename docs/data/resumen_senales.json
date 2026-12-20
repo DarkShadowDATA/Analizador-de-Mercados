@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T03:21:53Z",
+ "generado": "2026-12-20T04:22:01Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -632,7 +632,7 @@
      "retesteo del máximo con menos volumen",
      "volumen seco (0.6x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -855,7 +855,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 94,
     "aciertos_pct": 35.1,
@@ -1441,26 +1441,7 @@
      "perforación sin volumen (0.8x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-19T12:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 0.6023,
-    "nivel": 0.6134,
-    "extremo": 0.625,
-    "poc": 0.5816,
-    "vah": 0.5914,
-    "val": 0.555,
-    "rsi": 62.931881,
-    "vol_rel": 0.694567,
-    "atr": 0.014853,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobrecompra (72)",
-     "perforación sin volumen (0.8x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "sui",
