@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T15:21:59Z",
+ "generado": "2026-12-20T16:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -704,22 +704,21 @@
     "hasta": "2026-12-07"
    },
    "ultima_senal": {
-    "fecha": "2026-12-19T03:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 1558.27,
-    "nivel": 1574.21,
-    "extremo": 1574.21,
-    "poc": 1429.113375,
-    "vah": 1498.68025,
-    "val": 1419.17525,
-    "rsi": 73.632186,
-    "vol_rel": 0.587075,
-    "atr": 22.547107,
-    "puntos": 3,
+    "fecha": "2026-12-20T15:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 1533.86,
+    "nivel": 1531.25,
+    "extremo": 1514.67,
+    "poc": 1564.63575,
+    "vah": 1567.464,
+    "val": 1541.067,
+    "rsi": 42.936372,
+    "vol_rel": 0.722877,
+    "atr": 15.640745,
+    "puntos": 1,
     "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.6x)"
+     "sacudida con volumen alto (4.7x): esperar test"
     ]
    },
    "senal_activa": null
