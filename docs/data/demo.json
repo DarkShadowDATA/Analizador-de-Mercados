@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T14:01:03Z",
+ "generado": "2026-12-20T14:06:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -772,25 +772,25 @@
      "entrada": 1567.9,
      "stop": 1585.585633,
      "objetivo": 1534.79,
-     "salida": 1533.85,
-     "motivo_salida": "abierta",
-     "r": 0.0,
+     "salida": 1534.79,
+     "motivo_salida": "objetivo",
+     "r": 1.732,
      "barras": 10
     }
    ],
    "metricas": {
-    "operaciones": 24,
-    "aciertos_pct": 25.0,
-    "r_medio": -0.243,
-    "r_total": -5.84,
-    "factor_beneficio": 0.75,
+    "operaciones": 25,
+    "aciertos_pct": 28.0,
+    "r_medio": -0.164,
+    "r_total": -4.1,
+    "factor_beneficio": 0.83,
     "max_caida_r": 16.28,
-    "rentabilidad_pct": -6.2,
+    "rentabilidad_pct": -4.6,
     "max_caida_pct": 15.1,
     "largos": 12,
-    "cortos": 12,
+    "cortos": 13,
     "desde": "2026-11-24",
-    "hasta": "2026-12-19"
+    "hasta": "2026-12-20"
    },
    "bitget": {
     "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
@@ -1194,6 +1194,21 @@
      "motivo_salida": "tiempo",
      "r": 0.888,
      "barras": 189
+    },
+    {
+     "tipo": "upthrust_asia",
+     "direccion": -1,
+     "puntos": 0,
+     "fecha_senal": "2026-12-20T14:00:00Z",
+     "fecha_entrada": "2026-12-20T14:05:00Z",
+     "fecha_salida": "2026-12-20T14:05:00Z",
+     "entrada": 46576.07,
+     "stop": 47460.62651,
+     "objetivo": 46148.12,
+     "salida": 46477.24,
+     "motivo_salida": "abierta",
+     "r": 0.0,
+     "barras": 1
     }
    ],
    "metricas": {
@@ -1250,5 +1265,5 @@
    9567.58
   ]
  ],
- "capital_experimento": 7722.31
+ "capital_experimento": 7856.04
 }
