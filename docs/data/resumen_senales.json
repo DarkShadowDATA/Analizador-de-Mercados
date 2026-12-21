@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T21:21:55Z",
+ "generado": "2026-12-21T22:22:00Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -722,7 +722,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)",
      "sacudida con volumen alto (1.3x): esperar test"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -1000,7 +1000,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 109,
     "aciertos_pct": 32.1,
