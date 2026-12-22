@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T20:22:02Z",
+ "generado": "2026-12-22T21:22:04Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -80,27 +80,7 @@
      "sacudida con volumen alto (3.0x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-22T17:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 7357.0,
-    "nivel": 7355.5,
-    "extremo": 7344.25,
-    "poc": 7372.4,
-    "vah": 7423.7,
-    "val": 7353.5,
-    "rsi": 32.138149,
-    "vol_rel": 2.952099,
-    "atr": 17.093269,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobreventa (32)",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (3.0x): esperar test"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "sp500",
@@ -838,7 +818,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 94,
     "aciertos_pct": 35.1,
@@ -1159,7 +1139,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 118,
     "aciertos_pct": 37.3,
@@ -1322,7 +1302,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 98,
     "aciertos_pct": 39.8,
