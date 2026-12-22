@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T11:30:22Z",
+ "generado": "2026-12-22T12:21:59Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -980,7 +980,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 109,
     "aciertos_pct": 32.1,
