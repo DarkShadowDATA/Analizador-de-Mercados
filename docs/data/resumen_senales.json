@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T06:22:00Z",
+ "generado": "2026-12-22T07:21:54Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -409,7 +409,7 @@
      "RSI sobreventa (27)",
      "nivel en zona de volumen (VAL del perfil anclado)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -673,7 +673,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 73,
     "aciertos_pct": 37.0,
@@ -1228,7 +1228,7 @@
      "nivel en zona de volumen (POC del perfil anclado)",
      "perforación sin volumen (0.3x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
