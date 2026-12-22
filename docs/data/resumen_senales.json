@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T16:22:09Z",
+ "generado": "2026-12-22T17:21:50Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -61,22 +61,22 @@
     "hasta": "2026-12-10"
    },
    "ultima_senal": {
-    "fecha": "2026-12-22T15:00:00Z",
+    "fecha": "2026-12-22T16:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 7369.0,
-    "nivel": 7364.5,
-    "extremo": 7357.0,
+    "cierre": 7365.5,
+    "nivel": 7357.0,
+    "extremo": 7355.5,
     "poc": 7372.4,
     "vah": 7423.7,
     "val": 7353.5,
-    "rsi": 37.223818,
-    "vol_rel": 4.498646,
-    "atr": 16.362607,
+    "rsi": 35.662868,
+    "vol_rel": 2.786208,
+    "atr": 16.658136,
     "puntos": 2,
     "motivos": [
      "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (4.5x): esperar test"
+     "sacudida con volumen alto (2.8x): esperar test"
     ]
    },
    "senal_activa": null
@@ -654,7 +654,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 73,
     "aciertos_pct": 37.0,
