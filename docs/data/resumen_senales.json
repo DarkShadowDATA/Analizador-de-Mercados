@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T19:32:34Z",
+ "generado": "2026-12-22T20:22:02Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -99,7 +99,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)",
      "sacudida con volumen alto (3.0x): esperar test"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -513,7 +513,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 88,
     "aciertos_pct": 38.6,
@@ -868,22 +868,21 @@
     "hasta": "2026-12-14"
    },
    "ultima_senal": {
-    "fecha": "2026-12-19T17:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 0.06346,
-    "nivel": 0.06306,
-    "extremo": 0.06279,
-    "poc": 0.065831,
-    "vah": 0.066248,
-    "val": 0.064221,
-    "rsi": 34.187683,
-    "vol_rel": 1.506702,
-    "atr": 0.000726,
+    "fecha": "2026-12-22T19:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 0.06034,
+    "nivel": 0.06052,
+    "extremo": 0.06062,
+    "poc": 0.059793,
+    "vah": 0.060449,
+    "val": 0.058827,
+    "rsi": 57.820578,
+    "vol_rel": 0.928571,
+    "atr": 0.000773,
     "puntos": 2,
     "motivos": [
-     "RSI sobreventa (34)",
-     "sacudida con volumen alto (1.5x): esperar test"
+     "nivel en zona de volumen (VAH del perfil anclado)"
     ]
    },
    "senal_activa": null
@@ -999,7 +998,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 109,
     "aciertos_pct": 32.1,
@@ -1406,23 +1405,20 @@
     "hasta": "2026-12-21"
    },
    "ultima_senal": {
-    "fecha": "2026-12-19T12:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 0.6023,
-    "nivel": 0.6134,
-    "extremo": 0.625,
-    "poc": 0.5816,
-    "vah": 0.5914,
-    "val": 0.555,
-    "rsi": 62.931881,
-    "vol_rel": 0.694567,
-    "atr": 0.014853,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobrecompra (72)",
-     "perforación sin volumen (0.8x)"
-    ]
+    "fecha": "2026-12-22T16:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 0.5522,
+    "nivel": 0.5477,
+    "extremo": 0.5446,
+    "poc": 0.5956,
+    "vah": 0.6082,
+    "val": 0.5606,
+    "rsi": 36.243748,
+    "vol_rel": 0.999695,
+    "atr": 0.012575,
+    "puntos": 1,
+    "motivos": []
    },
    "senal_activa": null
   },
