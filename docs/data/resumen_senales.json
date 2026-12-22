@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T04:21:57Z",
+ "generado": "2026-12-22T05:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -320,21 +320,21 @@
     "hasta": "2025-12-02"
    },
    "ultima_senal": {
-    "fecha": "2026-09-23T00:00:00Z",
+    "fecha": "2026-12-21T00:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 30764.75,
-    "nivel": 30862.75,
-    "extremo": 31094.75,
-    "poc": 29488.784375,
-    "vah": 30024.10625,
-    "val": 28953.4625,
-    "rsi": 65.132787,
-    "vol_rel": 1.156461,
-    "atr": 487.496458,
-    "puntos": 2,
+    "cierre": 28177.5,
+    "nivel": 28279.25,
+    "extremo": 28342.25,
+    "poc": 27217.5,
+    "vah": 29292.5,
+    "val": 25474.5,
+    "rsi": 60.02573,
+    "vol_rel": 1.353663,
+    "atr": 737.638131,
+    "puntos": 1,
     "motivos": [
-     "RSI sobrecompra (70)"
+     "sacudida con volumen alto (1.4x): esperar test"
     ]
    },
    "senal_activa": null
@@ -493,7 +493,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 88,
     "aciertos_pct": 38.6,
@@ -1142,7 +1142,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 118,
     "aciertos_pct": 37.3,
@@ -1172,25 +1172,46 @@
     "hasta": "2026-12-18"
    },
    "ultima_senal": {
-    "fecha": "2026-12-21T09:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 177.4,
-    "nivel": 177.2,
-    "extremo": 177.1,
-    "poc": 182.70625,
-    "vah": 185.725,
-    "val": 180.2625,
-    "rsi": 31.40932,
-    "vol_rel": 1.503817,
-    "atr": 1.671046,
-    "puntos": 2,
+    "fecha": "2026-12-22T04:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 181.8,
+    "nivel": 184.4,
+    "extremo": 184.6,
+    "poc": 183.91375,
+    "vah": 188.6,
+    "val": 178.005,
+    "rsi": 60.071507,
+    "vol_rel": 0.34558,
+    "atr": 1.987098,
+    "puntos": 4,
     "motivos": [
-     "RSI sobreventa (31)",
-     "sacudida con volumen alto (1.5x): esperar test"
+     "divergencia de RSI",
+     "nivel en zona de volumen (POC del perfil anclado)",
+     "perforación sin volumen (0.3x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-22T04:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 181.8,
+    "nivel": 184.4,
+    "extremo": 184.6,
+    "poc": 183.91375,
+    "vah": 188.6,
+    "val": 178.005,
+    "rsi": 60.071507,
+    "vol_rel": 0.34558,
+    "atr": 1.987098,
+    "puntos": 4,
+    "motivos": [
+     "divergencia de RSI",
+     "nivel en zona de volumen (POC del perfil anclado)",
+     "perforación sin volumen (0.3x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "bch",
