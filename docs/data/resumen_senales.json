@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T08:22:16Z",
+ "generado": "2026-12-22T09:21:53Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -391,26 +391,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-22T05:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 3624.2,
-    "nivel": 3620.3,
-    "extremo": 3610.3,
-    "poc": 3665.25625,
-    "vah": 3676.2475,
-    "val": 3634.725,
-    "rsi": 36.811578,
-    "vol_rel": 0.693174,
-    "atr": 13.552737,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobreventa (27)",
-     "nivel en zona de volumen (VAL del perfil anclado)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "oro",
@@ -673,7 +654,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 73,
     "aciertos_pct": 37.0,
