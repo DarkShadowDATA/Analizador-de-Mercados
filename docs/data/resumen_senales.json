@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T02:21:54Z",
+ "generado": "2026-12-22T02:47:34Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1162,7 +1162,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 118,
     "aciertos_pct": 37.3,
