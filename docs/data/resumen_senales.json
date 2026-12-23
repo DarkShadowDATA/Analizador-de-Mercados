@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T18:22:03Z",
+ "generado": "2026-12-23T19:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -33,32 +33,32 @@
    "tf": "1h",
    "tendencia": "alcista",
    "total": {
-    "operaciones": 77,
-    "aciertos_pct": 37.7,
-    "r_medio": -0.186,
-    "r_total": -14.35,
-    "factor_beneficio": 0.72,
+    "operaciones": 78,
+    "aciertos_pct": 38.5,
+    "r_medio": -0.157,
+    "r_total": -12.24,
+    "factor_beneficio": 0.76,
     "max_caida_r": 18.9,
-    "rentabilidad_pct": -13.9,
+    "rentabilidad_pct": -12.0,
     "max_caida_pct": 17.5,
-    "largos": 33,
+    "largos": 34,
     "cortos": 44,
     "desde": "2024-07-17",
-    "hasta": "2026-12-10"
+    "hasta": "2026-12-23"
    },
    "ultimos_2_anios": {
-    "operaciones": 68,
-    "aciertos_pct": 41.2,
-    "r_medio": -0.104,
-    "r_total": -7.06,
-    "factor_beneficio": 0.83,
+    "operaciones": 69,
+    "aciertos_pct": 42.0,
+    "r_medio": -0.072,
+    "r_total": -4.95,
+    "factor_beneficio": 0.88,
     "max_caida_r": 14.2,
-    "rentabilidad_pct": -7.3,
+    "rentabilidad_pct": -5.3,
     "max_caida_pct": 13.4,
-    "largos": 31,
+    "largos": 32,
     "cortos": 37,
     "desde": "2025-01-02",
-    "hasta": "2026-12-10"
+    "hasta": "2026-12-23"
    },
    "ultima_senal": {
     "fecha": "2026-12-23T17:00:00Z",
@@ -99,7 +99,7 @@
      "nivel en zona de volumen (VAH del perfil anclado)",
      "sacudida con volumen alto (2.6x): esperar test"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
