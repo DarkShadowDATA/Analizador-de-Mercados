@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T01:22:00Z",
+ "generado": "2026-12-23T02:21:51Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -331,12 +331,10 @@
     "vah": 29292.5,
     "val": 25474.5,
     "rsi": 60.02573,
-    "vol_rel": 1.353663,
+    "vol_rel": 1.029276,
     "atr": 737.638131,
     "puntos": 1,
-    "motivos": [
-     "sacudida con volumen alto (1.4x): esperar test"
-    ]
+    "motivos": []
    },
    "senal_activa": null
   },
@@ -978,7 +976,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 109,
     "aciertos_pct": 32.1,
@@ -1139,7 +1137,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 118,
     "aciertos_pct": 37.3,
@@ -1302,7 +1300,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 98,
     "aciertos_pct": 39.8,
