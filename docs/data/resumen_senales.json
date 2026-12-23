@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T10:21:58Z",
+ "generado": "2026-12-23T11:21:59Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1300,7 +1300,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 98,
     "aciertos_pct": 39.8,
