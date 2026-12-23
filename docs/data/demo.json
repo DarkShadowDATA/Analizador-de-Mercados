@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T13:41:02Z",
+ "generado": "2026-12-23T13:46:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -61,9 +61,9 @@
      "entrada": 1563.52,
      "stop": 1630.694749,
      "objetivo": 1361.995753,
-     "salida": 1517.05,
+     "salida": 1509.72,
      "motivo_salida": "abierta",
-     "r": 0.655,
+     "r": 0.764,
      "barras": 25
     }
    ],
