@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T23:27:17Z",
+ "generado": "2026-12-24T00:17:22Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -321,22 +321,44 @@
     "hasta": "2025-12-02"
    },
    "ultima_senal": {
-    "fecha": "2026-12-21T00:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-23T00:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 28177.5,
-    "nivel": 28279.25,
+    "cierre": 28191.0,
+    "nivel": 28342.25,
     "extremo": 28342.25,
     "poc": 27217.5,
-    "vah": 29292.5,
+    "vah": 29126.5,
     "val": 25474.5,
-    "rsi": 60.02573,
-    "vol_rel": 1.029276,
-    "atr": 737.638131,
-    "puntos": 1,
-    "motivos": []
+    "rsi": 59.114949,
+    "vol_rel": 0.019242,
+    "atr": 714.094868,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.0x)"
+    ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-23T00:00:00Z",
+    "tipo": "test_upthrust",
+    "direccion": -1,
+    "cierre": 28191.0,
+    "nivel": 28342.25,
+    "extremo": 28342.25,
+    "poc": 27217.5,
+    "vah": 29126.5,
+    "val": 25474.5,
+    "rsi": 59.114949,
+    "vol_rel": 0.019242,
+    "atr": 714.094868,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.0x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "oro",
@@ -372,25 +394,44 @@
     "hasta": "2026-12-18"
    },
    "ultima_senal": {
-    "fecha": "2026-12-23T15:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 3592.2,
-    "nivel": 3583.8999,
-    "extremo": 3581.6001,
-    "poc": 3617.940071,
-    "vah": 3647.960048,
-    "val": 3597.400088,
-    "rsi": 39.031524,
-    "vol_rel": 2.987278,
-    "atr": 14.338542,
-    "puntos": 2,
+    "fecha": "2026-12-23T23:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 3632.3,
+    "nivel": 3642.2,
+    "extremo": 3644.3,
+    "poc": 3620.003789,
+    "vah": 3628.625025,
+    "val": 3600.41007,
+    "rsi": 56.391652,
+    "vol_rel": 0.579984,
+    "atr": 13.578891,
+    "puntos": 3,
     "motivos": [
      "divergencia de RSI",
-     "sacudida con volumen alto (3.0x): esperar test"
+     "perforación sin volumen (0.6x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-23T23:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 3632.3,
+    "nivel": 3642.2,
+    "extremo": 3644.3,
+    "poc": 3620.003789,
+    "vah": 3628.625025,
+    "val": 3600.41007,
+    "rsi": 56.391652,
+    "vol_rel": 0.579984,
+    "atr": 13.578891,
+    "puntos": 3,
+    "motivos": [
+     "divergencia de RSI",
+     "perforación sin volumen (0.6x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "oro",
@@ -993,17 +1034,17 @@
     "hasta": "2026-12-17"
    },
    "ultimos_2_anios": {
-    "operaciones": 105,
-    "aciertos_pct": 31.4,
-    "r_medio": -0.358,
-    "r_total": -37.58,
-    "factor_beneficio": 0.47,
-    "max_caida_r": 38.64,
-    "rentabilidad_pct": -31.7,
-    "max_caida_pct": 32.4,
+    "operaciones": 104,
+    "aciertos_pct": 31.7,
+    "r_medio": -0.351,
+    "r_total": -36.52,
+    "factor_beneficio": 0.48,
+    "max_caida_r": 38.54,
+    "rentabilidad_pct": -31.0,
+    "max_caida_pct": 32.3,
     "largos": 52,
-    "cortos": 53,
-    "desde": "2024-12-23",
+    "cortos": 52,
+    "desde": "2025-01-02",
     "hasta": "2026-12-17"
    },
    "ultima_senal": {
@@ -1317,17 +1358,17 @@
     "hasta": "2026-12-06"
    },
    "ultimos_2_anios": {
-    "operaciones": 95,
-    "aciertos_pct": 38.9,
-    "r_medio": -0.194,
-    "r_total": -18.39,
-    "factor_beneficio": 0.68,
+    "operaciones": 94,
+    "aciertos_pct": 39.4,
+    "r_medio": -0.185,
+    "r_total": -17.35,
+    "factor_beneficio": 0.69,
     "max_caida_r": 22.13,
-    "rentabilidad_pct": -17.3,
+    "rentabilidad_pct": -16.4,
     "max_caida_pct": 20.2,
     "largos": 29,
-    "cortos": 66,
-    "desde": "2024-12-23",
+    "cortos": 65,
+    "desde": "2024-12-28",
     "hasta": "2026-12-06"
    },
    "ultima_senal": {
