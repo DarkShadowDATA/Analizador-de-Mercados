@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T09:22:00Z",
+ "generado": "2026-12-24T10:21:54Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -522,22 +522,21 @@
     "hasta": "2026-12-21"
    },
    "ultima_senal": {
-    "fecha": "2026-12-20T23:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 46444.54,
-    "nivel": 45888.0,
-    "extremo": 45888.0,
-    "poc": 46487.985,
-    "vah": 47125.028,
-    "val": 46290.282,
-    "rsi": 47.576118,
-    "vol_rel": 0.698573,
-    "atr": 412.912603,
-    "puntos": 3,
+    "fecha": "2026-12-24T09:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 48245.61,
+    "nivel": 48288.29,
+    "extremo": 48352.64,
+    "poc": 47208.970625,
+    "vah": 48026.9895,
+    "val": 46735.38075,
+    "rsi": 71.755915,
+    "vol_rel": 1.230052,
+    "atr": 382.218686,
+    "puntos": 2,
     "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.7x)"
+     "RSI sobrecompra (72)"
     ]
    },
    "senal_activa": null
@@ -866,7 +865,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "4h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 38,
     "aciertos_pct": 52.6,
