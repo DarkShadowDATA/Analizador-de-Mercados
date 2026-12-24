@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T10:21:02Z",
+ "generado": "2026-12-24T10:26:03Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -61,19 +61,19 @@
      "entrada": 1563.52,
      "stop": 1630.694749,
      "objetivo": 1361.995753,
-     "salida": 1569.32,
+     "salida": 1568.34,
      "motivo_salida": "tiempo",
-     "r": -0.124,
+     "r": -0.109,
      "barras": 30
     }
    ],
    "metricas": {
     "operaciones": 1,
     "aciertos_pct": 0.0,
-    "r_medio": -0.124,
-    "r_total": -0.12,
+    "r_medio": -0.109,
+    "r_total": -0.11,
     "factor_beneficio": 0.0,
-    "max_caida_r": 0.12,
+    "max_caida_r": 0.11,
     "rentabilidad_pct": -0.1,
     "max_caida_pct": 0.1,
     "largos": 0,
@@ -1338,7 +1338,7 @@
    }
   }
  ],
- "capital": 9880.53,
+ "capital": 9881.97,
  "curva": [
   [
    "2026-11-23T00:00:00Z",
@@ -1386,7 +1386,7 @@
   ],
   [
    "2026-12-24T08:00:00Z",
-   9880.53
+   9881.97
   ]
  ],
  "capital_experimento": 7556.15
