@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T06:12:30Z",
+ "generado": "2026-12-24T06:22:11Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -709,7 +709,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "4h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 51,
     "aciertos_pct": 68.6,
