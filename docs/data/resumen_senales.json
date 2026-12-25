@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T02:21:57Z",
+ "generado": "2026-12-25T03:22:28Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -684,25 +684,44 @@
     "hasta": "2026-12-22"
    },
    "ultima_senal": {
-    "fecha": "2026-12-24T14:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-25T02:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 1574.7,
-    "nivel": 1578.22,
+    "cierre": 1563.49,
+    "nivel": 1582.04,
     "extremo": 1582.04,
-    "poc": 1522.889875,
-    "vah": 1552.01075,
-    "val": 1501.36575,
-    "rsi": 69.75753,
-    "vol_rel": 1.955908,
-    "atr": 13.950017,
-    "puntos": 2,
+    "poc": 1566.26375,
+    "vah": 1579.784,
+    "val": 1528.7075,
+    "rsi": 55.839149,
+    "vol_rel": 0.246324,
+    "atr": 15.165551,
+    "puntos": 3,
     "motivos": [
-     "RSI sobrecompra (70)",
-     "sacudida con volumen alto (2.0x): esperar test"
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.2x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-25T02:00:00Z",
+    "tipo": "test_upthrust",
+    "direccion": -1,
+    "cierre": 1563.49,
+    "nivel": 1582.04,
+    "extremo": 1582.04,
+    "poc": 1566.26375,
+    "vah": 1579.784,
+    "val": 1528.7075,
+    "rsi": 55.839149,
+    "vol_rel": 0.246324,
+    "atr": 15.165551,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.2x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "eth",
