@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T06:21:49Z",
+ "generado": "2026-12-25T07:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -885,7 +885,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "4h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 38,
     "aciertos_pct": 52.6,
