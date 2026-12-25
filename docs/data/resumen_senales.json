@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T01:21:58Z",
+ "generado": "2026-12-25T02:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -331,7 +331,7 @@
     "vah": 29126.5,
     "val": 25474.5,
     "rsi": 59.761973,
-    "vol_rel": 0.459855,
+    "vol_rel": 0.463137,
     "atr": 698.540898,
     "puntos": 2,
     "motivos": [
