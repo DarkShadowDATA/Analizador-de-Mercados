@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T10:22:05Z",
+ "generado": "2026-12-25T11:22:02Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1204,26 +1204,7 @@
      "perforación sin volumen (0.2x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-25T07:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 187.2,
-    "nivel": 187.3,
-    "extremo": 188.0,
-    "poc": 183.54125,
-    "vah": 185.825,
-    "val": 182.9975,
-    "rsi": 62.641803,
-    "vol_rel": 0.220341,
-    "atr": 1.632209,
-    "puntos": 3,
-    "motivos": [
-     "divergencia de RSI",
-     "perforación sin volumen (0.2x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "bch",
