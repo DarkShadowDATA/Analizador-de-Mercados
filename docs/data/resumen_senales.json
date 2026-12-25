@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T15:22:00Z",
+ "generado": "2026-12-25T16:21:48Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -592,26 +592,7 @@
      "volumen seco (0.5x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-25T00:00:00Z",
-    "tipo": "test_upthrust",
-    "direccion": -1,
-    "cierre": 49367.86,
-    "nivel": 49960.94,
-    "extremo": 49960.94,
-    "poc": 47146.62825,
-    "vah": 47489.837,
-    "val": 44881.4505,
-    "rsi": 64.734708,
-    "vol_rel": 0.502812,
-    "atr": 1014.082858,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del máximo con menos volumen",
-     "volumen seco (0.5x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "btc",
@@ -755,22 +736,20 @@
     "hasta": "2026-12-24"
    },
    "ultima_senal": {
-    "fecha": "2026-12-24T12:00:00Z",
+    "fecha": "2026-12-25T12:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 1578.35,
-    "nivel": 1585.07,
-    "extremo": 1603.82,
-    "poc": 1522.9885,
-    "vah": 1568.333,
-    "val": 1481.587,
-    "rsi": 63.064126,
-    "vol_rel": 1.288992,
-    "atr": 34.371981,
-    "puntos": 2,
-    "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)"
-    ]
+    "cierre": 1574.28,
+    "nivel": 1603.82,
+    "extremo": 1626.08,
+    "poc": 1524.84125,
+    "vah": 1576.5855,
+    "val": 1482.096,
+    "rsi": 56.780071,
+    "vol_rel": 0.943541,
+    "atr": 36.88021,
+    "puntos": 1,
+    "motivos": []
    },
    "senal_activa": null
   },
@@ -1222,7 +1201,7 @@
      "retesteo del máximo con menos volumen",
      "volumen seco (0.2x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
