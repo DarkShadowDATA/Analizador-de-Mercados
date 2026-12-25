@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T00:21:57Z",
+ "generado": "2026-12-25T01:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -377,41 +377,21 @@
     "fecha": "2026-12-24T15:30:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 3649.0,
-    "nivel": 3652.0,
+    "cierre": 3649.3,
+    "nivel": 3658.6001,
     "extremo": 3663.3999,
     "poc": 3619.432507,
     "vah": 3632.724975,
-    "val": 3597.96006,
-    "rsi": 59.701492,
-    "vol_rel": 0.942004,
-    "atr": 13.748157,
-    "puntos": 3,
+    "val": 3595.915065,
+    "rsi": 60.012561,
+    "vol_rel": 1.083019,
+    "atr": 13.772646,
+    "puntos": 2,
     "motivos": [
-     "RSI sobrecompra (65)",
-     "perforación sin volumen (0.7x)"
+     "divergencia de RSI"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-24T15:30:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 3649.0,
-    "nivel": 3652.0,
-    "extremo": 3663.3999,
-    "poc": 3619.432507,
-    "vah": 3632.724975,
-    "val": 3597.96006,
-    "rsi": 59.701492,
-    "vol_rel": 0.942004,
-    "atr": 13.748157,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobrecompra (65)",
-     "perforación sin volumen (0.7x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "oro",
