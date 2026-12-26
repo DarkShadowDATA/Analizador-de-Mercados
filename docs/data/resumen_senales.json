@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T08:21:56Z",
+ "generado": "2026-12-26T09:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1326,21 +1326,21 @@
     "hasta": "2026-12-06"
    },
    "ultima_senal": {
-    "fecha": "2026-12-26T04:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-26T08:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 0.5772,
-    "nivel": 0.5757,
+    "cierre": 0.576,
+    "nivel": 0.5732,
     "extremo": 0.5732,
     "poc": 0.583704,
     "vah": 0.592515,
-    "val": 0.577675,
-    "rsi": 39.010843,
-    "vol_rel": 1.199937,
-    "atr": 0.005747,
+    "val": 0.57582,
+    "rsi": 38.8202,
+    "vol_rel": 0.870858,
+    "atr": 0.005095,
     "puntos": 2,
     "motivos": [
-     "nivel en zona de volumen (VAL del perfil anclado)"
+     "retesteo del mínimo con menos volumen"
     ]
    },
    "senal_activa": null
