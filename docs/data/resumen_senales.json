@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T14:21:55Z",
+ "generado": "2026-12-26T15:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1363,7 +1363,7 @@
      "RSI sobreventa (30)",
      "absorción: vuelta con volumen alto (1.4x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
