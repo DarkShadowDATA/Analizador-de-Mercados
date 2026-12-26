@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T16:21:02Z",
+ "generado": "2026-12-26T16:26:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -115,14 +115,14 @@
      "puntos": 3,
      "fecha_senal": "2026-12-25T00:00:00Z",
      "fecha_entrada": "2026-12-25T04:00:00Z",
-     "fecha_salida": "2026-12-26T12:00:00Z",
+     "fecha_salida": "2026-12-26T16:00:00Z",
      "entrada": 49367.86,
      "stop": 50975.022858,
      "objetivo": 44881.4505,
-     "salida": 49435.27,
+     "salida": 49406.61,
      "motivo_salida": "abierta",
-     "r": -0.091,
-     "barras": 9
+     "r": -0.073,
+     "barras": 10
     }
    ],
    "metricas": {
@@ -308,14 +308,14 @@
      "puntos": 3,
      "fecha_senal": "2026-12-24T16:00:00Z",
      "fecha_entrada": "2026-12-24T20:00:00Z",
-     "fecha_salida": "2026-12-26T12:00:00Z",
+     "fecha_salida": "2026-12-26T16:00:00Z",
      "entrada": 0.06459,
      "stop": 0.069955,
      "objetivo": 0.059225,
-     "salida": 0.06445,
+     "salida": 0.06432,
      "motivo_salida": "abierta",
-     "r": 0.007,
-     "barras": 11
+     "r": 0.031,
+     "barras": 12
     }
    ],
    "metricas": {
@@ -352,14 +352,14 @@
      "puntos": 3,
      "fecha_senal": "2026-12-24T16:00:00Z",
      "fecha_entrada": "2026-12-24T20:00:00Z",
-     "fecha_salida": "2026-12-26T12:00:00Z",
+     "fecha_salida": "2026-12-26T16:00:00Z",
      "entrada": 5.127,
      "stop": 5.563583,
      "objetivo": 4.6893,
-     "salida": 5.155,
+     "salida": 5.16,
      "motivo_salida": "abierta",
-     "r": -0.083,
-     "barras": 11
+     "r": -0.094,
+     "barras": 12
     }
    ],
    "metricas": {
@@ -1400,14 +1400,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-26T10:05:00Z",
      "fecha_entrada": "2026-12-26T10:10:00Z",
-     "fecha_salida": "2026-12-26T16:20:00Z",
+     "fecha_salida": "2026-12-26T16:25:00Z",
      "entrada": 48766.89,
      "stop": 48571.82244,
      "objetivo": 50145.44,
-     "salida": 49418.37,
+     "salida": 49354.84,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 75
+     "barras": 76
     }
    ],
    "metricas": {
