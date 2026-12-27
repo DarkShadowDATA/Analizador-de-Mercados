@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T08:41:01Z",
+ "generado": "2026-12-27T08:46:01Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -907,14 +907,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-27T08:25:00Z",
      "fecha_entrada": "2026-12-27T08:30:00Z",
-     "fecha_salida": "2026-12-27T08:40:00Z",
+     "fecha_salida": "2026-12-27T08:45:00Z",
      "entrada": 1597.7,
      "stop": 1604.0908,
      "objetivo": 1574.1,
-     "salida": 1598.71,
+     "salida": 1596.8,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 3
+     "barras": 4
     }
    ],
    "metricas": {
@@ -1430,14 +1430,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-27T08:30:00Z",
      "fecha_entrada": "2026-12-27T08:35:00Z",
-     "fecha_salida": "2026-12-27T08:40:00Z",
+     "fecha_salida": "2026-12-27T08:45:00Z",
      "entrada": 49668.55,
      "stop": 49902.752827,
      "objetivo": 49136.73,
-     "salida": 49810.81,
+     "salida": 49764.26,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 2
+     "barras": 3
     }
    ],
    "metricas": {
