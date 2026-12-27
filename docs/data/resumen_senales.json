@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T17:22:01Z",
+ "generado": "2026-12-27T18:22:10Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -324,13 +324,13 @@
     "fecha": "2026-12-24T00:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 28246.5,
+    "cierre": 28272.5,
     "nivel": 28342.25,
     "extremo": 28389.5,
     "poc": 27217.5,
     "vah": 29126.5,
     "val": 25474.5,
-    "rsi": 59.566162,
+    "rsi": 59.761973,
     "vol_rel": 0.463137,
     "atr": 698.540898,
     "puntos": 2,
@@ -523,23 +523,21 @@
     "hasta": "2026-12-27"
    },
    "ultima_senal": {
-    "fecha": "2026-12-26T10:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 49390.0,
-    "nivel": 48741.01,
-    "extremo": 48673.94,
-    "poc": 49483.42875,
-    "vah": 50136.7125,
-    "val": 48954.58,
-    "rsi": 50.768779,
-    "vol_rel": 1.936434,
-    "atr": 420.622296,
-    "puntos": 3,
+    "fecha": "2026-12-27T17:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 50179.64,
+    "nivel": 50227.91,
+    "extremo": 50423.04,
+    "poc": 49351.71625,
+    "vah": 49898.31,
+    "val": 49198.67,
+    "rsi": 64.472685,
+    "vol_rel": 2.080162,
+    "atr": 339.763944,
+    "puntos": 1,
     "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (1.9x): esperar test"
+     "sacudida con volumen alto (2.1x): esperar test"
     ]
    },
    "senal_activa": null
@@ -844,23 +842,21 @@
     "hasta": "2026-12-14"
    },
    "ultima_senal": {
-    "fecha": "2026-12-27T13:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-27T17:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
     "cierre": 0.06349,
-    "nivel": 0.06302,
+    "nivel": 0.06274,
     "extremo": 0.06274,
     "poc": 0.063837,
-    "vah": 0.064284,
-    "val": 0.06339,
-    "rsi": 44.516293,
-    "vol_rel": 1.977015,
-    "atr": 0.000522,
-    "puntos": 3,
+    "vah": 0.064105,
+    "val": 0.063276,
+    "rsi": 46.898333,
+    "vol_rel": 1.721614,
+    "atr": 0.000556,
+    "puntos": 2,
     "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (2.0x): esperar test"
+     "retesteo del mínimo con menos volumen"
     ]
    },
    "senal_activa": null
@@ -1193,7 +1189,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "4h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 50,
     "aciertos_pct": 50.0,
@@ -1300,7 +1296,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 98,
     "aciertos_pct": 39.8,
