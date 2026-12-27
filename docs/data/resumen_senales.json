@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T16:07:25Z",
+ "generado": "2026-12-27T16:21:55Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -882,7 +882,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)",
      "sacudida con volumen alto (2.0x): esperar test"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
