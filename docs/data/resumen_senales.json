@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T11:22:05Z",
+ "generado": "2026-12-27T12:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -705,27 +705,7 @@
      "sacudida con volumen alto (2.7x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-27T08:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 1599.36,
-    "nivel": 1599.46,
-    "extremo": 1602.3,
-    "poc": 1577.074875,
-    "vah": 1600.1905,
-    "val": 1566.904,
-    "rsi": 68.307839,
-    "vol_rel": 2.669726,
-    "atr": 9.538134,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobrecompra (68)",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "sacudida con volumen alto (2.7x): esperar test"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "eth",
