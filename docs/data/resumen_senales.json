@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T11:21:53Z",
+ "generado": "2026-12-28T12:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -140,7 +140,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1d",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 25,
     "aciertos_pct": 52.0,
@@ -539,26 +539,7 @@
      "absorción: vuelta con volumen alto (1.4x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-28T08:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 48218.56,
-    "nivel": 48112.79,
-    "extremo": 47688.0,
-    "poc": 49841.844,
-    "vah": 50286.288,
-    "val": 49055.52,
-    "rsi": 31.316654,
-    "vol_rel": 1.434375,
-    "atr": 411.074134,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobreventa (25)",
-     "absorción: vuelta con volumen alto (1.4x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "btc",
@@ -914,21 +895,22 @@
     "hasta": "2026-12-28"
    },
    "ultima_senal": {
-    "fecha": "2026-12-28T00:00:00Z",
+    "fecha": "2026-12-28T08:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 0.06158,
-    "nivel": 0.0613,
-    "extremo": 0.06118,
+    "cierre": 0.05945,
+    "nivel": 0.05922,
+    "extremo": 0.05911,
     "poc": 0.06408,
-    "vah": 0.066476,
-    "val": 0.061936,
-    "rsi": 37.580663,
-    "vol_rel": 0.958734,
-    "atr": 0.001325,
+    "vah": 0.066729,
+    "val": 0.061431,
+    "rsi": 29.767346,
+    "vol_rel": 3.134282,
+    "atr": 0.001364,
     "puntos": 2,
     "motivos": [
-     "nivel en zona de volumen (VAL del perfil anclado)"
+     "RSI sobreventa (30)",
+     "sacudida con volumen alto (3.1x): esperar test"
     ]
    },
    "senal_activa": null
