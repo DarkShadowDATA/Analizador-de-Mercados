@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T05:21:55Z",
+ "generado": "2026-12-28T06:22:04Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -558,7 +558,7 @@
      "RSI sobreventa (31)",
      "perforación sin volumen (0.5x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -739,7 +739,7 @@
      "RSI sobreventa (35)",
      "perforación sin volumen (0.7x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -1172,7 +1172,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 118,
     "aciertos_pct": 37.3,
