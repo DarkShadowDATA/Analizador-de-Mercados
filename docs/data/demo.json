@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T08:41:01Z",
+ "generado": "2026-12-29T08:46:01Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -110,6 +110,14 @@
     "simbolo": "SETHSUSDT",
     "accion": "error",
     "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+   },
+   {
+    "fecha": "2026-12-29T08:46:01Z",
+    "mercado": "eth",
+    "tf": "4h",
+    "simbolo": "SETHSUSDT",
+    "accion": "error",
+    "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   ]
  },
@@ -154,7 +162,7 @@
     "hasta": "2026-12-24"
    },
    "bitget": {
-    "error": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+    "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   },
   {
@@ -1020,14 +1028,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-29T08:10:00Z",
      "fecha_entrada": "2026-12-29T08:15:00Z",
-     "fecha_salida": "2026-12-29T08:40:00Z",
+     "fecha_salida": "2026-12-29T08:45:00Z",
      "entrada": 1554.63,
      "stop": 1542.989262,
      "objetivo": 1587.62,
-     "salida": 1562.2,
+     "salida": 1564.2,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 6
+     "barras": 7
     }
    ],
    "metricas": {
