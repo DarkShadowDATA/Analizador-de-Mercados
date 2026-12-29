@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-29T14:51:02Z",
+ "generado": "2026-12-29T14:56:01Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
  "bitget": {
   "conectado": true,
-  "error": "GET /api/v2/mix/account/account: 40099 请求环境不正确",
+  "error": "GET /api/v2/mix/account/account: 40099 exchange environment is incorrect",
   "registro": [
    {
     "fecha": "2026-11-22T03:07:24Z",
@@ -182,6 +182,14 @@
     "simbolo": "SBTCSUSDT",
     "accion": "error",
     "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
+   },
+   {
+    "fecha": "2026-12-29T14:56:01Z",
+    "mercado": "eth",
+    "tf": "4h",
+    "simbolo": "SETHSUSDT",
+    "accion": "error",
+    "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
    }
   ]
  },
@@ -226,7 +234,7 @@
     "hasta": "2026-12-24"
    },
    "bitget": {
-    "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
+    "error": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
    }
   },
   {
