@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T19:21:02Z",
+ "generado": "2026-12-29T19:26:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -7,14 +7,6 @@
   "conectado": true,
   "error": "GET /api/v2/mix/account/account: 40099 exchange environment is incorrect",
   "registro": [
-   {
-    "fecha": "2026-11-22T03:07:24Z",
-    "mercado": "eth",
-    "tf": "4h",
-    "simbolo": "SETHSUSDT",
-    "accion": "error",
-    "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
-   },
    {
     "fecha": "2026-11-22T03:07:24Z",
     "mercado": "btc",
@@ -246,6 +238,14 @@
     "simbolo": "SETHSUSDT",
     "accion": "error",
     "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
+   },
+   {
+    "fecha": "2026-12-29T19:26:02Z",
+    "mercado": "eth",
+    "tf": "5m",
+    "simbolo": "SETHSUSDT",
+    "accion": "error",
+    "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
    }
   ]
  },
@@ -327,9 +327,9 @@
      "entrada": 49367.86,
      "stop": 50975.022858,
      "objetivo": 44881.4505,
-     "salida": 47874.82,
+     "salida": 47792.77,
      "motivo_salida": "abierta",
-     "r": 0.881,
+     "r": 0.932,
      "barras": 28
     }
    ],
@@ -575,18 +575,18 @@
      "entrada": 5.127,
      "stop": 5.563583,
      "objetivo": 4.6893,
-     "salida": 4.896,
+     "salida": 4.884,
      "motivo_salida": "tiempo",
-     "r": 0.511,
+     "r": 0.538,
      "barras": 30
     }
    ],
    "metricas": {
     "operaciones": 2,
     "aciertos_pct": 50.0,
-    "r_medio": -0.267,
-    "r_total": -0.53,
-    "factor_beneficio": 0.49,
+    "r_medio": -0.253,
+    "r_total": -0.51,
+    "factor_beneficio": 0.52,
     "max_caida_r": 1.04,
     "rentabilidad_pct": -0.5,
     "max_caida_pct": 1.0,
@@ -1181,7 +1181,7 @@
     "hasta": "2026-12-29"
    },
    "bitget": {
-    "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
+    "error": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
    }
   },
   {
@@ -1723,7 +1723,7 @@
    }
   }
  ],
- "capital": 10036.69,
+ "capital": 10039.44,
  "curva": [
   [
    "2026-11-23T00:00:00Z",
@@ -1779,7 +1779,7 @@
   ],
   [
    "2026-12-29T16:00:00Z",
-   10036.69
+   10039.44
   ]
  ],
  "capital_experimento": 7238.87
