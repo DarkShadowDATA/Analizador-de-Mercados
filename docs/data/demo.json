@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T08:26:02Z",
+ "generado": "2026-12-29T08:31:01Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -94,6 +94,14 @@
     "simbolo": "SBTCSUSDT",
     "accion": "error",
     "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+   },
+   {
+    "fecha": "2026-12-29T08:31:01Z",
+    "mercado": "btc",
+    "tf": "4h",
+    "simbolo": "SBTCSUSDT",
+    "accion": "error",
+    "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   ]
  },
@@ -196,7 +204,7 @@
     "hasta": "2026-12-22"
    },
    "bitget": {
-    "error": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+    "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   },
   {
@@ -1004,14 +1012,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-29T08:10:00Z",
      "fecha_entrada": "2026-12-29T08:15:00Z",
-     "fecha_salida": "2026-12-29T08:25:00Z",
+     "fecha_salida": "2026-12-29T08:30:00Z",
      "entrada": 1554.63,
      "stop": 1542.989262,
      "objetivo": 1587.62,
-     "salida": 1557.9,
+     "salida": 1559.04,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 3
+     "barras": 4
     }
    ],
    "metricas": {
