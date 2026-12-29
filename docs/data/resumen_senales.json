@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T16:22:00Z",
+ "generado": "2026-12-29T17:22:07Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -493,7 +493,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 91,
     "aciertos_pct": 39.6,
@@ -561,7 +561,7 @@
      "nivel en zona de volumen (VAL del perfil anclado)",
      "sacudida con volumen alto (2.9x): esperar test"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -676,7 +676,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 75,
     "aciertos_pct": 37.3,
