@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T18:47:44Z",
+ "generado": "2026-12-29T19:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -61,23 +61,22 @@
     "hasta": "2026-12-23"
    },
    "ultima_senal": {
-    "fecha": "2026-12-23T17:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 7411.75,
-    "nivel": 7413.75,
-    "extremo": 7417.75,
-    "poc": 7386.6625,
-    "vah": 7407.325,
-    "val": 7363.825,
-    "rsi": 59.107697,
-    "vol_rel": 2.573234,
-    "atr": 18.476674,
-    "puntos": 3,
+    "fecha": "2026-12-29T18:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 7444.75,
+    "nivel": 7441.0,
+    "extremo": 7438.0,
+    "poc": 7469.646875,
+    "vah": 7481.225,
+    "val": 7451.89375,
+    "rsi": 33.255944,
+    "vol_rel": 3.037537,
+    "atr": 11.380123,
+    "puntos": 2,
     "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "sacudida con volumen alto (2.6x): esperar test"
+     "RSI sobreventa (33)",
+     "sacudida con volumen alto (3.0x): esperar test"
     ]
    },
    "senal_activa": null
@@ -523,45 +522,43 @@
     "hasta": "2026-12-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-29T15:00:00Z",
+    "fecha": "2026-12-29T18:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 48283.42,
-    "nivel": 48094.0,
-    "extremo": 47901.87,
+    "cierre": 47975.99,
+    "nivel": 47901.87,
+    "extremo": 47793.44,
     "poc": 48313.421125,
     "vah": 48817.793,
-    "val": 48131.84725,
-    "rsi": 39.844306,
-    "vol_rel": 2.935472,
-    "atr": 365.130559,
+    "val": 48091.4975,
+    "rsi": 33.444926,
+    "vol_rel": 1.231545,
+    "atr": 358.898625,
     "puntos": 3,
     "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (2.9x): esperar test"
+     "RSI sobreventa (33)",
+     "nivel en zona de volumen (VAL del perfil anclado)"
     ]
    },
    "senal_activa": {
-    "fecha": "2026-12-29T15:00:00Z",
+    "fecha": "2026-12-29T18:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 48283.42,
-    "nivel": 48094.0,
-    "extremo": 47901.87,
+    "cierre": 47975.99,
+    "nivel": 47901.87,
+    "extremo": 47793.44,
     "poc": 48313.421125,
     "vah": 48817.793,
-    "val": 48131.84725,
-    "rsi": 39.844306,
-    "vol_rel": 2.935472,
-    "atr": 365.130559,
+    "val": 48091.4975,
+    "rsi": 33.444926,
+    "vol_rel": 1.231545,
+    "atr": 358.898625,
     "puntos": 3,
     "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (2.9x): esperar test"
+     "RSI sobreventa (33)",
+     "nivel en zona de volumen (VAL del perfil anclado)"
     ],
-    "velas_desde": 2
+    "velas_desde": 0
    }
   },
   {
@@ -1188,24 +1185,46 @@
     "hasta": "2026-12-18"
    },
    "ultima_senal": {
-    "fecha": "2026-12-29T15:00:00Z",
+    "fecha": "2026-12-29T18:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 180.5,
-    "nivel": 180.0,
-    "extremo": 179.5,
-    "poc": 181.51875,
-    "vah": 182.715,
-    "val": 179.235,
-    "rsi": 37.704677,
-    "vol_rel": 6.478993,
-    "atr": 1.472642,
-    "puntos": 1,
+    "cierre": 179.2,
+    "nivel": 179.1,
+    "extremo": 177.8,
+    "poc": 180.83125,
+    "vah": 182.165,
+    "val": 178.285,
+    "rsi": 33.704786,
+    "vol_rel": 3.419442,
+    "atr": 1.507541,
+    "puntos": 3,
     "motivos": [
-     "sacudida con volumen alto (6.5x): esperar test"
+     "RSI sobreventa (34)",
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "sacudida con volumen alto (3.4x): esperar test"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-29T18:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 179.2,
+    "nivel": 179.1,
+    "extremo": 177.8,
+    "poc": 180.83125,
+    "vah": 182.165,
+    "val": 178.285,
+    "rsi": 33.704786,
+    "vol_rel": 3.419442,
+    "atr": 1.507541,
+    "puntos": 3,
+    "motivos": [
+     "RSI sobreventa (34)",
+     "nivel en zona de volumen (VAL del perfil anclado)",
+     "sacudida con volumen alto (3.4x): esperar test"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "bch",
