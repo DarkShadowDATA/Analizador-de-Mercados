@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T08:06:02Z",
+ "generado": "2026-12-29T08:11:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -78,6 +78,14 @@
     "simbolo": "SBTCSUSDT",
     "accion": "error",
     "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+   },
+   {
+    "fecha": "2026-12-29T08:11:02Z",
+    "mercado": "btc",
+    "tf": "4h",
+    "simbolo": "SBTCSUSDT",
+    "accion": "error",
+    "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   ]
  },
@@ -180,7 +188,7 @@
     "hasta": "2026-12-22"
    },
    "bitget": {
-    "error": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+    "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   },
   {
@@ -1515,25 +1523,25 @@
      "entrada": 48493.13,
      "stop": 48299.15748,
      "objetivo": 49301.99,
-     "salida": 48478.71,
-     "motivo_salida": "abierta",
-     "r": 0.0,
+     "salida": 48299.15748,
+     "motivo_salida": "stop",
+     "r": -1.399,
      "barras": 1
     }
    ],
    "metricas": {
-    "operaciones": 33,
-    "aciertos_pct": 18.2,
-    "r_medio": -0.686,
-    "r_total": -22.64,
-    "factor_beneficio": 0.36,
-    "max_caida_r": 23.89,
-    "rentabilidad_pct": -20.6,
-    "max_caida_pct": 21.6,
-    "largos": 18,
+    "operaciones": 34,
+    "aciertos_pct": 17.6,
+    "r_medio": -0.707,
+    "r_total": -24.04,
+    "factor_beneficio": 0.35,
+    "max_caida_r": 24.04,
+    "rentabilidad_pct": -21.7,
+    "max_caida_pct": 21.7,
+    "largos": 19,
     "cortos": 15,
     "desde": "2026-11-24",
-    "hasta": "2026-12-27"
+    "hasta": "2026-12-29"
    },
    "bitget": {
     "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
@@ -1595,5 +1603,5 @@
    9985.69
   ]
  ],
- "capital_experimento": 7431.73
+ "capital_experimento": 7327.75
 }
