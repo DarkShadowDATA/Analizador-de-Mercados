@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T14:21:59Z",
+ "generado": "2026-12-29T15:22:04Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -495,32 +495,32 @@
    "tf": "1h",
    "tendencia": "alcista",
    "total": {
-    "operaciones": 90,
-    "aciertos_pct": 38.9,
-    "r_medio": -0.206,
-    "r_total": -18.57,
+    "operaciones": 91,
+    "aciertos_pct": 39.6,
+    "r_medio": -0.203,
+    "r_total": -18.49,
     "factor_beneficio": 0.67,
     "max_caida_r": 19.61,
     "rentabilidad_pct": -17.4,
     "max_caida_pct": 18.3,
-    "largos": 39,
+    "largos": 40,
     "cortos": 51,
     "desde": "2024-12-11",
-    "hasta": "2026-12-28"
+    "hasta": "2026-12-29"
    },
    "ultimos_2_anios": {
-    "operaciones": 86,
-    "aciertos_pct": 38.4,
-    "r_medio": -0.216,
-    "r_total": -18.56,
-    "factor_beneficio": 0.65,
+    "operaciones": 87,
+    "aciertos_pct": 39.1,
+    "r_medio": -0.212,
+    "r_total": -18.48,
+    "factor_beneficio": 0.66,
     "max_caida_r": 18.56,
-    "rentabilidad_pct": -17.4,
+    "rentabilidad_pct": -17.3,
     "max_caida_pct": 17.4,
-    "largos": 37,
+    "largos": 38,
     "cortos": 49,
     "desde": "2025-01-08",
-    "hasta": "2026-12-28"
+    "hasta": "2026-12-29"
    },
    "ultima_senal": {
     "fecha": "2026-12-28T08:00:00Z",
@@ -655,7 +655,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 75,
     "aciertos_pct": 37.3,
