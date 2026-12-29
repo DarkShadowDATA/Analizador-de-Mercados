@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T22:21:56Z",
+ "generado": "2026-12-29T23:21:45Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -139,7 +139,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1d",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 25,
     "aciertos_pct": 52.0,
@@ -492,7 +492,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 91,
     "aciertos_pct": 39.6,
@@ -702,27 +702,7 @@
      "perforación sin volumen (0.5x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-29T19:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 1531.23,
-    "nivel": 1527.8,
-    "extremo": 1524.08,
-    "poc": 1547.18275,
-    "vah": 1561.212,
-    "val": 1531.503,
-    "rsi": 32.536233,
-    "vol_rel": 0.465488,
-    "atr": 12.649267,
-    "puntos": 4,
-    "motivos": [
-     "RSI sobreventa (33)",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "perforación sin volumen (0.5x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "eth",
@@ -1222,7 +1202,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.4x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
