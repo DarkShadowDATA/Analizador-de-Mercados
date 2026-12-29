@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T18:21:02Z",
+ "generado": "2026-12-29T18:26:03Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -222,6 +222,14 @@
     "simbolo": "SETHSUSDT",
     "accion": "error",
     "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+   },
+   {
+    "fecha": "2026-12-29T18:26:03Z",
+    "mercado": "eth",
+    "tf": "5m",
+    "simbolo": "SETHSUSDT",
+    "accion": "error",
+    "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   ]
  },
@@ -303,9 +311,9 @@
      "entrada": 49367.86,
      "stop": 50975.022858,
      "objetivo": 44881.4505,
-     "salida": 48354.08,
+     "salida": 47861.5,
      "motivo_salida": "abierta",
-     "r": 0.582,
+     "r": 0.889,
      "barras": 28
     }
    ],
@@ -551,20 +559,20 @@
      "entrada": 5.127,
      "stop": 5.563583,
      "objetivo": 4.6893,
-     "salida": 4.99,
+     "salida": 4.891,
      "motivo_salida": "tiempo",
-     "r": 0.295,
+     "r": 0.522,
      "barras": 30
     }
    ],
    "metricas": {
     "operaciones": 2,
     "aciertos_pct": 50.0,
-    "r_medio": -0.375,
-    "r_total": -0.75,
-    "factor_beneficio": 0.28,
+    "r_medio": -0.261,
+    "r_total": -0.52,
+    "factor_beneficio": 0.5,
     "max_caida_r": 1.04,
-    "rentabilidad_pct": -0.8,
+    "rentabilidad_pct": -0.5,
     "max_caida_pct": 1.0,
     "largos": 0,
     "cortos": 2,
@@ -1157,7 +1165,7 @@
     "hasta": "2026-12-29"
    },
    "bitget": {
-    "error": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+    "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   },
   {
@@ -1699,7 +1707,7 @@
    }
   }
  ],
- "capital": 10015.18,
+ "capital": 10037.84,
  "curva": [
   [
    "2026-11-23T00:00:00Z",
@@ -1755,7 +1763,7 @@
   ],
   [
    "2026-12-29T16:00:00Z",
-   10015.18
+   10037.84
   ]
  ],
  "capital_experimento": 7238.87
