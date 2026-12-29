@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T08:21:56Z",
+ "generado": "2026-12-29T09:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -1024,27 +1024,7 @@
      "perforación sin volumen (0.7x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-29T05:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 5.088,
-    "nivel": 5.143,
-    "extremo": 5.152,
-    "poc": 4.897,
-    "vah": 5.132,
-    "val": 4.862,
-    "rsi": 63.023809,
-    "vol_rel": 0.714754,
-    "atr": 0.059092,
-    "puntos": 4,
-    "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.7x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "inj",
