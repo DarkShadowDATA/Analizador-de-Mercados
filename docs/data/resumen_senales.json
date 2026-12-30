@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T17:22:26Z",
+ "generado": "2026-12-30T18:22:04Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -182,7 +182,7 @@
    "mercado": "nasdaq100",
    "nombre": "Nasdaq 100",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 89,
     "aciertos_pct": 32.6,
@@ -491,7 +491,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 92,
     "aciertos_pct": 40.2,
@@ -1314,32 +1314,32 @@
    "tf": "1h",
    "tendencia": "bajista",
    "total": {
-    "operaciones": 98,
-    "aciertos_pct": 39.8,
-    "r_medio": -0.171,
-    "r_total": -16.8,
-    "factor_beneficio": 0.71,
+    "operaciones": 99,
+    "aciertos_pct": 40.4,
+    "r_medio": -0.16,
+    "r_total": -15.87,
+    "factor_beneficio": 0.73,
     "max_caida_r": 22.13,
-    "rentabilidad_pct": -16.0,
+    "rentabilidad_pct": -15.2,
     "max_caida_pct": 20.2,
     "largos": 32,
-    "cortos": 66,
+    "cortos": 67,
     "desde": "2024-12-04",
-    "hasta": "2026-12-06"
+    "hasta": "2026-12-30"
    },
    "ultimos_2_anios": {
-    "operaciones": 93,
-    "aciertos_pct": 38.7,
-    "r_medio": -0.204,
-    "r_total": -18.99,
-    "factor_beneficio": 0.66,
+    "operaciones": 94,
+    "aciertos_pct": 39.4,
+    "r_medio": -0.192,
+    "r_total": -18.06,
+    "factor_beneficio": 0.68,
     "max_caida_r": 22.13,
-    "rentabilidad_pct": -17.7,
+    "rentabilidad_pct": -17.0,
     "max_caida_pct": 20.2,
     "largos": 29,
-    "cortos": 64,
+    "cortos": 65,
     "desde": "2025-01-07",
-    "hasta": "2026-12-06"
+    "hasta": "2026-12-30"
    },
    "ultima_senal": {
     "fecha": "2026-12-30T14:00:00Z",
@@ -1361,27 +1361,7 @@
      "sacudida con volumen alto (4.4x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-30T14:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 0.5606,
-    "nivel": 0.5639,
-    "extremo": 0.5665,
-    "poc": 0.560536,
-    "vah": 0.564867,
-    "val": 0.551007,
-    "rsi": 57.716442,
-    "vol_rel": 4.381622,
-    "atr": 0.005663,
-    "puntos": 3,
-    "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "sacudida con volumen alto (4.4x): esperar test"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "sui",
