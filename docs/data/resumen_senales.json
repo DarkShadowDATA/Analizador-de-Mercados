@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T04:21:50Z",
+ "generado": "2026-12-30T05:22:03Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -491,7 +491,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 91,
     "aciertos_pct": 39.6,
@@ -652,7 +652,7 @@
    "mercado": "eth",
    "nombre": "Ethereum",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 75,
     "aciertos_pct": 37.3,
@@ -973,7 +973,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 110,
     "aciertos_pct": 31.8,
