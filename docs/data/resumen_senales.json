@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T19:21:57Z",
+ "generado": "2026-12-30T20:22:05Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -811,7 +811,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 95,
     "aciertos_pct": 34.7,
@@ -1233,26 +1233,7 @@
      "volumen seco (0.5x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-30T04:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 181.3,
-    "nivel": 177.8,
-    "extremo": 177.8,
-    "poc": 183.4575,
-    "vah": 186.83,
-    "val": 180.44,
-    "rsi": 46.688876,
-    "vol_rel": 0.514085,
-    "atr": 3.120618,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.5x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "bch",
