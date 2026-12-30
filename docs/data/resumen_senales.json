@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T12:21:47Z",
+ "generado": "2026-12-30T13:21:58Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -863,7 +863,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "4h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 39,
     "aciertos_pct": 53.8,
@@ -1342,21 +1342,21 @@
     "hasta": "2026-12-06"
    },
    "ultima_senal": {
-    "fecha": "2026-12-28T06:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 0.5542,
-    "nivel": 0.5541,
-    "extremo": 0.5514,
-    "poc": 0.575135,
-    "vah": 0.57867,
-    "val": 0.56655,
-    "rsi": 27.864125,
-    "vol_rel": 1.206078,
-    "atr": 0.005645,
+    "fecha": "2026-12-30T12:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 0.562,
+    "nivel": 0.563,
+    "extremo": 0.5639,
+    "poc": 0.559959,
+    "vah": 0.563135,
+    "val": 0.549852,
+    "rsi": 60.574871,
+    "vol_rel": 1.164776,
+    "atr": 0.005511,
     "puntos": 2,
     "motivos": [
-     "RSI sobreventa (28)"
+     "nivel en zona de volumen (VAH del perfil anclado)"
     ]
    },
    "senal_activa": null
