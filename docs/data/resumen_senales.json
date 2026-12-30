@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T11:47:37Z",
+ "generado": "2026-12-30T12:21:47Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -682,23 +682,21 @@
     "hasta": "2026-12-28"
    },
    "ultima_senal": {
-    "fecha": "2026-12-29T19:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 1531.23,
-    "nivel": 1527.8,
-    "extremo": 1524.08,
-    "poc": 1547.18275,
-    "vah": 1561.212,
-    "val": 1531.503,
-    "rsi": 32.536233,
-    "vol_rel": 0.465488,
-    "atr": 12.649267,
-    "puntos": 4,
+    "fecha": "2026-12-30T11:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 1579.36,
+    "nivel": 1586.5,
+    "extremo": 1590.79,
+    "poc": 1546.594625,
+    "vah": 1570.777,
+    "val": 1532.41875,
+    "rsi": 64.983813,
+    "vol_rel": 1.595636,
+    "atr": 12.695814,
+    "puntos": 1,
     "motivos": [
-     "RSI sobreventa (33)",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "perforación sin volumen (0.5x)"
+     "sacudida con volumen alto (1.6x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1003,21 +1001,21 @@
     "hasta": "2026-12-27"
    },
    "ultima_senal": {
-    "fecha": "2026-12-30T09:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-30T11:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 5.131,
-    "nivel": 5.171,
+    "cierre": 5.09,
+    "nivel": 5.177,
     "extremo": 5.177,
-    "poc": 4.912937,
-    "vah": 5.006375,
-    "val": 4.86825,
-    "rsi": 62.518403,
-    "vol_rel": 1.240403,
-    "atr": 0.060766,
+    "poc": 4.913075,
+    "vah": 5.06225,
+    "val": 4.8863,
+    "rsi": 56.548691,
+    "vol_rel": 1.266242,
+    "atr": 0.061171,
     "puntos": 2,
     "motivos": [
-     "divergencia de RSI"
+     "retesteo del máximo con menos volumen"
     ]
    },
    "senal_activa": null
@@ -1253,7 +1251,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.5x)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -1415,26 +1413,7 @@
      "volumen seco (0.6x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-29T20:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 0.5491,
-    "nivel": 0.5423,
-    "extremo": 0.5423,
-    "poc": 0.57311,
-    "vah": 0.58654,
-    "val": 0.55336,
-    "rsi": 40.978111,
-    "vol_rel": 0.553093,
-    "atr": 0.011255,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.6x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "sui",
