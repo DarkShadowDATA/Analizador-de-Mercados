@@ -1046,5 +1046,21 @@
   "simbolo": "SBTCSUSDT",
   "accion": "error",
   "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+ },
+ {
+  "fecha": "2026-12-30T21:36:02Z",
+  "mercado": "btc",
+  "tf": "4h",
+  "simbolo": "SBTCSUSDT",
+  "accion": "error",
+  "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
+ },
+ {
+  "fecha": "2026-12-30T21:36:02Z",
+  "mercado": "btc",
+  "tf": "5m",
+  "simbolo": "SBTCSUSDT",
+  "accion": "error",
+  "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
  }
 ]
