@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T22:03:25Z",
+ "generado": "2026-12-30T22:22:13Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -544,7 +544,7 @@
    "mercado": "btc",
    "nombre": "Bitcoin",
    "tf": "4h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 50,
     "aciertos_pct": 50.0,
@@ -864,7 +864,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "4h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 39,
     "aciertos_pct": 53.8,
@@ -971,7 +971,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 110,
     "aciertos_pct": 31.8,
@@ -1131,7 +1131,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 118,
     "aciertos_pct": 37.3,
@@ -1323,23 +1323,22 @@
     "hasta": "2026-12-30"
    },
    "ultima_senal": {
-    "fecha": "2026-12-30T14:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 0.5606,
-    "nivel": 0.5639,
-    "extremo": 0.5665,
-    "poc": 0.560536,
-    "vah": 0.564867,
-    "val": 0.551007,
-    "rsi": 57.716442,
-    "vol_rel": 4.381622,
-    "atr": 0.005663,
-    "puntos": 3,
+    "fecha": "2026-12-30T21:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 0.5402,
+    "nivel": 0.5399,
+    "extremo": 0.5316,
+    "poc": 0.560912,
+    "vah": 0.563975,
+    "val": 0.54735,
+    "rsi": 38.337999,
+    "vol_rel": 0.679528,
+    "atr": 0.006519,
+    "puntos": 2,
     "motivos": [
-     "divergencia de RSI",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "sacudida con volumen alto (4.4x): esperar test"
+     "RSI sobreventa (29)",
+     "sacudida con volumen alto (2.7x): esperar test"
     ]
    },
    "senal_activa": null
