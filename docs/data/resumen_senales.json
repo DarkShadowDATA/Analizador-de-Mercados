@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T07:53:17Z",
+ "generado": "2026-12-30T08:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -139,7 +139,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1d",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 25,
     "aciertos_pct": 52.0,
@@ -1219,25 +1219,44 @@
     "hasta": "2026-12-21"
    },
    "ultima_senal": {
-    "fecha": "2026-12-29T16:00:00Z",
-    "tipo": "spring",
+    "fecha": "2026-12-30T04:00:00Z",
+    "tipo": "test_spring",
     "direccion": 1,
-    "cierre": 178.9,
-    "nivel": 178.8,
+    "cierre": 181.3,
+    "nivel": 177.8,
     "extremo": 177.8,
     "poc": 183.4575,
     "vah": 186.83,
-    "val": 180.795,
-    "rsi": 39.893744,
-    "vol_rel": 2.809588,
-    "atr": 3.185833,
-    "puntos": 2,
+    "val": 180.44,
+    "rsi": 46.688876,
+    "vol_rel": 0.514085,
+    "atr": 3.120618,
+    "puntos": 3,
     "motivos": [
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (2.8x): esperar test"
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.5x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-30T04:00:00Z",
+    "tipo": "test_spring",
+    "direccion": 1,
+    "cierre": 181.3,
+    "nivel": 177.8,
+    "extremo": 177.8,
+    "poc": 183.4575,
+    "vah": 186.83,
+    "val": 180.44,
+    "rsi": 46.688876,
+    "vol_rel": 0.514085,
+    "atr": 3.120618,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del mínimo con menos volumen",
+     "volumen seco (0.5x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "bch",
@@ -1416,7 +1435,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.6x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
