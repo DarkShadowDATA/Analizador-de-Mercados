@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T16:02:39Z",
+ "generado": "2026-12-30T16:21:56Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -521,21 +521,21 @@
     "hasta": "2026-12-30"
    },
    "ultima_senal": {
-    "fecha": "2026-12-29T19:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 47849.27,
-    "nivel": 47793.44,
-    "extremo": 47736.54,
-    "poc": 48313.421125,
-    "vah": 48817.793,
-    "val": 48091.4975,
-    "rsi": 31.064553,
-    "vol_rel": 0.848661,
-    "atr": 350.807295,
+    "fecha": "2026-12-30T15:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 48895.81,
+    "nivel": 48991.87,
+    "extremo": 49245.49,
+    "poc": 48682.114,
+    "vah": 48982.054,
+    "val": 48102.23,
+    "rsi": 58.006432,
+    "vol_rel": 1.818388,
+    "atr": 376.497122,
     "puntos": 2,
     "motivos": [
-     "RSI sobreventa (31)"
+     "absorción: vuelta con volumen alto (1.8x)"
     ]
    },
    "senal_activa": null
@@ -894,22 +894,21 @@
     "hasta": "2026-12-28"
    },
    "ultima_senal": {
-    "fecha": "2026-12-28T08:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 0.05945,
-    "nivel": 0.05922,
-    "extremo": 0.05911,
-    "poc": 0.06408,
-    "vah": 0.066729,
-    "val": 0.061431,
-    "rsi": 29.767346,
-    "vol_rel": 3.134282,
-    "atr": 0.001364,
-    "puntos": 2,
+    "fecha": "2026-12-30T12:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 0.06522,
+    "nivel": 0.06622,
+    "extremo": 0.06653,
+    "poc": 0.064,
+    "vah": 0.067534,
+    "val": 0.061606,
+    "rsi": 63.478936,
+    "vol_rel": 1.682215,
+    "atr": 0.001613,
+    "puntos": 1,
     "motivos": [
-     "RSI sobreventa (30)",
-     "sacudida con volumen alto (3.1x): esperar test"
+     "sacudida con volumen alto (1.7x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1132,7 +1131,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 118,
     "aciertos_pct": 37.3,
@@ -1162,22 +1161,22 @@
     "hasta": "2026-12-18"
    },
    "ultima_senal": {
-    "fecha": "2026-12-29T20:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 179.0,
-    "nivel": 177.8,
-    "extremo": 177.8,
-    "poc": 180.83125,
-    "vah": 182.165,
-    "val": 178.285,
-    "rsi": 33.404783,
-    "vol_rel": 0.413425,
-    "atr": 1.409054,
-    "puntos": 3,
+    "fecha": "2026-12-30T15:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 184.3,
+    "nivel": 185.7,
+    "extremo": 187.0,
+    "poc": 179.13375,
+    "vah": 183.135,
+    "val": 177.8,
+    "rsi": 60.238812,
+    "vol_rel": 1.033752,
+    "atr": 1.468205,
+    "puntos": 2,
     "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.4x)"
+     "RSI sobrecompra (70)",
+     "sacudida con volumen alto (2.0x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1252,7 +1251,7 @@
      "retesteo del mínimo con menos volumen",
      "volumen seco (0.5x)"
     ],
-    "velas_desde": 1
+    "velas_desde": 2
    }
   },
   {
@@ -1381,7 +1380,7 @@
      "nivel en zona de volumen (VAH del perfil anclado)",
      "sacudida con volumen alto (4.4x): esperar test"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
