@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-30T11:26:03Z",
+ "generado": "2026-12-30T11:31:01Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
  "bitget": {
   "conectado": true,
-  "error": "GET /api/v2/mix/account/account: 40099 exchange environment is incorrect",
+  "error": "GET /api/v2/mix/account/account: 40099 请求环境不正确",
   "registro": [
    {
     "fecha": "2026-12-30T04:06:01Z",
@@ -1724,14 +1724,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-30T09:05:00Z",
      "fecha_entrada": "2026-12-30T09:10:00Z",
-     "fecha_salida": "2026-12-30T11:25:00Z",
+     "fecha_salida": "2026-12-30T11:30:00Z",
      "entrada": 48771.09,
      "stop": 49001.100908,
      "objetivo": 47702.31,
-     "salida": 48936.08,
+     "salida": 48907.68,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 28
+     "barras": 29
     }
    ],
    "metricas": {
