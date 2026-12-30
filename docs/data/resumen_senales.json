@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T14:21:58Z",
+ "generado": "2026-12-30T15:21:59Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -139,7 +139,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1d",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 25,
     "aciertos_pct": 52.0,
@@ -493,32 +493,32 @@
    "tf": "1h",
    "tendencia": "alcista",
    "total": {
-    "operaciones": 91,
-    "aciertos_pct": 39.6,
-    "r_medio": -0.203,
-    "r_total": -18.49,
-    "factor_beneficio": 0.67,
+    "operaciones": 92,
+    "aciertos_pct": 40.2,
+    "r_medio": -0.191,
+    "r_total": -17.6,
+    "factor_beneficio": 0.69,
     "max_caida_r": 19.61,
-    "rentabilidad_pct": -17.4,
+    "rentabilidad_pct": -16.6,
     "max_caida_pct": 18.3,
-    "largos": 40,
+    "largos": 41,
     "cortos": 51,
     "desde": "2024-12-11",
-    "hasta": "2026-12-29"
+    "hasta": "2026-12-30"
    },
    "ultimos_2_anios": {
-    "operaciones": 87,
-    "aciertos_pct": 39.1,
-    "r_medio": -0.212,
-    "r_total": -18.48,
-    "factor_beneficio": 0.66,
+    "operaciones": 88,
+    "aciertos_pct": 39.8,
+    "r_medio": -0.2,
+    "r_total": -17.59,
+    "factor_beneficio": 0.67,
     "max_caida_r": 18.56,
-    "rentabilidad_pct": -17.3,
+    "rentabilidad_pct": -16.6,
     "max_caida_pct": 17.4,
-    "largos": 38,
+    "largos": 39,
     "cortos": 49,
     "desde": "2025-01-08",
-    "hasta": "2026-12-29"
+    "hasta": "2026-12-30"
    },
    "ultima_senal": {
     "fecha": "2026-12-29T19:00:00Z",
@@ -682,21 +682,22 @@
     "hasta": "2026-12-28"
    },
    "ultima_senal": {
-    "fecha": "2026-12-30T11:00:00Z",
+    "fecha": "2026-12-30T14:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 1579.36,
-    "nivel": 1586.5,
-    "extremo": 1590.79,
-    "poc": 1546.594625,
-    "vah": 1570.777,
-    "val": 1532.41875,
-    "rsi": 64.983813,
-    "vol_rel": 1.595636,
-    "atr": 12.695814,
-    "puntos": 1,
+    "cierre": 1586.05,
+    "nivel": 1590.79,
+    "extremo": 1598.37,
+    "poc": 1547.295625,
+    "vah": 1576.083,
+    "val": 1533.36625,
+    "rsi": 68.003088,
+    "vol_rel": 2.52896,
+    "atr": 13.045413,
+    "puntos": 2,
     "motivos": [
-     "sacudida con volumen alto (1.6x): esperar test"
+     "RSI sobrecompra (68)",
+     "sacudida con volumen alto (2.5x): esperar test"
     ]
    },
    "senal_activa": null
@@ -971,7 +972,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 110,
     "aciertos_pct": 31.8,
@@ -1342,24 +1343,46 @@
     "hasta": "2026-12-06"
    },
    "ultima_senal": {
-    "fecha": "2026-12-30T12:00:00Z",
+    "fecha": "2026-12-30T14:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 0.562,
-    "nivel": 0.563,
-    "extremo": 0.5639,
-    "poc": 0.559959,
-    "vah": 0.563135,
-    "val": 0.549852,
-    "rsi": 60.574871,
-    "vol_rel": 1.164776,
-    "atr": 0.005511,
-    "puntos": 2,
+    "cierre": 0.5606,
+    "nivel": 0.5639,
+    "extremo": 0.5665,
+    "poc": 0.560536,
+    "vah": 0.564867,
+    "val": 0.551007,
+    "rsi": 57.716442,
+    "vol_rel": 4.381622,
+    "atr": 0.005663,
+    "puntos": 3,
     "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)"
+     "divergencia de RSI",
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "sacudida con volumen alto (4.4x): esperar test"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-30T14:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 0.5606,
+    "nivel": 0.5639,
+    "extremo": 0.5665,
+    "poc": 0.560536,
+    "vah": 0.564867,
+    "val": 0.551007,
+    "rsi": 57.716442,
+    "vol_rel": 4.381622,
+    "atr": 0.005663,
+    "puntos": 3,
+    "motivos": [
+     "divergencia de RSI",
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "sacudida con volumen alto (4.4x): esperar test"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "sui",
