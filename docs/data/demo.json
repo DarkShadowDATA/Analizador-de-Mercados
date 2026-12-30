@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T10:06:02Z",
+ "generado": "2026-12-30T10:11:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -7,14 +7,6 @@
   "conectado": true,
   "error": "GET /api/v2/mix/account/account: 40099 exchange environment is incorrect",
   "registro": [
-   {
-    "fecha": "2026-12-30T02:01:01Z",
-    "mercado": "btc",
-    "tf": "5m",
-    "simbolo": "SBTCSUSDT",
-    "accion": "error",
-    "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
-   },
    {
     "fecha": "2026-12-30T02:26:02Z",
     "mercado": "btc",
@@ -246,6 +238,14 @@
     "simbolo": "SETHSUSDT",
     "accion": "error",
     "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+   },
+   {
+    "fecha": "2026-12-30T10:11:02Z",
+    "mercado": "eth",
+    "tf": "5m",
+    "simbolo": "SETHSUSDT",
+    "accion": "error",
+    "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   ]
  },
@@ -1171,14 +1171,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-30T09:00:00Z",
      "fecha_entrada": "2026-12-30T09:05:00Z",
-     "fecha_salida": "2026-12-30T10:05:00Z",
+     "fecha_salida": "2026-12-30T10:10:00Z",
      "entrada": 1579.95,
      "stop": 1586.2698,
      "objetivo": 1534.01,
-     "salida": 1574.33,
+     "salida": 1574.38,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 13
+     "barras": 14
     }
    ],
    "metricas": {
@@ -1196,7 +1196,7 @@
     "hasta": "2026-12-29"
    },
    "bitget": {
-    "error": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+    "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
    }
   },
   {
@@ -1724,14 +1724,14 @@
      "puntos": 0,
      "fecha_senal": "2026-12-30T09:05:00Z",
      "fecha_entrada": "2026-12-30T09:10:00Z",
-     "fecha_salida": "2026-12-30T10:05:00Z",
+     "fecha_salida": "2026-12-30T10:10:00Z",
      "entrada": 48771.09,
      "stop": 49001.100908,
      "objetivo": 47702.31,
-     "salida": 48679.89,
+     "salida": 48676.46,
      "motivo_salida": "abierta",
      "r": 0.0,
-     "barras": 12
+     "barras": 13
     }
    ],
    "metricas": {
