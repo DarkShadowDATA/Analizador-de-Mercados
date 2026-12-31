@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T11:21:58Z",
+ "generado": "2026-12-31T12:22:05Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -931,7 +931,7 @@
      "RSI sobrecompra (67)",
      "nivel en zona de volumen (VAH del perfil anclado)"
     ],
-    "velas_desde": 0
+    "velas_desde": 1
    }
   },
   {
@@ -1236,25 +1236,46 @@
     "hasta": "2026-12-21"
    },
    "ultima_senal": {
-    "fecha": "2026-12-30T04:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 181.3,
-    "nivel": 177.8,
-    "extremo": 177.8,
-    "poc": 183.4575,
-    "vah": 186.83,
-    "val": 180.44,
-    "rsi": 46.688876,
-    "vol_rel": 0.514085,
-    "atr": 3.120618,
+    "fecha": "2026-12-31T08:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 189.4,
+    "nivel": 190.3,
+    "extremo": 193.8,
+    "poc": 186.0,
+    "vah": 191.8,
+    "val": 181.8,
+    "rsi": 58.150016,
+    "vol_rel": 1.261513,
+    "atr": 3.922133,
     "puntos": 3,
     "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.5x)"
+     "RSI sobrecompra (66)",
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "sacudida con volumen alto (2.7x): esperar test"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-31T08:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 189.4,
+    "nivel": 190.3,
+    "extremo": 193.8,
+    "poc": 186.0,
+    "vah": 191.8,
+    "val": 181.8,
+    "rsi": 58.150016,
+    "vol_rel": 1.261513,
+    "atr": 3.922133,
+    "puntos": 3,
+    "motivos": [
+     "RSI sobrecompra (66)",
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "sacudida con volumen alto (2.7x): esperar test"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "bch",
@@ -1314,7 +1335,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 99,
     "aciertos_pct": 40.4,
