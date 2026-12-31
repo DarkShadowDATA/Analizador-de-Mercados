@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T09:22:01Z",
+ "generado": "2026-12-31T10:22:00Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -373,25 +373,44 @@
     "hasta": "2026-12-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-31T04:00:00Z",
-    "tipo": "upthrust",
+    "fecha": "2026-12-31T07:00:00Z",
+    "tipo": "test_upthrust",
     "direccion": -1,
-    "cierre": 3587.1001,
-    "nivel": 3588.7,
+    "cierre": 3575.3,
+    "nivel": 3591.0,
     "extremo": 3591.0,
     "poc": 3559.326184,
-    "vah": 3581.507452,
-    "val": 3528.272408,
-    "rsi": 63.509281,
-    "vol_rel": 0.198465,
-    "atr": 15.549218,
+    "vah": 3584.464955,
+    "val": 3531.22991,
+    "rsi": 56.503524,
+    "vol_rel": 0.549733,
+    "atr": 15.428838,
     "puntos": 3,
     "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.2x)"
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.5x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-31T07:00:00Z",
+    "tipo": "test_upthrust",
+    "direccion": -1,
+    "cierre": 3575.3,
+    "nivel": 3591.0,
+    "extremo": 3591.0,
+    "poc": 3559.326184,
+    "vah": 3584.464955,
+    "val": 3531.22991,
+    "rsi": 56.503524,
+    "vol_rel": 0.549733,
+    "atr": 15.428838,
+    "puntos": 3,
+    "motivos": [
+     "retesteo del máximo con menos volumen",
+     "volumen seco (0.5x)"
+    ],
+    "velas_desde": 2
+   }
   },
   {
    "mercado": "oro",
