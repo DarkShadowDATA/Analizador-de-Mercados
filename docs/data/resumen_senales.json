@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T14:21:58Z",
+ "generado": "2026-12-31T15:22:08Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -865,7 +865,7 @@
    "mercado": "op",
    "nombre": "Optimism",
    "tf": "4h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 39,
     "aciertos_pct": 53.8,
@@ -1045,7 +1045,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "4h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 48,
     "aciertos_pct": 52.1,
@@ -1206,7 +1206,7 @@
    "mercado": "bch",
    "nombre": "Bitcoin Cash",
    "tf": "4h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 50,
     "aciertos_pct": 50.0,
@@ -1335,7 +1335,7 @@
    "mercado": "sui",
    "nombre": "Sui",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 99,
     "aciertos_pct": 40.4,
