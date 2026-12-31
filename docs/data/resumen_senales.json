@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T07:21:56Z",
+ "generado": "2026-12-31T08:21:59Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -391,26 +391,7 @@
      "perforación sin volumen (0.2x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-31T04:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 3587.1001,
-    "nivel": 3588.7,
-    "extremo": 3591.0,
-    "poc": 3559.326184,
-    "vah": 3581.507452,
-    "val": 3528.272408,
-    "rsi": 63.509281,
-    "vol_rel": 0.198465,
-    "atr": 15.549218,
-    "puntos": 3,
-    "motivos": [
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "perforación sin volumen (0.2x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "oro",
@@ -914,24 +895,44 @@
     "hasta": "2026-12-28"
    },
    "ultima_senal": {
-    "fecha": "2026-12-30T12:00:00Z",
+    "fecha": "2026-12-31T04:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 0.06522,
-    "nivel": 0.06622,
-    "extremo": 0.06653,
-    "poc": 0.064,
-    "vah": 0.067534,
-    "val": 0.061606,
-    "rsi": 63.478936,
-    "vol_rel": 1.682215,
-    "atr": 0.001613,
-    "puntos": 1,
+    "cierre": 0.06592,
+    "nivel": 0.06653,
+    "extremo": 0.06843,
+    "poc": 0.064008,
+    "vah": 0.067952,
+    "val": 0.061738,
+    "rsi": 60.458513,
+    "vol_rel": 1.099738,
+    "atr": 0.001826,
+    "puntos": 3,
     "motivos": [
-     "sacudida con volumen alto (1.7x): esperar test"
+     "RSI sobrecompra (67)",
+     "nivel en zona de volumen (VAH del perfil anclado)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-31T04:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 0.06592,
+    "nivel": 0.06653,
+    "extremo": 0.06843,
+    "poc": 0.064008,
+    "vah": 0.067952,
+    "val": 0.061738,
+    "rsi": 60.458513,
+    "vol_rel": 1.099738,
+    "atr": 0.001826,
+    "puntos": 3,
+    "motivos": [
+     "RSI sobrecompra (67)",
+     "nivel en zona de volumen (VAH del perfil anclado)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "op",
@@ -1074,22 +1075,22 @@
     "hasta": "2026-12-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-28T20:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 5.0,
-    "nivel": 4.855,
-    "extremo": 4.855,
-    "poc": 5.184275,
-    "vah": 5.38865,
-    "val": 5.02895,
-    "rsi": 46.343802,
-    "vol_rel": 0.785636,
-    "atr": 0.112054,
-    "puntos": 3,
+    "fecha": "2026-12-31T04:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 5.276,
+    "nivel": 5.292,
+    "extremo": 5.318,
+    "poc": 5.176888,
+    "vah": 5.37735,
+    "val": 5.10085,
+    "rsi": 61.267065,
+    "vol_rel": 2.214042,
+    "atr": 0.127747,
+    "puntos": 2,
     "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.8x)"
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "sacudida con volumen alto (2.2x): esperar test"
     ]
    },
    "senal_activa": null
