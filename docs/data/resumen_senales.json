@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T04:32:37Z",
+ "generado": "2026-12-31T05:21:57Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -31,7 +31,7 @@
    "mercado": "sp500",
    "nombre": "S&P 500",
    "tf": "1h",
-   "tendencia": "alcista",
+   "tendencia": "bajista",
    "total": {
     "operaciones": 78,
     "aciertos_pct": 38.5,
@@ -373,25 +373,44 @@
     "hasta": "2026-12-29"
    },
    "ultima_senal": {
-    "fecha": "2026-12-31T03:00:00Z",
+    "fecha": "2026-12-31T04:00:00Z",
     "tipo": "upthrust",
     "direccion": -1,
-    "cierre": 3581.7,
-    "nivel": 3583.0,
-    "extremo": 3588.7,
+    "cierre": 3587.1001,
+    "nivel": 3588.7,
+    "extremo": 3591.0,
     "poc": 3559.326184,
-    "vah": 3578.54995,
+    "vah": 3581.507452,
     "val": 3528.272408,
-    "rsi": 61.756165,
-    "vol_rel": 1.318961,
-    "atr": 16.029927,
-    "puntos": 2,
+    "rsi": 63.509281,
+    "vol_rel": 0.198465,
+    "atr": 15.549218,
+    "puntos": 3,
     "motivos": [
      "nivel en zona de volumen (VAH del perfil anclado)",
-     "sacudida con volumen alto (1.3x): esperar test"
+     "perforación sin volumen (0.2x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-31T04:00:00Z",
+    "tipo": "upthrust",
+    "direccion": -1,
+    "cierre": 3587.1001,
+    "nivel": 3588.7,
+    "extremo": 3591.0,
+    "poc": 3559.326184,
+    "vah": 3581.507452,
+    "val": 3528.272408,
+    "rsi": 63.509281,
+    "vol_rel": 0.198465,
+    "atr": 15.549218,
+    "puntos": 3,
+    "motivos": [
+     "nivel en zona de volumen (VAH del perfil anclado)",
+     "perforación sin volumen (0.2x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "oro",
@@ -1025,7 +1044,7 @@
    "mercado": "inj",
    "nombre": "Injective",
    "tf": "4h",
-   "tendencia": "bajista",
+   "tendencia": "alcista",
    "total": {
     "operaciones": 48,
     "aciertos_pct": 52.1,
