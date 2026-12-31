@@ -1158,5 +1158,13 @@
   "simbolo": "SETHSUSDT",
   "accion": "error",
   "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
+ },
+ {
+  "fecha": "2026-12-31T01:36:02Z",
+  "mercado": "eth",
+  "tf": "5m",
+  "simbolo": "SETHSUSDT",
+  "accion": "error",
+  "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
  }
 ]
