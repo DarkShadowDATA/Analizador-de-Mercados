@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-31T07:11:02Z",
+ "generado": "2026-12-31T07:16:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
  "bitget": {
   "conectado": true,
-  "error": "GET /api/v2/mix/account/account: 40099 请求环境不正确",
+  "error": "GET /api/v2/mix/account/account: 40099 exchange environment is incorrect",
   "registro": [
    {
     "fecha": "2026-12-31T01:31:01Z",
