@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T09:16:02Z",
+ "generado": "2027-01-01T09:21:01Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -1179,6 +1179,21 @@
      "motivo_salida": "stop",
      "r": -1.401,
      "barras": 28
+    },
+    {
+     "tipo": "upthrust_asia",
+     "direccion": -1,
+     "puntos": 0,
+     "fecha_senal": "2027-01-01T09:15:00Z",
+     "fecha_entrada": "2027-01-01T09:20:00Z",
+     "fecha_salida": "2027-01-01T09:20:00Z",
+     "entrada": 1604.4,
+     "stop": 1610.8176,
+     "objetivo": 1586.01,
+     "salida": 1605.48,
+     "motivo_salida": "abierta",
+     "r": 0.0,
+     "barras": 1
     }
    ],
    "metricas": {
@@ -1732,6 +1747,21 @@
      "motivo_salida": "stop",
      "r": -1.34,
      "barras": 62
+    },
+    {
+     "tipo": "upthrust_asia",
+     "direccion": -1,
+     "puntos": 0,
+     "fecha_senal": "2027-01-01T09:15:00Z",
+     "fecha_entrada": "2027-01-01T09:20:00Z",
+     "fecha_salida": "2027-01-01T09:20:00Z",
+     "entrada": 49454.31,
+     "stop": 49652.12724,
+     "objetivo": 49084.5,
+     "salida": 49475.57,
+     "motivo_salida": "abierta",
+     "r": 0.0,
+     "barras": 1
     }
    ],
    "metricas": {
