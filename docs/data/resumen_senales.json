@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T23:21:54Z",
+ "generado": "2027-01-01T00:22:02Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -266,25 +266,44 @@
     "hasta": "2026-12-17"
    },
    "ultima_senal": {
-    "fecha": "2026-12-17T08:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 27030.0,
-    "nivel": 27030.75,
-    "extremo": 27054.0,
-    "poc": 26365.871875,
-    "vah": 26632.075,
-    "val": 26135.1625,
-    "rsi": 65.811933,
-    "vol_rel": 0.380285,
-    "atr": 284.04143,
+    "fecha": "2026-12-31T20:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 27471.0,
+    "nivel": 27449.0,
+    "extremo": 27267.0,
+    "poc": 27477.46875,
+    "vah": 28052.75,
+    "val": 27267.0,
+    "rsi": 34.59532,
+    "vol_rel": 5.817103,
+    "atr": 182.505433,
     "puntos": 3,
     "motivos": [
-     "RSI sobrecompra (66)",
-     "perforación sin volumen (0.4x)"
+     "RSI sobreventa (33)",
+     "absorción: vuelta con volumen alto (5.8x)"
     ]
    },
-   "senal_activa": null
+   "senal_activa": {
+    "fecha": "2026-12-31T20:00:00Z",
+    "tipo": "spring",
+    "direccion": 1,
+    "cierre": 27471.0,
+    "nivel": 27449.0,
+    "extremo": 27267.0,
+    "poc": 27477.46875,
+    "vah": 28052.75,
+    "val": 27267.0,
+    "rsi": 34.59532,
+    "vol_rel": 5.817103,
+    "atr": 182.505433,
+    "puntos": 3,
+    "motivos": [
+     "RSI sobreventa (33)",
+     "absorción: vuelta con volumen alto (5.8x)"
+    ],
+    "velas_desde": 0
+   }
   },
   {
    "mercado": "nasdaq100",
@@ -1237,27 +1256,7 @@
      "sacudida con volumen alto (2.7x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2026-12-31T08:00:00Z",
-    "tipo": "upthrust",
-    "direccion": -1,
-    "cierre": 189.4,
-    "nivel": 190.3,
-    "extremo": 193.8,
-    "poc": 186.0,
-    "vah": 191.8,
-    "val": 181.8,
-    "rsi": 58.150016,
-    "vol_rel": 1.261513,
-    "atr": 3.922133,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobrecompra (66)",
-     "nivel en zona de volumen (VAH del perfil anclado)",
-     "sacudida con volumen alto (2.7x): esperar test"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "bch",
