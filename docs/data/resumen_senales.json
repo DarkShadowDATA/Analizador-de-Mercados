@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T14:21:54Z",
+ "generado": "2027-01-02T15:21:48Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -720,26 +720,7 @@
      "volumen seco (0.7x)"
     ]
    },
-   "senal_activa": {
-    "fecha": "2027-01-02T11:00:00Z",
-    "tipo": "test_spring",
-    "direccion": 1,
-    "cierre": 1532.09,
-    "nivel": 1525.37,
-    "extremo": 1525.37,
-    "poc": 1602.25825,
-    "vah": 1627.1335,
-    "val": 1551.0445,
-    "rsi": 34.31893,
-    "vol_rel": 0.666788,
-    "atr": 13.575179,
-    "puntos": 3,
-    "motivos": [
-     "retesteo del mínimo con menos volumen",
-     "volumen seco (0.7x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "eth",
