@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T15:26:03Z",
+ "generado": "2027-01-02T15:31:02Z",
  "inicio": "2026-11-23T00:00:00Z",
  "capital_inicial": 10000.0,
  "riesgo_pct": 1.0,
@@ -7,14 +7,6 @@
   "conectado": true,
   "error": "GET /api/v2/mix/account/account: 40099 exchange environment is incorrect",
   "registro": [
-   {
-    "fecha": "2027-01-02T07:21:02Z",
-    "mercado": "eth",
-    "tf": "5m",
-    "simbolo": "SETHSUSDT",
-    "accion": "error",
-    "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
-   },
    {
     "fecha": "2027-01-02T07:26:02Z",
     "mercado": "eth",
@@ -246,6 +238,14 @@
     "simbolo": "SETHSUSDT",
     "accion": "error",
     "motivo": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
+   },
+   {
+    "fecha": "2027-01-02T15:31:02Z",
+    "mercado": "btc",
+    "tf": "5m",
+    "simbolo": "SBTCSUSDT",
+    "accion": "error",
+    "motivo": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
    }
   ]
  },
@@ -1762,6 +1762,21 @@
      "motivo_salida": "stop",
      "r": -1.401,
      "barras": 21
+    },
+    {
+     "tipo": "spring_asia",
+     "direccion": 1,
+     "puntos": 0,
+     "fecha_senal": "2027-01-02T15:25:00Z",
+     "fecha_entrada": "2027-01-02T15:30:00Z",
+     "fecha_salida": "2027-01-02T15:30:00Z",
+     "entrada": 46479.85,
+     "stop": 46202.924659,
+     "objetivo": 47409.82,
+     "salida": 46470.86,
+     "motivo_salida": "abierta",
+     "r": 0.0,
+     "barras": 1
     }
    ],
    "metricas": {
@@ -1779,7 +1794,7 @@
     "hasta": "2027-01-01"
    },
    "bitget": {
-    "error": "GET /api/v2/mix/position/single-position: 40099 exchange environment is incorrect"
+    "error": "GET /api/v2/mix/position/single-position: 40099 请求环境不正确"
    }
   }
  ],
