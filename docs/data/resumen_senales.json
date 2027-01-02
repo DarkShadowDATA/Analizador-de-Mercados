@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T02:21:56Z",
+ "generado": "2027-01-02T03:22:05Z",
  "parametros": {
   "rango_barras": 30,
   "rango_min_atr": 3.0,
@@ -842,22 +842,22 @@
     "hasta": "2026-12-27"
    },
    "ultima_senal": {
-    "fecha": "2027-01-01T22:00:00Z",
+    "fecha": "2027-01-02T02:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 0.06155,
-    "nivel": 0.06151,
-    "extremo": 0.061,
-    "poc": 0.065365,
-    "vah": 0.066201,
-    "val": 0.0623,
-    "rsi": 32.330756,
-    "vol_rel": 1.94345,
-    "atr": 0.000863,
+    "cierre": 0.06002,
+    "nivel": 0.05969,
+    "extremo": 0.0596,
+    "poc": 0.062256,
+    "vah": 0.064304,
+    "val": 0.0596,
+    "rsi": 26.531513,
+    "vol_rel": 2.285116,
+    "atr": 0.000911,
     "puntos": 2,
     "motivos": [
-     "RSI sobreventa (32)",
-     "sacudida con volumen alto (1.9x): esperar test"
+     "RSI sobreventa (27)",
+     "sacudida con volumen alto (2.3x): esperar test"
     ]
    },
    "senal_activa": null
@@ -1004,44 +1004,25 @@
     "hasta": "2026-12-27"
    },
    "ultima_senal": {
-    "fecha": "2027-01-01T23:00:00Z",
+    "fecha": "2027-01-02T02:00:00Z",
     "tipo": "spring",
     "direccion": 1,
-    "cierre": 4.795,
-    "nivel": 4.788,
-    "extremo": 4.77,
-    "poc": 4.99605,
-    "vah": 5.1536,
-    "val": 4.9618,
-    "rsi": 30.934643,
-    "vol_rel": 0.25494,
-    "atr": 0.076131,
-    "puntos": 3,
+    "cierre": 4.688,
+    "nivel": 4.683,
+    "extremo": 4.668,
+    "poc": 4.984875,
+    "vah": 5.17175,
+    "val": 4.94425,
+    "rsi": 28.028081,
+    "vol_rel": 1.642313,
+    "atr": 0.077849,
+    "puntos": 2,
     "motivos": [
-     "RSI sobreventa (31)",
-     "perforación sin volumen (0.3x)"
+     "RSI sobreventa (28)",
+     "sacudida con volumen alto (1.6x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2027-01-01T23:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 4.795,
-    "nivel": 4.788,
-    "extremo": 4.77,
-    "poc": 4.99605,
-    "vah": 5.1536,
-    "val": 4.9618,
-    "rsi": 30.934643,
-    "vol_rel": 0.25494,
-    "atr": 0.076131,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobreventa (31)",
-     "perforación sin volumen (0.3x)"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "inj",
@@ -1366,27 +1347,7 @@
      "sacudida con volumen alto (2.0x): esperar test"
     ]
    },
-   "senal_activa": {
-    "fecha": "2027-01-01T23:00:00Z",
-    "tipo": "spring",
-    "direccion": 1,
-    "cierre": 0.5393,
-    "nivel": 0.5364,
-    "extremo": 0.5332,
-    "poc": 0.553562,
-    "vah": 0.559445,
-    "val": 0.539535,
-    "rsi": 32.69261,
-    "vol_rel": 2.001303,
-    "atr": 0.006846,
-    "puntos": 3,
-    "motivos": [
-     "RSI sobreventa (33)",
-     "nivel en zona de volumen (VAL del perfil anclado)",
-     "sacudida con volumen alto (2.0x): esperar test"
-    ],
-    "velas_desde": 2
-   }
+   "senal_activa": null
   },
   {
    "mercado": "sui",
